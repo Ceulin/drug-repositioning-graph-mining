@@ -1,0 +1,15 @@
+# Manipulação e Análise de Dados
+pandas==2.2.2
+numpy>=1.24.0
+
+# Ciência de Dados e Similaridade
+scikit-learn>=1.3.0
+
+# Teoria de Grafos e Redes
+networkx==3.3
+
+# Visualização de Dados
+matplotlib==3.9.0
+
+# Utilitários
+pathlib
