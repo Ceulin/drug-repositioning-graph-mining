@@ -1,0 +1,1214 @@
+Id,Label,Type
+DF_0,Poliomyelitis,DiseaseFamily
+DF_1,Crohn Disease,DiseaseFamily
+DF_2,Schizophrenia,DiseaseFamily
+DF_3,Psoriasis 1,DiseaseFamily
+DF_4,Diabetes mellitus,DiseaseFamily
+DF_5,RHEUMATOID ARTHRITIS,DiseaseFamily
+DF_6,Lupus,DiseaseFamily
+DF_7,ANTIPHOSPHOLIPID SYNDROME,DiseaseFamily
+DF_8,Inflammatory bowel disease 7,DiseaseFamily
+DF_9,Multiple sclerosis 4,DiseaseFamily
+DF_10,Epilepsy 4,DiseaseFamily
+DF_11,"Cardiomyopathy, dilated, 1LL",DiseaseFamily
+DF_12,"Pulmonary hypertension, primary, 4",DiseaseFamily
+DF_13,Cystic fibrosis - Bronchiectasis with or without elevated sweat chloride 1,DiseaseFamily
+DF_14,"Hemochromatosis, type 2A",DiseaseFamily
+DF_15,Microvascular complications of diabetes 4,DiseaseFamily
+DF_16,Abdominal obesity-metabolic syndrome 4,DiseaseFamily
+DF_17,Alzheimer disease 3,DiseaseFamily
+DF_18,Huntington disease,DiseaseFamily
+DF_19,Phenylketonuria,DiseaseFamily
+DF_20,Sickle cell anemia,DiseaseFamily
+DF_21,"Parkinson disease 7, autosomal recessive early-onset",DiseaseFamily
+DI_1,Poliomyelitis,DiseaseInstance
+DI_2,Crohn Disease,DiseaseInstance
+DI_3,Schizophrenia,DiseaseInstance
+DI_4,Psoriasis 1,DiseaseInstance
+DI_5,Psoriasis 2,DiseaseInstance
+DI_6,Psoriasis 3,DiseaseInstance
+DI_7,Psoriasis 4,DiseaseInstance
+DI_8,Psoriasis 5,DiseaseInstance
+DI_9,Psoriasis 6,DiseaseInstance
+DI_10,Psoriasis 7,DiseaseInstance
+DI_11,Psoriasis 8,DiseaseInstance
+DI_12,Psoriasis 9,DiseaseInstance
+DI_13,Psoriasis 10,DiseaseInstance
+DI_14,Psoriasis 11,DiseaseInstance
+DI_15,Psoriasis 12,DiseaseInstance
+DI_16,Psoriasis 13,DiseaseInstance
+DI_17,Psoriasis 14,DiseaseInstance
+DI_18,Psoriasis 15,DiseaseInstance
+DI_19,Diabetes mellitus,DiseaseInstance
+DI_20,RHEUMATOID ARTHRITIS,DiseaseInstance
+DI_21,Lupus,DiseaseInstance
+DI_22,ANTIPHOSPHOLIPID SYNDROME,DiseaseInstance
+DI_23,Inflammatory bowel disease 7,DiseaseInstance
+DI_24,Inflammatory bowel disease 23,DiseaseInstance
+DI_25,Inflammatory bowel disease 29,DiseaseInstance
+DI_26,Inflammatory bowel disease 10,DiseaseInstance
+DI_27,Inflammatory bowel disease 9,DiseaseInstance
+DI_28,Inflammatory bowel disease 12,DiseaseInstance
+DI_29,Inflammatory bowel disease 18,DiseaseInstance
+DI_30,Inflammatory bowel disease 5,DiseaseInstance
+DI_31,Inflammatory bowel disease 19,DiseaseInstance
+DI_32,Inflammatory bowel disease 3,DiseaseInstance
+DI_33,Inflammatory bowel disease 13,DiseaseInstance
+DI_34,Inflammatory bowel disease 11,DiseaseInstance
+DI_35,Inflammatory bowel disease 14,DiseaseInstance
+DI_36,Inflammatory bowel disease 16,DiseaseInstance
+DI_37,Inflammatory bowel disease 15,DiseaseInstance
+DI_38,Inflammatory bowel disease 20,DiseaseInstance
+DI_39,Inflammatory bowel disease 28,DiseaseInstance
+DI_40,Inflammatory bowel disease 2,DiseaseInstance
+DI_41,Inflammatory bowel disease 26,DiseaseInstance
+DI_42,Inflammatory bowel disease 27,DiseaseInstance
+DI_43,Inflammatory bowel disease 4,DiseaseInstance
+DI_44,Inflammatory bowel disease 8,DiseaseInstance
+DI_45,Inflammatory bowel disease 22,DiseaseInstance
+DI_46,Inflammatory bowel disease 21,DiseaseInstance
+DI_47,Inflammatory bowel disease 6,DiseaseInstance
+DI_48,Inflammatory bowel disease 30,DiseaseInstance
+DI_49,Inflammatory bowel disease 24,DiseaseInstance
+DI_50,Inflammatory bowel disease 25,DiseaseInstance
+DI_51,Inflammatory bowel disease 17,DiseaseInstance
+DI_52,Multiple sclerosis 4,DiseaseInstance
+DI_53,Multiple sclerosis 3,DiseaseInstance
+DI_54,Multiple sclerosis 1,DiseaseInstance
+DI_55,Multiple sclerosis 2,DiseaseInstance
+DI_56,Multiple sclerosis 5,DiseaseInstance
+DI_57,Multiple sclerosis,DiseaseInstance
+DI_58,Epilepsy 4,DiseaseInstance
+DI_59,Epilepsy 2,DiseaseInstance
+DI_60,Epilepsy 3,DiseaseInstance
+DI_61,Epilepsy 1,DiseaseInstance
+DI_62,"Cardiomyopathy, dilated, 1LL",DiseaseInstance
+DI_63,Left ventricular noncompaction 8,DiseaseInstance
+DI_64,"Cardiomyopathy, dilated, 1CC",DiseaseInstance
+DI_65,"Cardiomyopathy, dilated, 1A",DiseaseInstance
+DI_66,"Cardiomyopathy, dilated, 1D",DiseaseInstance
+DI_67,Left ventricular noncompaction 6,DiseaseInstance
+DI_68,"Cardiomyopathy, dilated, 1V",DiseaseInstance
+DI_69,"Cardiomyopathy, hypertrophic, 23, with or without LVNC",DiseaseInstance
+DI_70,"Cardiomyopathy, dilated, 1AA, with or without LVNC",DiseaseInstance
+DI_71,"Cardiomyopathy, dilated, 1H",DiseaseInstance
+DI_72,"Cardiomyopathy, dilated, 1G",DiseaseInstance
+DI_73,"Cardiomyopathy, dilated, 1I",DiseaseInstance
+DI_74,"Cardiomyopathy, dilated, 1NN",DiseaseInstance
+DI_75,"Cardiomyopathy, dilated, 1E",DiseaseInstance
+DI_76,"Cardiomyopathy, dilated, 1Z",DiseaseInstance
+DI_77,"Cardiomyopathy, dilated, 1GG",DiseaseInstance
+DI_78,"Cardiomyopathy, dilated, 1L",DiseaseInstance
+DI_79,"Cardiomyopathy, dilated, 1K",DiseaseInstance
+DI_80,"Cardiomyopathy, dilated, 1JJ",DiseaseInstance
+DI_81,"Cardiomyopathy, dilated, 1P",DiseaseInstance
+DI_82,"?Cardiomyopathy, dilated, 1J",DiseaseInstance
+DI_83,"?Cardiomyopathy, dilated, 2B",DiseaseInstance
+DI_84,"Cardiomyopathy, dilated, 1Q",DiseaseInstance
+DI_85,"Cardiomyopathy, dilated 1B",DiseaseInstance
+DI_86,"Cardiomyopathy, dilated, 1X",DiseaseInstance
+DI_87,"Cardiomyopathy, hypertrophic, 22",DiseaseInstance
+DI_88,"Cardiomyopathy, familial restrictive, 4",DiseaseInstance
+DI_89,"Cardiomyopathy, dilated, 1KK",DiseaseInstance
+DI_90,"Cardiomyopathy, dilated, 1W",DiseaseInstance
+DI_91,"Cardiomyopathy, dilated, 1C, with or without LVNC",DiseaseInstance
+DI_92,"Cardiomyopathy, hypertrophic, 24",DiseaseInstance
+DI_93,Left ventricular noncompaction 3,DiseaseInstance
+DI_94,"Cardiomyopathy, dilated, 1DD",DiseaseInstance
+DI_95,"Cardiomyopathy, dilated, 1HH",DiseaseInstance
+DI_96,"?Cardiomyopathy, dilated, 1M",DiseaseInstance
+DI_97,"Cardiomyopathy, dilated, 1MM",DiseaseInstance
+DI_98,Left ventricular noncompaction 10,DiseaseInstance
+DI_99,"Cardiomyopathy, dilated, 1II",DiseaseInstance
+DI_100,"Cardiomyopathy, dilated, 1O",DiseaseInstance
+DI_101,"Cardiomyopathy, dilated, 1EE",DiseaseInstance
+DI_102,Left ventricular noncompaction 5,DiseaseInstance
+DI_103,"Cardiomyopathy, dilated, 1S",DiseaseInstance
+DI_104,"Cardiomyopathy, dilated, 1U",DiseaseInstance
+DI_105,"Cardiomyopathy, dilated, 1R",DiseaseInstance
+DI_106,Left ventricular noncompaction 4,DiseaseInstance
+DI_107,"Cardiomyopathy, dilated, 1Y",DiseaseInstance
+DI_108,Left ventricular noncompaction 9,DiseaseInstance
+DI_109,"Cardiomyopathy, dilated, 1BB",DiseaseInstance
+DI_110,"?Cardiomyopathy, dilated, 2A",DiseaseInstance
+DI_111,"Cardiomyopathy, dilated, 1FF",DiseaseInstance
+DI_112,"Cardiomyopathy, dilated, 3B",DiseaseInstance
+DI_113,"Pulmonary hypertension, primary, 4",DiseaseInstance
+DI_114,"Pulmonary hypertension, primary, fenfluramine or dexfenfluramine-associated",DiseaseInstance
+DI_115,"Pulmonary hypertension, familial primary, 1, with or without HHT",DiseaseInstance
+DI_116,"Pulmonary hypertension, primary, 3",DiseaseInstance
+DI_117,"Pulmonary hypertension, primary, 2",DiseaseInstance
+DI_118,"Pulmonary hypertension, primary, autosomal recessive",DiseaseInstance
+DI_119,Cystic fibrosis - Bronchiectasis with or without elevated sweat chloride 1,DiseaseInstance
+DI_120,"Cystic fibrosis - Pancreatitis, hereditary",DiseaseInstance
+DI_121,Cystic fibrosis - Congenital bilateral absence of vas deferens,DiseaseInstance
+DI_122,Cystic fibrosis - Cystic fibrosis,DiseaseInstance
+DI_123,"Hemochromatosis, type 2A",DiseaseInstance
+DI_124,"Hemochromatosis, type 4",DiseaseInstance
+DI_125,Hemochromatosis,DiseaseInstance
+DI_126,"Hemochromatosis, type 3",DiseaseInstance
+DI_127,"?Hemochromatosis, type 5",DiseaseInstance
+DI_128,"Hemochromatosis, type 2B",DiseaseInstance
+DI_129,HFE hemochromatosis,DiseaseInstance
+DI_130,African iron overload,DiseaseInstance
+DI_131,Microvascular complications of diabetes 4,DiseaseInstance
+DI_132,Microvascular complications of diabetes 7,DiseaseInstance
+DI_133,Microvascular complications of diabetes 1,DiseaseInstance
+DI_134,Microvascular complications of diabetes 6,DiseaseInstance
+DI_135,Microvascular complications of diabetes 5,DiseaseInstance
+DI_136,Microvascular complications of diabetes 2,DiseaseInstance
+DI_137,Microvascular complications of diabetes 3,DiseaseInstance
+DI_138,Diabetes mellitus,DiseaseInstance
+DI_139,Abdominal obesity-metabolic syndrome 4,DiseaseInstance
+DI_140,Abdominal obesity-metabolic syndrome 1,DiseaseInstance
+DI_141,nan,DiseaseInstance
+DI_142,Abdominal obesity-metabolic syndrome,DiseaseInstance
+DI_143,Abdominal obesity-metabolic syndrome 3,DiseaseInstance
+DI_144,Alzheimer disease 3,DiseaseInstance
+DI_145,"Alzheimer disease 1, familial",DiseaseInstance
+DI_146,Alzheimer disease 2,DiseaseInstance
+DI_147,Alzheimer disease-4,DiseaseInstance
+DI_148,Alzheimer disease-5,DiseaseInstance
+DI_149,Alzheimer disease 6,DiseaseInstance
+DI_150,Alzheimer disease-7,DiseaseInstance
+DI_151,Alzheimer disease 8,DiseaseInstance
+DI_152,Alzheimer disease 9,DiseaseInstance
+DI_153,Alzheimer disease 10,DiseaseInstance
+DI_154,Alzheimer disease 11,DiseaseInstance
+DI_155,Alzheimer disease 18,DiseaseInstance
+DI_156,Huntington disease,DiseaseInstance
+DI_157,Phenylketonuria,DiseaseInstance
+DI_158,Sickle cell anemia,DiseaseInstance
+DI_159,"Anemia, hemolytic",DiseaseInstance
+DI_160,Iron-refractory iron deficiency anemia,DiseaseInstance
+DI_161,"Dyserythropoietic anemia, congenital, type Ib",DiseaseInstance
+DI_162,"Dyserythropoietic anemia, congenital, type Ia",DiseaseInstance
+DI_163,"Dyserythropoietic anemia, congenital, type III",DiseaseInstance
+DI_164,"Dyserythropoietic anemia, congenital, type IV",DiseaseInstance
+DI_165,"Dyserythropoietic anemia, congenital, type II",DiseaseInstance
+DI_166,"Parkinson disease 7, autosomal recessive early-onset",DiseaseInstance
+DI_167,Kufor-Rakeb syndrome,DiseaseInstance
+DI_168,"Parkinson disease 6, early onset",DiseaseInstance
+DI_169,{Parkinson disease 10},DiseaseInstance
+DI_170,"Parkinson disease 19a, juvenile-onset",DiseaseInstance
+DI_171,"Parkinson disease 19b, early-onset",DiseaseInstance
+DI_172,"{Parkinson disease, late-onset, susceptibility to}",DiseaseInstance
+DI_173,{Parkinson disease 16},DiseaseInstance
+DI_174,{Parkinson disease 3},DiseaseInstance
+DI_175,{Parkinson disease 13},DiseaseInstance
+DI_176,{Parkinson disease 11},DiseaseInstance
+DI_177,Parkinson disease 21,DiseaseInstance
+DI_178,{Parkinson disease 18},DiseaseInstance
+DI_179,"{?Parkinson disease 5, susceptibility to}",DiseaseInstance
+DI_180,Parkinson disease 4,DiseaseInstance
+DI_181,Parkinson disease 1,DiseaseInstance
+DI_182,"{Parkinson disease, susceptibility to}",DiseaseInstance
+DI_183,"Parkinson disease, juvenile, type 2",DiseaseInstance
+DI_184,"{Parkinson disease, susceptibility to}",DiseaseInstance
+DI_185,"Parkinson disease 22, autosomal dominant",DiseaseInstance
+DI_186,{Parkinson disease 8},DiseaseInstance
+DI_187,"{Parkinson disease, late-onset, susceptibility to}",DiseaseInstance
+DI_188,"{Parkinson disease, susceptibility to}",DiseaseInstance
+DI_189,"Parkinson disease 23, autosomal recessive, early onset",DiseaseInstance
+DI_190,{Parkinson disease 17},DiseaseInstance
+DI_191,"{Parkinson disease, susceptibility to}",DiseaseInstance
+DI_192,"Parkinson disease 20, early-onset",DiseaseInstance
+DI_193,"Parkinson disease 15, autosomal recessive",DiseaseInstance
+DI_194,"Parkinson disease 14, autosomal recessive",DiseaseInstance
+DI_195,{Parkinson disease 12},DiseaseInstance
+DI_196,"{Parkinson disease, age of onset, modifier}",DiseaseInstance
+DR_humira,Humira,Drug
+DR_remicade,Remicade,Drug
+DR_entyvio,Entyvio,Drug
+DR_stelara,Stelara,Drug
+DR_azathioprine,azathioprine,Drug
+DR_mesalamine,mesalamine,Drug
+DR_budesonide,budesonide,Drug
+DR_vedolizumab,vedolizumab,Drug
+DR_entocort_ec,Entocort EC,Drug
+DR_imuran,Imuran,Drug
+DR_sulfasalazine,sulfasalazine,Drug
+DR_hyoscyamine,hyoscyamine,Drug
+DR_cimzia,Cimzia,Drug
+DR_cholestyramine,cholestyramine,Drug
+DR_infliximab,infliximab,Drug
+DR_adalimumab,adalimumab,Drug
+DR_azasan,Azasan,Drug
+DR_rifaximin,rifaximin,Drug
+DR_tacrolimus,tacrolimus,Drug
+DR_ortikos,Ortikos,Drug
+DR_certolizumab,certolizumab,Drug
+DR_cyclosporine,cyclosporine,Drug
+DR_mycophenolate_mofetil,mycophenolate mofetil,Drug
+DR_ustekinumab,ustekinumab,Drug
+DR_amjevita,Amjevita,Drug
+DR_cyltezo,Cyltezo,Drug
+DR_inflectra,Inflectra,Drug
+DR_renflexis,Renflexis,Drug
+DR_ixifi,Ixifi,Drug
+DR_abrilada,Abrilada,Drug
+DR_avsola,Avsola,Drug
+DR_hadlima,Hadlima,Drug
+DR_hyrimoz,Hyrimoz,Drug
+DR_abilify,Abilify,Drug
+DR_seroquel,Seroquel,Drug
+DR_latuda,Latuda,Drug
+DR_risperdal,Risperdal,Drug
+DR_zyprexa,Zyprexa,Drug
+DR_clozapine,clozapine,Drug
+DR_risperidone,risperidone,Drug
+DR_olanzapine,olanzapine,Drug
+DR_abilify_maintena,Abilify Maintena,Drug
+DR_invega_sustenna,Invega Sustenna,Drug
+DR_quetiapine,quetiapine,Drug
+DR_vraylar,Vraylar,Drug
+DR_rexulti,Rexulti,Drug
+DR_clozaril,Clozaril,Drug
+DR_geodon,Geodon,Drug
+DR_lurasidone,lurasidone,Drug
+DR_aristada,Aristada,Drug
+DR_cariprazine,cariprazine,Drug
+DR_invega_trinza,Invega Trinza,Drug
+DR_aripiprazole,aripiprazole,Drug
+DR_invega,Invega,Drug
+DR_seroquel_xr,Seroquel XR,Drug
+DR_chlorpromazine,chlorpromazine,Drug
+DR_saphris,Saphris,Drug
+DR_risperdal_consta,Risperdal Consta,Drug
+DR_ziprasidone,ziprasidone,Drug
+DR_paliperidone,paliperidone,Drug
+DR_loxapine,loxapine,Drug
+DR_fanapt,Fanapt,Drug
+DR_zyprexa_zydis,Zyprexa Zydis,Drug
+DR_trifluoperazine,trifluoperazine,Drug
+DR_thioridazine,thioridazine,Drug
+DR_zyprexa_relprevv,Zyprexa Relprevv,Drug
+DR_fazaclo,FazaClo,Drug
+DR_abilify_mycite,Abilify MyCite,Drug
+DR_asenapine,asenapine,Drug
+DR_perseris,Perseris,Drug
+DR_thiothixene,thiothixene,Drug
+DR_zyprexa_intramuscular,Zyprexa Intramuscular,Drug
+DR_aristada_initio,Aristada Initio,Drug
+DR_brexpiprazole,brexpiprazole,Drug
+DR_iloperidone,iloperidone,Drug
+DR_versacloz,Versacloz,Drug
+DR_adasuve,Adasuve,Drug
+DR_amisulpride,amisulpride,Drug
+DR_caplyta,Caplyta,Drug
+DR_lumateperone,lumateperone,Drug
+DR_secuado,Secuado,Drug
+DR_clobetasol,clobetasol,Drug
+DR_methotrexate,methotrexate,Drug
+DR_fluocinonide,fluocinonide,Drug
+DR_tazorac,Tazorac,Drug
+DR_triamcinolone,triamcinolone,Drug
+DR_halobetasol,halobetasol,Drug
+DR_betamethasone,betamethasone,Drug
+DR_cosentyx,Cosentyx,Drug
+DR_taltz,Taltz,Drug
+DR_tremfya,Tremfya,Drug
+DR_ilumya,Ilumya,Drug
+DR_secukinumab,secukinumab,Drug
+DR_skyrizi,Skyrizi,Drug
+DR_elocon,Elocon,Drug
+DR_clobex,Clobex,Drug
+DR_calcipotriene,calcipotriene,Drug
+DR_dovonex,Dovonex,Drug
+DR_mometasone,mometasone,Drug
+DR_desonide,desonide,Drug
+DR_prednisone,prednisone,Drug
+DR_taclonex,Taclonex,Drug
+DR_soriatane,Soriatane,Drug
+DR_acitretin,acitretin,Drug
+DR_hydrocortisone,hydrocortisone,Drug
+DR_temovate,Temovate,Drug
+DR_betamethasone__calcipotriene,betamethasone / calcipotriene,Drug
+DR_kenalog40,Kenalog-40,Drug
+DR_neoral,Neoral,Drug
+DR_desoximetasone,desoximetasone,Drug
+DR_kenalog,Kenalog,Drug
+DR_fluocinonidee,Fluocinonide-E,Drug
+DR_otrexup,Otrexup,Drug
+DR_topicort,Topicort,Drug
+DR_trexall,Trexall,Drug
+DR_coal_tar,coal tar,Drug
+DR_fluocinolone,fluocinolone,Drug
+DR_tazarotene,tazarotene,Drug
+DR_vectical,Vectical,Drug
+DR_acthar,Acthar,Drug
+DR_aristocort_a,Aristocort A,Drug
+DR_aristocort_r,Aristocort R,Drug
+DR_aristospan,Aristospan,Drug
+DR_calcitriol,calcitriol,Drug
+DR_cinolar,Cinolar,Drug
+DR_clinacort,Clinacort,Drug
+DR_cortizone10,Cortizone-10,Drug
+DR_enstilar,Enstilar,Drug
+DR_gengraf,Gengraf,Drug
+DR_kenalog10,Kenalog-10,Drug
+DR_locoid,Locoid,Drug
+DR_methylprednisolone,methylprednisolone,Drug
+DR_rasuvo,Rasuvo,Drug
+DR_reditrex,RediTrex,Drug
+DR_taclonex_scalp,Taclonex Scalp,Drug
+DR_trianex,Trianex,Drug
+DR_triderm,Triderm,Drug
+DR_vanos,Vanos,Drug
+DR_alacort,Ala-Cort,Drug
+DR_alascalp,Ala-Scalp,Drug
+DR_alascalp_hp,Ala-Scalp HP,Drug
+DR_alclometasone,alclometasone,Drug
+DR_aquanil_hc,Aquanil HC,Drug
+DR_beta_hc,Beta HC,Drug
+DR_bioelements_immediate_comfort,Bioelements Immediate Comfort,Drug
+DR_caldecort,Caldecort,Drug
+DR_cloderm,Cloderm,Drug
+DR_cordran,Cordran,Drug
+DR_cordran_tape,Cordran Tape,Drug
+DR_cortizone5,Cortizone-5,Drug
+DR_dermarest_plus_antiitch,Dermarest Plus Anti-Itch,Drug
+DR_dermovate,Dermovate,Drug
+DR_dermtex_hc,Dermtex HC,Drug
+DR_dexamethasone,dexamethasone,Drug
+DR_diflorasone,diflorasone,Drug
+DR_etanercept,etanercept,Drug
+DR_flurandrenolide,flurandrenolide,Drug
+DR_halog,Halog,Drug
+DR_itchx_lotion,Itch-X Lotion,Drug
+DR_locoid_lipocream,Locoid Lipocream,Drug
+DR_nucort,NuCort,Drug
+DR_olux,Olux,Drug
+DR_oluxe,Olux-E,Drug
+DR_oxsoralenultra,Oxsoralen-Ultra,Drug
+DR_pandel,Pandel,Drug
+DR_prednisolone,prednisolone,Drug
+DR_psoriasin,Psoriasin,Drug
+DR_sarnolhc,Sarnol-HC,Drug
+DR_sernivo,Sernivo,Drug
+DR_synalar,Synalar,Drug
+DR_texacort,Texacort,Drug
+DR_ucort,U-Cort,Drug
+DR_amcinonide,amcinonide,Drug
+DR_ammonium_lactate__halobetasol,ammonium lactate / halobetasol,Drug
+DR_ammonium_lactate__urea,ammonium lactate / urea,Drug
+DR_analpramhc,Analpram-HC,Drug
+DR_analpram_e,Analpram E,Drug
+DR_anthraforte,Anthraforte,Drug
+DR_anthralin,anthralin,Drug
+DR_anthrascalp,Anthrascalp,Drug
+DR_apexicon,Apexicon,Drug
+DR_apexicon_e,ApexiCon E,Drug
+DR_balnetar,Balnetar,Drug
+DR_betatar_gel,Betatar Gel,Drug
+DR_brodalumab,brodalumab,Drug
+DR_bryhali,Bryhali,Drug
+DR_calcitrene,Calcitrene,Drug
+DR_capex,Capex,Drug
+DR_carbolac5,Carb-O-Lac5,Drug
+DR_carbolac_hp,Carb-O-Lac HP,Drug
+DR_clobevate,Clobevate,Drug
+DR_clocortolone,clocortolone,Drug
+DR_clodan,Clodan,Drug
+DR_coal_tar__salicylic_acid__sulfur,coal tar / salicylic acid / sulfur,Drug
+DR_coal_tar__salicylic_acid,coal tar / salicylic acid,Drug
+DR_cordran_sp,Cordran SP,Drug
+DR_cormax,Cormax,Drug
+DR_cormax_scalp,Cormax Scalp,Drug
+DR_corticotropin,corticotropin,Drug
+DR_cutar,Cutar,Drug
+DR_cyclocort,Cyclocort,Drug
+DR_denorex_therapeutic_protection,Denorex Therapeutic Protection,Drug
+DR_dermasmoothe__fs,Derma-Smoothe / FS,Drug
+DR_dermasmoothe__fs_body_oil,Derma-Smoothe / FS (Body Oil),Drug
+DR_dermasmoothe__fs_scalp,Derma-Smoothe / FS (Scalp),Drug
+DR_dermatop,Dermatop,Drug
+DR_desonate,Desonate,Drug
+DR_desowen,DesOwen,Drug
+DR_dhs_tar_shampoo,DHS Tar Shampoo,Drug
+DR_doak_tar,Doak Tar,Drug
+DR_drithoscalp,Dritho-Scalp,Drug
+DR_drithocreme,Drithocreme,Drug
+DR_duobrii,Duobrii,Drug
+DR_elta_tar,Elta Tar,Drug
+DR_embeline,Embeline,Drug
+DR_embeline_e,Embeline E,Drug
+DR_epifoam,Epifoam,Drug
+DR_estar,Estar,Drug
+DR_fototar,Fototar,Drug
+DR_guselkumab,guselkumab,Drug
+DR_hp_acthar_gel,H.P. Acthar Gel,Drug
+DR_halcinonide,halcinonide,Drug
+DR_halobetasol__tazarotene,halobetasol / tazarotene,Drug
+DR_halonate,Halonate,Drug
+DR_hc_pram,HC Pram,Drug
+DR_hydrocortisone__pramoxine,hydrocortisone / pramoxine,Drug
+DR_hydroxyurea,hydroxyurea,Drug
+DR_impoyz,Impoyz,Drug
+DR_ionil_t,Ionil T,Drug
+DR_ixekizumab,ixekizumab,Drug
+DR_kalosar,Kalosar,Drug
+DR_kerasal_ultra_20,Kerasal Ultra 20,Drug
+DR_lokara,LoKara,Drug
+DR_medotar,Medotar,Drug
+DR_methoxsalen,methoxsalen,Drug
+DR_mg217_medicated_tar,MG217 Medicated Tar,Drug
+DR_neutrogena_t__derm,Neutrogena T / Derm,Drug
+DR_neutrogena_t__gel,Neutrogena T / Gel,Drug
+DR_nolix,Nolix,Drug
+DR_novacort,Novacort,Drug
+DR_oxipor_vhc,Oxipor VHC,Drug
+DR_pramosone,Pramosone,Drug
+DR_prednicarbate,prednicarbate,Drug
+DR_proctofoam_hc,Proctofoam HC,Drug
+DR_r_a_acne,R A Acne,Drug
+DR_resinol,Resinol,Drug
+DR_resorcinol,resorcinol,Drug
+DR_risankizumab,risankizumab,Drug
+DR_scytera,Scytera,Drug
+DR_siliq,Siliq,Drug
+DR_sorilux,Sorilux,Drug
+DR_synalar_ointment,Synalar Ointment,Drug
+DR_tarsum,Tarsum,Drug
+DR_theraplex_t,Theraplex T,Drug
+DR_tildrakizumab,tildrakizumab,Drug
+DR_tovet,Tovet,Drug
+DR_ultralytic,Ultralytic,Drug
+DR_ultralytic_2,Ultralytic 2,Drug
+DR_ultravate,Ultravate,Drug
+DR_verdeso,Verdeso,Drug
+DR_zithranol,Zithranol,Drug
+DR_zithranolrr,Zithranol-RR,Drug
+DR_tresiba,Tresiba,Drug
+DR_insulin_degludec,insulin degludec,Drug
+DR_insulin_aspart__insulin_degludec,insulin aspart / insulin degludec,Drug
+DR_enbrel,Enbrel,Drug
+DR_celebrex,Celebrex,Drug
+DR_plaquenil,Plaquenil,Drug
+DR_meloxicam,meloxicam,Drug
+DR_hydroxychloroquine,hydroxychloroquine,Drug
+DR_rituxan,Rituxan,Drug
+DR_xeljanz,Xeljanz,Drug
+DR_kevzara,Kevzara,Drug
+DR_actemra,Actemra,Drug
+DR_leflunomide,leflunomide,Drug
+DR_arava,Arava,Drug
+DR_diclofenac,diclofenac,Drug
+DR_mobic,Mobic,Drug
+DR_naproxen,naproxen,Drug
+DR_orencia,Orencia,Drug
+DR_celecoxib,celecoxib,Drug
+DR_norco,Norco,Drug
+DR_ibuprofen,ibuprofen,Drug
+DR_acetaminophen__hydrocodone,acetaminophen / hydrocodone,Drug
+DR_aspirin,aspirin,Drug
+DR_simponi,Simponi,Drug
+DR_vimovo,Vimovo,Drug
+DR_arthritis_pain,Arthritis Pain,Drug
+DR_aspergum,Aspergum,Drug
+DR_aspiritab,Aspiritab,Drug
+DR_aspirtab,Aspirtab,Drug
+DR_atorvastatin,atorvastatin,Drug
+DR_bayer_aspirin,Bayer Aspirin,Drug
+DR_bayer_aspirin_extra_strength_plus,Bayer Aspirin Extra Strength Plus,Drug
+DR_bufferin,Bufferin,Drug
+DR_easprin,Easprin,Drug
+DR_ecotrin,Ecotrin,Drug
+DR_ecpirin,Ecpirin,Drug
+DR_entercote,Entercote,Drug
+DR_etodolac,etodolac,Drug
+DR_genacote,Genacote,Drug
+DR_halfprin,Halfprin,Drug
+DR_lortab,Lortab,Drug
+DR_nabumetone,nabumetone,Drug
+DR_norwich_aspirin,Norwich Aspirin,Drug
+DR_rayos,Rayos,Drug
+DR_aleve,Aleve,Drug
+DR_azulfidine,Azulfidine,Drug
+DR_motrin,Motrin,Drug
+DR_tocilizumab,tocilizumab,Drug
+DR_voltaren,Voltaren,Drug
+DR_ag_profen,A-G Profen,Drug
+DR_actiprofen,Actiprofen,Drug
+DR_addaprin,Addaprin,Drug
+DR_advil,Advil,Drug
+DR_doxycycline,doxycycline,Drug
+DR_duexis,Duexis,Drug
+DR_genpril,Genpril,Drug
+DR_ibu200,IBU-200,Drug
+DR_midol_ib,Midol IB,Drug
+DR_motrin_ib,Motrin IB,Drug
+DR_naprosyn,Naprosyn,Drug
+DR_nuprin,Nuprin,Drug
+DR_proprinal,Proprinal,Drug
+DR_rituximab,rituximab,Drug
+DR_abatacept,abatacept,Drug
+DR_aflaxen,Aflaxen,Drug
+DR_all_day_pain_relief,All Day Pain Relief,Drug
+DR_all_day_relief,All Day Relief,Drug
+DR_anaprox,Anaprox,Drug
+DR_anaproxds,Anaprox-DS,Drug
+DR_arthrotec,Arthrotec,Drug
+DR_azulfidine_entabs,Azulfidine EN-tabs,Drug
+DR_cataflam,Cataflam,Drug
+DR_ecnaprosyn,EC-Naprosyn,Drug
+DR_flanax_pain_reliever,Flanax Pain Reliever,Drug
+DR_indomethacin,indomethacin,Drug
+DR_kineret,Kineret,Drug
+DR_medrol,Medrol,Drug
+DR_midol_extended_relief,Midol Extended Relief,Drug
+DR_naprelan,Naprelan,Drug
+DR_oxaprozin,oxaprozin,Drug
+DR_piroxicam,piroxicam,Drug
+DR_salsalate,salsalate,Drug
+DR_sulindac,sulindac,Drug
+DR_xeljanz_xr,Xeljanz XR,Drug
+DR_acetaminophen__tramadol,acetaminophen / tramadol,Drug
+DR_anakinra,anakinra,Drug
+DR_anexsia,Anexsia,Drug
+DR_auranofin,auranofin,Drug
+DR_cortisone,cortisone,Drug
+DR_daypro,Daypro,Drug
+DR_desone_la,De-Sone LA,Drug
+DR_depomedrol,Depo-Medrol,Drug
+DR_dexamethasone_intensol,Dexamethasone Intensol,Drug
+DR_diclofenac__misoprostol,diclofenac / misoprostol,Drug
+DR_dxevo,Dxevo,Drug
+DR_esomeprazole__naproxen,esomeprazole / naproxen,Drug
+DR_famotidine__ibuprofen,famotidine / ibuprofen,Drug
+DR_golimumab,golimumab,Drug
+DR_indocin,Indocin,Drug
+DR_ketoprofen,ketoprofen,Drug
+DR_medrol_dosepak,Medrol Dosepak,Drug
+DR_methylprednisolone_dose_pack,MethylPREDNISolone Dose Pack,Drug
+DR_minocycline,minocycline,Drug
+DR_olumiant,Olumiant,Drug
+DR_ridaura,Ridaura,Drug
+DR_rinvoq,Rinvoq,Drug
+DR_simponi_aria,Simponi Aria,Drug
+DR_solumedrol,Solu-Medrol,Drug
+DR_tofacitinib,tofacitinib,Drug
+DR_acetaminophen__aspirin,acetaminophen / aspirin,Drug
+DR_alemtuzumab,alemtuzumab,Drug
+DR_analgesic_balm_greaseless,Analgesic Balm Greaseless,Drug
+DR_ansaid,Ansaid,Drug
+DR_arthricare_cream,Arthricare Cream,Drug
+DR_arthricream,Arthricream,Drug
+DR_asperflex,Asper-Flex,Drug
+DR_baricitinib,baricitinib,Drug
+DR_boroleum,Boroleum,Drug
+DR_camphor__menthol__methyl_salicylate_off_label,camphor / menthol / methyl salicylate OFF LABEL,Drug
+DR_castiva_cooling,Castiva Cooling,Drug
+DR_clinoril,Clinoril,Drug
+DR_cogesic,Co-Gesic,Drug
+DR_cortone_acetate,Cortone Acetate,Drug
+DR_cuprimine,Cuprimine,Drug
+DR_cyclophosphamide,cyclophosphamide,Drug
+DR_dpenamine,D-Penamine,Drug
+DR_daypro_alta,Daypro Alta,Drug
+DR_depen,Depen,Drug
+DR_depen_titratabs,Depen Titratabs,Drug
+DR_diflunisal,diflunisal,Drug
+DR_dolobid,Dolobid,Drug
+DR_erelzi,Erelzi,Drug
+DR_eticovo,Eticovo,Drug
+DR_eucalyptamint,Eucalyptamint,Drug
+DR_exocaine_plus,Exocaine Plus,Drug
+DR_feldene,Feldene,Drug
+DR_fenoprofen,fenoprofen,Drug
+DR_fenortho,Fenortho,Drug
+DR_flexall_454_maximum_strength,Flex-All 454 Maximum Strength,Drug
+DR_flurbiprofen,flurbiprofen,Drug
+DR_gordogesic,Gordogesic,Drug
+DR_hycet,Hycet,Drug
+DR_indocin_sr,Indocin SR,Drug
+DR_interferon_gamma1b,interferon gamma-1b,Drug
+DR_lorcet_plus,Lorcet Plus,Drug
+DR_meclofenamate,meclofenamate,Drug
+DR_mentholatum_deep_heating,Mentholatum Deep Heating,Drug
+DR_methyl_salicylate,methyl salicylate,Drug
+DR_myoflex,Myoflex,Drug
+DR_nalfon,Nalfon,Drug
+DR_penicillamine,penicillamine,Drug
+DR_phenytoin,phenytoin,Drug
+DR_relafen_ds,Relafen DS,Drug
+DR_salonpas_pain_patch,Salonpas Pain Patch,Drug
+DR_sarilumab,sarilumab,Drug
+DR_satogesic,Satogesic,Drug
+DR_tetracycline,tetracycline,Drug
+DR_theracodophen_low_90,Theracodophen Low 90,Drug
+DR_tolmetin,tolmetin,Drug
+DR_trolamine_salicylate,trolamine salicylate,Drug
+DR_upadacitinib,upadacitinib,Drug
+DR_ximino,Ximino,Drug
+DR_xodol,Xodol,Drug
+DR_benlysta,Benlysta,Drug
+DR_belimumab,belimumab,Drug
+DR_hidex,HiDex,Drug
+DR_warfarin,warfarin,Drug
+DR_coumadin,Coumadin,Drug
+DR_heparin,heparin,Drug
+DR_jantoven,Jantoven,Drug
+DR_ascriptin,Ascriptin,Drug
+DR_asacol,Asacol,Drug
+DR_lialda,Lialda,Drug
+DR_pentasa,Pentasa,Drug
+DR_apriso,Apriso,Drug
+DR_mercaptopurine,mercaptopurine,Drug
+DR_asacol_hd,Asacol HD,Drug
+DR_gastrocrom,Gastrocrom,Drug
+DR_cortef,Cortef,Drug
+DR_cromolyn,cromolyn,Drug
+DR_cortifoam,Cortifoam,Drug
+DR_delzicol,Delzicol,Drug
+DR_solucortef,Solu-Cortef,Drug
+DR_colocort,Colocort,Drug
+DR_cortenema,Cortenema,Drug
+DR_rowasa,Rowasa,Drug
+DR_zodex,ZoDex,Drug
+DR_copaxone,Copaxone,Drug
+DR_gilenya,Gilenya,Drug
+DR_tecfidera,Tecfidera,Drug
+DR_tysabri,Tysabri,Drug
+DR_aubagio,Aubagio,Drug
+DR_rebif,Rebif,Drug
+DR_ampyra,Ampyra,Drug
+DR_ocrevus,Ocrevus,Drug
+DR_avonex,Avonex,Drug
+DR_teriflunomide,teriflunomide,Drug
+DR_plegridy,Plegridy,Drug
+DR_mavenclad,Mavenclad,Drug
+DR_mayzent,Mayzent,Drug
+DR_ozanimod,ozanimod,Drug
+DR_vumerity,Vumerity,Drug
+DR_zeposia,Zeposia,Drug
+DR_betaseron,Betaseron,Drug
+DR_avonex_pen,Avonex Pen,Drug
+DR_glatiramer,glatiramer,Drug
+DR_dalfampridine,dalfampridine,Drug
+DR_fingolimod,fingolimod,Drug
+DR_interferon_beta1a,interferon beta-1a,Drug
+DR_dimethyl_fumarate,dimethyl fumarate,Drug
+DR_lemtrada,Lemtrada,Drug
+DR_natalizumab,natalizumab,Drug
+DR_ocrelizumab,ocrelizumab,Drug
+DR_extavia,Extavia,Drug
+DR_valacyclovir,valacyclovir,Drug
+DR_interferon_beta1b,interferon beta-1b,Drug
+DR_rebif_rebidose,Rebif Rebidose,Drug
+DR_cladribine,cladribine,Drug
+DR_glatopa,Glatopa,Drug
+DR_mitoxantrone,mitoxantrone,Drug
+DR_daclizumab,daclizumab,Drug
+DR_millipred,Millipred,Drug
+DR_millipred_dp,Millipred DP,Drug
+DR_orapred_odt,Orapred ODT,Drug
+DR_pediapred,PediaPred,Drug
+DR_peginterferon_beta1a,peginterferon beta-1a,Drug
+DR_siponimod,siponimod,Drug
+DR_bafiertam,Bafiertam,Drug
+DR_diroximel_fumarate,diroximel fumarate,Drug
+DR_kesimpta,Kesimpta,Drug
+DR_monomethyl_fumarate,monomethyl fumarate,Drug
+DR_ofatumumab,ofatumumab,Drug
+DR_keppra,Keppra,Drug
+DR_levetiracetam,levetiracetam,Drug
+DR_carbamazepine,carbamazepine,Drug
+DR_gabapentin,gabapentin,Drug
+DR_depakote,Depakote,Drug
+DR_lamotrigine,lamotrigine,Drug
+DR_dilantin,Dilantin,Drug
+DR_tegretol,Tegretol,Drug
+DR_topamax,Topamax,Drug
+DR_trokendi_xr,Trokendi XR,Drug
+DR_divalproex_sodium,divalproex sodium,Drug
+DR_neurontin,Neurontin,Drug
+DR_carbatrol,Carbatrol,Drug
+DR_depakote_er,Depakote ER,Drug
+DR_lamictal,Lamictal,Drug
+DR_keppra_xr,Keppra XR,Drug
+DR_lyrica,Lyrica,Drug
+DR_tegretol_xr,Tegretol XR,Drug
+DR_felbatol,Felbatol,Drug
+DR_trileptal,Trileptal,Drug
+DR_valproic_acid,valproic acid,Drug
+DR_diamox,Diamox,Drug
+DR_clonazepam,clonazepam,Drug
+DR_epitol,Epitol,Drug
+DR_oxcarbazepine,oxcarbazepine,Drug
+DR_phenytoin_sodium,Phenytoin Sodium,Drug
+DR_topiramate,topiramate,Drug
+DR_clobazam,clobazam,Drug
+DR_fycompa,Fycompa,Drug
+DR_vimpat,Vimpat,Drug
+DR_cerebyx,Cerebyx,Drug
+DR_depakote_sprinkles,Depakote Sprinkles,Drug
+DR_fanatrex,Fanatrex,Drug
+DR_pregabalin,pregabalin,Drug
+DR_acetazolamide,acetazolamide,Drug
+DR_lamictal_xr,Lamictal XR,Drug
+DR_felbamate,felbamate,Drug
+DR_klonopin,Klonopin,Drug
+DR_sabril,Sabril,Drug
+DR_aptiom,Aptiom,Drug
+DR_valproate_sodium,Valproate Sodium,Drug
+DR_briviact,Briviact,Drug
+DR_lacosamide,lacosamide,Drug
+DR_lamictal_cd,Lamictal CD,Drug
+DR_lamictal_odt,Lamictal ODT,Drug
+DR_oxtellar_xr,Oxtellar XR,Drug
+DR_perampanel,perampanel,Drug
+DR_phenytek,Phenytek,Drug
+DR_qudexy_xr,Qudexy XR,Drug
+DR_vigabatrin,vigabatrin,Drug
+DR_brivaracetam,brivaracetam,Drug
+DR_diamox_sequels,Diamox Sequels,Drug
+DR_elepsia_xr,Elepsia XR,Drug
+DR_ethotoin,ethotoin,Drug
+DR_fosphenytoin,fosphenytoin,Drug
+DR_mysoline,Mysoline,Drug
+DR_peganone,Peganone,Drug
+DR_primidone,primidone,Drug
+DR_roweepra,Roweepra,Drug
+DR_roweepra_xr,Roweepra XR,Drug
+DR_spritam,Spritam,Drug
+DR_topamax_sprinkle,Topamax Sprinkle,Drug
+DR_eslicarbazepine,eslicarbazepine,Drug
+DR_gabitril,Gabitril,Drug
+DR_tiagabine,tiagabine,Drug
+DR_vigadrone,Vigadrone,Drug
+DR_zinecard,Zinecard,Drug
+DR_dexrazoxane,dexrazoxane,Drug
+DR_nifedipine,nifedipine,Drug
+DR_sildenafil,sildenafil,Drug
+DR_revatio,Revatio,Drug
+DR_letairis,Letairis,Drug
+DR_adcirca,Adcirca,Drug
+DR_tracleer,Tracleer,Drug
+DR_isosorbide_dinitrate,isosorbide dinitrate,Drug
+DR_tadalafil,tadalafil,Drug
+DR_remodulin,Remodulin,Drug
+DR_ambrisentan,ambrisentan,Drug
+DR_opsumit,Opsumit,Drug
+DR_tyvaso,Tyvaso,Drug
+DR_bosentan,bosentan,Drug
+DR_flolan,Flolan,Drug
+DR_adempas,Adempas,Drug
+DR_treprostinil,treprostinil,Drug
+DR_ventavis,Ventavis,Drug
+DR_epoprostenol,epoprostenol,Drug
+DR_macitentan,macitentan,Drug
+DR_orenitram,Orenitram,Drug
+DR_uptravi,Uptravi,Drug
+DR_veletri,Veletri,Drug
+DR_riociguat,riociguat,Drug
+DR_alyq,Alyq,Drug
+DR_iloprost,iloprost,Drug
+DR_dilatratesr,Dilatrate-SR,Drug
+DR_isordil_titradose,Isordil Titradose,Drug
+DR_isochron,Isochron,Drug
+DR_isoditrate,IsoDitrate,Drug
+DR_selexipag,selexipag,Drug
+DR_pulmozyme,Pulmozyme,Drug
+DR_creon,Creon,Drug
+DR_azithromycin,azithromycin,Drug
+DR_kalydeco,Kalydeco,Drug
+DR_tobramycin,tobramycin,Drug
+DR_cayston,Cayston,Drug
+DR_dornase_alfa,dornase alfa,Drug
+DR_orkambi,Orkambi,Drug
+DR_tobi,Tobi,Drug
+DR_zenpep,Zenpep,Drug
+DR_vitamin_e,vitamin e,Drug
+DR_pancrelipase,pancrelipase,Drug
+DR_symdeko,Symdeko,Drug
+DR_zithromax,Zithromax,Drug
+DR_ivacaftor,ivacaftor,Drug
+DR_azithromycin_dose_pack,Azithromycin Dose Pack,Drug
+DR_amikacin,amikacin,Drug
+DR_amikin,Amikin,Drug
+DR_aztreonam,aztreonam,Drug
+DR_tobi_podhaler,TOBI Podhaler,Drug
+DR_garamycin,Garamycin,Drug
+DR_pancreaze,Pancreaze,Drug
+DR_trikafta,Trikafta,Drug
+DR_gentamicin,gentamicin,Drug
+DR_ivacaftor__lumacaftor,ivacaftor / lumacaftor,Drug
+DR_bethkis,Bethkis,Drug
+DR_pertzye,Pertzye,Drug
+DR_azactam,Azactam,Drug
+DR_pancreatin,pancreatin,Drug
+DR_viokace,Viokace,Drug
+DR_alpha_e,Alpha E,Drug
+DR_amikin_pediatric,Amikin Pediatric,Drug
+DR_aquae,Aqua-E,Drug
+DR_aqua_geme,Aqua Gem-E,Drug
+DR_aquasol_e,Aquasol E,Drug
+DR_aquavitee,Aquavite-E,Drug
+DR_e400_clear,E-400 Clear,Drug
+DR_e600,E-600,Drug
+DR_egems,E-Gems,Drug
+DR_e_pherol,E Pherol,Drug
+DR_ivacaftor__tezacaftor,ivacaftor / tezacaftor,Drug
+DR_kitabis_pak,Kitabis Pak,Drug
+DR_bronchitol,Bronchitol,Drug
+DR_elexacaftor__ivacaftor__tezacaftor,elexacaftor / ivacaftor / tezacaftor,Drug
+DR_hivegilip,Hi-Vegi-Lip,Drug
+DR_mannitol,mannitol,Drug
+DR_pan2400,Pan-2400,Drug
+DR_pancreatin_4x,Pancreatin 4X,Drug
+DR_deferasirox,deferasirox,Drug
+DR_phentermine,phentermine,Drug
+DR_adipexp,Adipex-P,Drug
+DR_contrave,Contrave,Drug
+DR_desoxyn,Desoxyn,Drug
+DR_alli,Alli,Drug
+DR_bupropion,bupropion,Drug
+DR_xenical,Xenical,Drug
+DR_orlistat,orlistat,Drug
+DR_phendimetrazine,phendimetrazine,Drug
+DR_qsymia,Qsymia,Drug
+DR_diethylpropion,diethylpropion,Drug
+DR_saxenda,Saxenda,Drug
+DR_methamphetamine,methamphetamine,Drug
+DR_lorcaserin,lorcaserin,Drug
+DR_pregnyl,Pregnyl,Drug
+DR_phentermine__topiramate,phentermine / topiramate,Drug
+DR_bontril_pdm,Bontril PDM,Drug
+DR_chorionic_gonadotropin_hcg,chorionic gonadotropin (hcg),Drug
+DR_methylphenidate,methylphenidate,Drug
+DR_benzphetamine,benzphetamine,Drug
+DR_bupropion__naltrexone,bupropion / naltrexone,Drug
+DR_cimetidine,cimetidine,Drug
+DR_liraglutide,liraglutide,Drug
+DR_lomaira,Lomaira,Drug
+DR_amphetamine,amphetamine,Drug
+DR_attiplex_p,Atti-Plex P,Drug
+DR_desvenlafaxine,desvenlafaxine,Drug
+DR_equaline_acid_reducer,Equaline Acid Reducer,Drug
+DR_evekeo,Evekeo,Drug
+DR_tagamet_hb,Tagamet HB,Drug
+DR_cellulose__citric_acid,cellulose / citric acid,Drug
+DR_fendique_er,Fendique ER,Drug
+DR_fenfluramine,fenfluramine,Drug
+DR_aricept,Aricept,Drug
+DR_namenda,Namenda,Drug
+DR_donepezil,donepezil,Drug
+DR_memantine,memantine,Drug
+DR_exelon,Exelon,Drug
+DR_namenda_xr,Namenda XR,Drug
+DR_galantamine,galantamine,Drug
+DR_rivastigmine,rivastigmine,Drug
+DR_aricept_odt,Aricept ODT,Drug
+DR_namzaric,Namzaric,Drug
+DR_donepezil__memantine,donepezil / memantine,Drug
+DR_razadyne,Razadyne,Drug
+DR_razadyne_er,Razadyne ER,Drug
+DR_hydergine,Hydergine,Drug
+DR_ergoloid_mesylates,ergoloid mesylates,Drug
+DR_xenazine,Xenazine,Drug
+DR_austedo,Austedo,Drug
+DR_tetrabenazine,tetrabenazine,Drug
+DR_baclofen,baclofen,Drug
+DR_deutetrabenazine,deutetrabenazine,Drug
+DR_kuvan,Kuvan,Drug
+DR_sapropterin,sapropterin,Drug
+DR_palynziq,Palynziq,Drug
+DR_pegvaliase,pegvaliase,Drug
+DR_epoetin_alfa,epoetin alfa,Drug
+DR_multivitamin_with_iron,multivitamin with iron,Drug
+DR_procrit,Procrit,Drug
+DR_vitamin_b6,Vitamin B6,Drug
+DR_anadrol50,Anadrol-50,Drug
+DR_epogen,Epogen,Drug
+DR_ferralet_90,Ferralet 90,Drug
+DR_integra_plus,Integra Plus,Drug
+DR_pyridoxine,pyridoxine,Drug
+DR_integra,Integra,Drug
+DR_aminoxin,Aminoxin,Drug
+DR_ferocon,Ferocon,Drug
+DR_iron150,Iron-150,Drug
+DR_chromagen,Chromagen,Drug
+DR_integra_f,Integra F,Drug
+DR_biferarx,BiferaRx,Drug
+DR_ferrex_150_forte,Ferrex 150 Forte,Drug
+DR_oxymetholone,oxymetholone,Drug
+DR_revlimid,Revlimid,Drug
+DR_dialyvite,Dialyvite,Drug
+DR_fusion_plus,Fusion Plus,Drug
+DR_fe_c_tab_plus,FE C Tab Plus,Drug
+DR_ferrex_150_forte_plus,Ferrex 150 Forte Plus,Drug
+DR_lenalidomide,lenalidomide,Drug
+DR_multigen,Multigen,Drug
+DR_enlyte,EnLyte,Drug
+DR_ferrex_28,Ferrex 28,Drug
+DR_retacrit,Retacrit,Drug
+DR_ferrogels_forte,Ferrogels Forte,Drug
+DR_folitab_500,FoliTab 500,Drug
+DR_maxaron_forte,Maxaron Forte,Drug
+DR_multigen_plus,Multigen Plus,Drug
+DR_nephronfa,Nephron-FA,Drug
+DR_ferotrin,Ferotrin,Drug
+DR_hematogen_forte,Hematogen Forte,Drug
+DR_irospan_24__6,Irospan 24 / 6,Drug
+DR_multigen_folic,Multigen Folic,Drug
+DR_taron_forte,Taron Forte,Drug
+DR_tricon,Tricon,Drug
+DR_active_fe,Active Fe,Drug
+DR_feriva,FeRiva,Drug
+DR_ferivafa,FeRivaFA,Drug
+DR_iferex_150_forte,Iferex 150 Forte,Drug
+DR_luspatercept,luspatercept,Drug
+DR_mykidz_iron,MyKidz Iron,Drug
+DR_nufera,Nufera,Drug
+DR_reblozyl,Reblozyl,Drug
+DR_carbidopa__levodopa,carbidopa / levodopa,Drug
+DR_sinemet,Sinemet,Drug
+DR_amantadine,amantadine,Drug
+DR_sinemet_cr,Sinemet CR,Drug
+DR_rytary,Rytary,Drug
+DR_azilect,Azilect,Drug
+DR_levodopa,levodopa,Drug
+DR_gocovri,Gocovri,Drug
+DR_inbrija,Inbrija,Drug
+DR_ongentys,Ongentys,Drug
+DR_ropinirole,ropinirole,Drug
+DR_pramipexole,pramipexole,Drug
+DR_mirapex,Mirapex,Drug
+DR_requip,Requip,Drug
+DR_selegiline,selegiline,Drug
+DR_rasagiline,rasagiline,Drug
+DR_mirapex_er,Mirapex ER,Drug
+DR_neupro,Neupro,Drug
+DR_comtan,Comtan,Drug
+DR_requip_xl,Requip XL,Drug
+DR_benztropine,benztropine,Drug
+DR_cogentin,Cogentin,Drug
+DR_trihexyphenidyl,trihexyphenidyl,Drug
+DR_eldepryl,Eldepryl,Drug
+DR_entacapone,entacapone,Drug
+DR_stalevo,Stalevo,Drug
+DR_carbidopa__entacapone__levodopa,carbidopa / entacapone / levodopa,Drug
+DR_apokyn,Apokyn,Drug
+DR_duopa,Duopa,Drug
+DR_parcopa,Parcopa,Drug
+DR_rotigotine,rotigotine,Drug
+DR_stalevo_100,Stalevo 100,Drug
+DR_stalevo_150,Stalevo 150,Drug
+DR_zelapar,Zelapar,Drug
+DR_apomorphine,apomorphine,Drug
+DR_bromocriptine,bromocriptine,Drug
+DR_osmolex_er,Osmolex ER,Drug
+DR_parlodel,Parlodel,Drug
+DR_belladonna,belladonna,Drug
+DR_safinamide,safinamide,Drug
+DR_stalevo_50,Stalevo 50,Drug
+DR_stalevo_75,Stalevo 75,Drug
+DR_stalevo_125,Stalevo 125,Drug
+DR_stalevo_200,Stalevo 200,Drug
+DR_tasmar,Tasmar,Drug
+DR_tolcapone,tolcapone,Drug
+DR_xadago,Xadago,Drug
+DR_belladonna_tincture,Belladonna Tincture,Drug
+DR_istradefylline,istradefylline,Drug
+DR_kynmobi,Kynmobi,Drug
+DR_nourianz,Nourianz,Drug
+DR_opicapone,opicapone,Drug
+GN_il6,IL6,Gene
+GN_nod2,NOD2,Gene
+GN_sczd12,SCZD12,Gene
+GN_mthfr,MTHFR,Gene
+GN_chi3l1,CHI3L1,Gene
+GN_disc2,DISC2,Gene
+GN_syn2,SYN2,Gene
+GN_drd3,DRD3,Gene
+GN_sczd1,SCZD1,Gene
+GN_sczd3,SCZD3,Gene
+GN_sczd5,SCZD5,Gene
+GN_sczd6,SCZD6,Gene
+GN_sczd11,SCZD11,Gene
+GN_sczd2,SCZD2,Gene
+GN_htr2a,HTR2A,Gene
+GN_sczd7,SCZD7,Gene
+GN_daoa,DAOA,Gene
+GN_sczd8,SCZD8,Gene
+GN_comt,COMT,Gene
+GN_rtn4r,RTN4R,Gene
+GN_apol4,APOL4,Gene
+GN_apol2,APOL2,Gene
+GN_hlac,HLA-C,Gene
+GN_card14,CARD14,Gene
+GN_psors3,PSORS3,Gene
+GN_psors4,PSORS4,Gene
+GN_psors5,PSORS5,Gene
+GN_psors6,PSORS6,Gene
+GN_psors7,PSORS7,Gene
+GN_psors8,PSORS8,Gene
+GN_psors9,PSORS9,Gene
+GN_psors10,PSORS10,Gene
+GN_psors11,PSORS11,Gene
+GN_psors12,PSORS12,Gene
+GN_traf3ip2,TRAF3IP2,Gene
+GN_il36rn,IL36RN,Gene
+GN_ap1s3,AP1S3,Gene
+GN_ra,RA,Gene
+GN_tlr5,TLR5,Gene
+GN_atpls,ATPLS,Gene
+GN_ibd7,IBD7,Gene
+GN_il23r,IL23R,Gene
+GN_ibd23,IBD23,Gene
+GN_inava,INAVA,Gene
+GN_atg16l1,ATG16L1,Gene
+GN_ibd9,IBD9,Gene
+GN_ibd12,IBD12,Gene
+GN_ibd18,IBD18,Gene
+GN_ibd5,IBD5,Gene
+GN_irgm,IRGM,Gene
+GN_ibd3,IBD3,Gene
+GN_abcb1,ABCB1,Gene
+GN_ibd11,IBD11,Gene
+GN_irf5,IRF5,Gene
+GN_ibd16,IBD16,Gene
+GN_ibd15,IBD15,Gene
+GN_ibd20,IBD20,Gene
+GN_il10ra,IL10RA,Gene
+GN_ibd2,IBD2,Gene
+GN_ibd26,IBD26,Gene
+GN_ibd27,IBD27,Gene
+GN_ibd4,IBD4,Gene
+GN_ibd8,IBD8,Gene
+GN_ibd22,IBD22,Gene
+GN_ibd21,IBD21,Gene
+GN_ibd6,IBD6,Gene
+GN_card8,CARD8,Gene
+GN_ibd24,IBD24,Gene
+GN_crfb4,CRFB4,Gene
+GN_pdcd1,PDCD1,Gene
+GN_ms4,MS4,Gene
+GN_ms3,MS3,Gene
+GN_hladrb1,HLA-DRB1,Gene
+GN_hladqb1,HLA-DQB1,Gene
+GN_ms2,MS2,Gene
+GN_tnfrsf1a,TNFRSF1A,Gene
+GN_scn3a,SCN3A,Gene
+GN_nprl2,NPRL2,Gene
+GN_nprl3,NPRL3,Gene
+GN_depdc5,DEPDC5,Gene
+GN_prdm16,PRDM16,Gene
+GN_nexn,NEXN,Gene
+GN_lmna,LMNA,Gene
+GN_tnnt2,TNNT2,Gene
+GN_psen2,PSEN2,Gene
+GN_actn2,ACTN2,Gene
+GN_cmd1h,CMD1H,Gene
+GN_ttn,TTN,Gene
+GN_des,DES,Gene
+GN_raf1,RAF1,Gene
+GN_scn5a,SCN5A,Gene
+GN_tnnc1,TNNC1,Gene
+GN_sdha,SDHA,Gene
+GN_sgcd,SGCD,Gene
+GN_cmd1k,CMD1K,Gene
+GN_lama4,LAMA4,Gene
+GN_pln,PLN,Gene
+GN_eya4,EYA4,Gene
+GN_gatad1,GATAD1,Gene
+GN_cmd1q,CMD1Q,Gene
+GN_cmd1b,CMD1B,Gene
+GN_fktn,FKTN,Gene
+GN_mypn,MYPN,Gene
+GN_vcl,VCL,Gene
+GN_ldb3,LDB3,Gene
+GN_rbm20,RBM20,Gene
+GN_bag3,BAG3,Gene
+GN_csrp3,CSRP3,Gene
+GN_mybpc3,MYBPC3,Gene
+GN_cryab,CRYAB,Gene
+GN_abcc9,ABCC9,Gene
+GN_myh6,MYH6,Gene
+GN_myh7,MYH7,Gene
+GN_psen1,PSEN1,Gene
+GN_actc1,ACTC1,Gene
+GN_tpm1,TPM1,Gene
+GN_dsg2,DSG2,Gene
+GN_tnni3,TNNI3,Gene
+GN_dmd,DMD,Gene
+GN_kcnk3,KCNK3,Gene
+GN_bmpr2,BMPR2,Gene
+GN_cav1,CAV1,Gene
+GN_madh9,MADH9,Gene
+GN_pphr,PPHR,Gene
+GN_cftr,CFTR,Gene
+GN_hjv,HJV,Gene
+GN_slc40a1,SLC40A1,Gene
+GN_hfe,HFE,Gene
+GN_tfr2,TFR2,Gene
+GN_fth1,FTH1,Gene
+GN_hamp,HAMP,Gene
+GN_bmp2,BMP2,Gene
+GN_hfea,HFEA,Gene
+GN_il1rn,IL1RN,Gene
+GN_vegf,VEGF,Gene
+GN_sod2,SOD2,Gene
+GN_pon1,PON1,Gene
+GN_epo,EPO,Gene
+GN_ace,ACE,Gene
+GN_iddm1,IDDM1,Gene
+GN_cela2a,CELA2A,Gene
+GN_aoms1,AOMS1,Gene
+GN_mttp,MTTP,Gene
+GN_aoms2,AOMS2,Gene
+GN_dyrk1b,DYRK1B,Gene
+GN_apoe,APOE,Gene
+GN_nos3,NOS3,Gene
+GN_plau,PLAU,Gene
+GN_a2m,A2M,Gene
+GN_mpo,MPO,Gene
+GN_app,APP,Gene
+GN_ad5,AD5,Gene
+GN_ad6,AD6,Gene
+GN_ad7,AD7,Gene
+GN_ad8,AD8,Gene
+GN_abca7,ABCA7,Gene
+GN_ad10,AD10,Gene
+GN_ad11,AD11,Gene
+GN_adam10,ADAM10,Gene
+GN_htt,HTT,Gene
+GN_pah,PAH,Gene
+GN_hbb,HBB,Gene
+GN_nt5c3a,NT5C3A,Gene
+GN_tmprss6,TMPRSS6,Gene
+GN_c15orf41,C15orf41,Gene
+GN_cdan1,CDAN1,Gene
+GN_cdan3,CDAN3,Gene
+GN_klf1,KLF1,Gene
+GN_sec23b,SEC23B,Gene
+GN_dj1,DJ1,Gene
+GN_atp13a2,ATP13A2,Gene
+GN_pink1,PINK1,Gene
+GN_park10,PARK10,Gene
+GN_dnajc6,DNAJC6,Gene
+GN_gba,GBA,Gene
+GN_park16,PARK16,Gene
+GN_park3,PARK3,Gene
+GN_htra2,HTRA2,Gene
+GN_gigyf2,GIGYF2,Gene
+GN_park21,PARK21,Gene
+GN_eif4g1,EIF4G1,Gene
+GN_uchl1,UCHL1,Gene
+GN_snca,SNCA,Gene
+GN_adh1c,ADH1C,Gene
+GN_prkn,PRKN,Gene
+GN_tbp,TBP,Gene
+GN_chchd2,CHCHD2,Gene
+GN_lrrk2,LRRK2,Gene
+GN_atxn2,ATXN2,Gene
+GN_atxn8os,ATXN8OS,Gene
+GN_vps13c,VPS13C,Gene
+GN_vps35,VPS35,Gene
+GN_mapt,MAPT,Gene
+GN_synj1,SYNJ1,Gene
+GN_fbxo7,FBXO7,Gene
+GN_pla2g6,PLA2G6,Gene
+GN_park12,PARK12,Gene
+GN_glud2,GLUD2,Gene

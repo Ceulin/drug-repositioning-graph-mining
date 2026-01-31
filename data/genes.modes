@@ -1,0 +1,63 @@
+:- determination(upgrade/1,'gene Name'/2).
+:- determination(upgrade/1,'gene OMIM'/2).
+:- determination(upgrade/1,'gene Location'/2).
+:- determination(upgrade/1,'disease Id'/2).
+:- determination(upgrade/1,diagnostic/2).
+:- determination(upgrade/1,transmition/2).
+
+:- modeh(*,upgrade(+'gene ID')).
+:- modeb(*,'gene Name'(+'gene ID',-'gene Name')).
+:- modeb(*,'gene Name'(+'gene ID',#'gene Name')).
+:- modeb(*,'gene OMIM'(+'gene ID',-'gene OMIM')).
+:- modeb(*,'gene OMIM'(+'gene ID',#'gene OMIM')).
+:- modeb(*,'gene Location'(+'gene ID',-'gene Location')).
+:- modeb(*,'gene Location'(+'gene ID',#'gene Location')).
+:- modeb(*,'disease Id'(+'gene ID',-'disease Id')).
+:- modeb(*,'disease Id'(+'gene ID',#'disease Id')).
+:- modeb(*,diagnostic(+'gene ID',-diagnostic)).
+:- modeb(*,diagnostic(+'gene ID',#diagnostic)).
+:- modeb(*,transmition(+'gene ID',-transmition)).
+:- modeb(*,transmition(+'gene ID',#transmition)).
+
+:- determination(upgrade/1,'gene Name'/2).
+:- determination(upgrade/1,'gene OMIM'/2).
+:- determination(upgrade/1,'gene Location'/2).
+:- determination(upgrade/1,'disease Id'/2).
+:- determination(upgrade/1,diagnostic/2).
+:- determination(upgrade/1,transmition/2).
+
+:- modeh(*,upgrade(+'gene ID')).
+:- modeb(*,'gene Name'(+'gene ID',-'gene Name')).
+:- modeb(*,'gene Name'(+'gene ID',#'gene Name')).
+:- modeb(*,'gene OMIM'(+'gene ID',-'gene OMIM')).
+:- modeb(*,'gene OMIM'(+'gene ID',#'gene OMIM')).
+:- modeb(*,'gene Location'(+'gene ID',-'gene Location')).
+:- modeb(*,'gene Location'(+'gene ID',#'gene Location')).
+:- modeb(*,'disease Id'(+'gene ID',-'disease Id')).
+:- modeb(*,'disease Id'(+'gene ID',#'disease Id')).
+:- modeb(*,diagnostic(+'gene ID',-diagnostic)).
+:- modeb(*,diagnostic(+'gene ID',#diagnostic)).
+:- modeb(*,transmition(+'gene ID',-transmition)).
+:- modeb(*,transmition(+'gene ID',#transmition)).
+
+:- determination(upgrade/1,'gene Name'/2).
+:- determination(upgrade/1,'gene OMIM'/2).
+:- determination(upgrade/1,'gene Location'/2).
+:- determination(upgrade/1,'disease Id'/2).
+:- determination(upgrade/1,diagnostic/2).
+:- determination(upgrade/1,transmition/2).
+
+:- modeh(*,upgrade(+'gene ID')).
+:- modeb(*,'gene Name'(+'gene ID',-'gene Name')).
+:- modeb(*,'gene Name'(+'gene ID',#'gene Name')).
+:- modeb(*,'gene OMIM'(+'gene ID',-'gene OMIM')).
+:- modeb(*,'gene OMIM'(+'gene ID',#'gene OMIM')).
+:- modeb(*,'gene Location'(+'gene ID',-'gene Location')).
+:- modeb(*,'gene Location'(+'gene ID',#'gene Location')).
+:- modeb(*,'disease Id'(+'gene ID',-'disease Id')).
+:- modeb(*,'disease Id'(+'gene ID',#'disease Id')).
+:- modeb(*,diagnostic(+'gene ID',-diagnostic)).
+:- modeb(*,diagnostic(+'gene ID',#diagnostic)).
+:- modeb(*,transmition(+'gene ID',-transmition)).
+:- modeb(*,transmition(+'gene ID',#transmition)).
+

@@ -1,0 +1,3822 @@
+'gene Name'(1,'POLIOVIRUS RECEPTOR').
+'gene OMIM'(1,' PVR').
+'gene Location'(1,173850).
+'disease Id'(1,'19q13.31   ').
+diagnostic(1,1).
+transmition(1,'Pm').
+'gene Name'(2,'IL6').
+'gene OMIM'(2,147620).
+'gene Location'(2,'7p15.3').
+'disease Id'(2,2).
+diagnostic(2,'IBD').
+transmition(2,'Mul').
+'gene Name'(3,'NOD2').
+'gene OMIM'(3,605956).
+'gene Location'(3,'16q12.1').
+'disease Id'(3,2).
+diagnostic(3,'IBD').
+transmition(3,'Mul').
+'gene Name'(4,'SCZD12').
+'gene OMIM'(4,608543).
+'gene Location'(4,'1p36.2').
+'disease Id'(4,3).
+diagnostic(4,'Sc').
+transmition(4,'AD').
+'gene Name'(5,'MTHFR').
+'gene OMIM'(5,607093).
+'gene Location'(5,'1p36.22').
+'disease Id'(5,3).
+diagnostic(5,'Sc').
+transmition(5,'AD').
+'gene Name'(6,'CHI3L1').
+'gene OMIM'(6,601525).
+'gene Location'(6,'1q32.1').
+'disease Id'(6,3).
+diagnostic(6,'Sc').
+transmition(6,'AD').
+'gene Name'(7,'DISC2').
+'gene OMIM'(7,606271).
+'gene Location'(7,'1q42.2').
+'disease Id'(7,3).
+diagnostic(7,'Sc').
+transmition(7,'AD').
+'gene Name'(8,'SYN2').
+'gene OMIM'(8,600755).
+'gene Location'(8,'3p25.2').
+'disease Id'(8,3).
+diagnostic(8,'Sc').
+transmition(8,'AD').
+'gene Name'(9,'DRD3').
+'gene OMIM'(9,126451).
+'gene Location'(9,'3q13.31').
+'disease Id'(9,3).
+diagnostic(9,'Sc').
+transmition(9,'AD').
+'gene Name'(10,'SCZD1').
+'gene OMIM'(10,181510).
+'gene Location'(10,'5q23-q35').
+'disease Id'(10,3).
+diagnostic(10,'Sc').
+transmition(10,'AD').
+'gene Name'(11,'SCZD3').
+'gene OMIM'(11,600511).
+'gene Location'(11,'6p23').
+'disease Id'(11,3).
+diagnostic(11,'Sc').
+transmition(11,'AD').
+'gene Name'(12,'SCZD5').
+'gene OMIM'(12,603175).
+'gene Location'(12,'6q13-q26').
+'disease Id'(12,3).
+diagnostic(12,'Sc').
+transmition(12,'AD').
+'gene Name'(13,'SCZD6').
+'gene OMIM'(13,603013).
+'gene Location'(13,'8p21').
+'disease Id'(13,3).
+diagnostic(13,'Sc').
+transmition(13,'AD').
+'gene Name'(14,'SCZD11').
+'gene OMIM'(14,608078).
+'gene Location'(14,'10q22.3').
+'disease Id'(14,3).
+diagnostic(14,'Sc').
+transmition(14,'AD').
+'gene Name'(15,'SCZD2').
+'gene OMIM'(15,603342).
+'gene Location'(15,'11q14-q21').
+'disease Id'(15,3).
+diagnostic(15,'Sc').
+transmition(15,'AD').
+'gene Name'(16,'HTR2A').
+'gene OMIM'(16,182135).
+'gene Location'(16,'13q14.2').
+'disease Id'(16,3).
+diagnostic(16,'Sc').
+transmition(16,'AD').
+'gene Name'(17,'SCZD7').
+'gene OMIM'(17,603176).
+'gene Location'(17,'13q32').
+'disease Id'(17,3).
+diagnostic(17,'Sc').
+transmition(17,'AD').
+'gene Name'(18,'DAOA').
+'gene OMIM'(18,607408).
+'gene Location'(18,'13q33.2').
+'disease Id'(18,3).
+diagnostic(18,'Sc').
+transmition(18,'AD').
+'gene Name'(19,'SCZD8').
+'gene OMIM'(19,603206).
+'gene Location'(19,'18p').
+'disease Id'(19,3).
+diagnostic(19,'Sc').
+transmition(19,'AD').
+'gene Name'(20,'COMT').
+'gene OMIM'(20,116790).
+'gene Location'(20,'22q11.21').
+'disease Id'(20,3).
+diagnostic(20,'Sc').
+transmition(20,'AD').
+'gene Name'(21,'RTN4R').
+'gene OMIM'(21,605566).
+'gene Location'(21,'22q11.21').
+'disease Id'(21,3).
+diagnostic(21,'Sc').
+transmition(21,'AD').
+'gene Name'(22,'APOL4').
+'gene OMIM'(22,607254).
+'gene Location'(22,'22q12.3').
+'disease Id'(22,3).
+diagnostic(22,'Sc').
+transmition(22,'AD').
+'gene Name'(23,'APOL2').
+'gene OMIM'(23,607252).
+'gene Location'(23,'22q12.3').
+'disease Id'(23,3).
+diagnostic(23,'Sc').
+transmition(23,'AD').
+'gene Name'(24,'HLA-C').
+'gene OMIM'(24,142840).
+'gene Location'(24,'6p21.33').
+'disease Id'(24,4).
+diagnostic(24,'Ps').
+transmition(24,'Mul').
+'gene Name'(25,'CARD14').
+'gene OMIM'(25,607211).
+'gene Location'(25,'17q25.3').
+'disease Id'(25,5).
+diagnostic(25,'Ps').
+transmition(25,'AD').
+'gene Name'(26,'PSORS3').
+'gene OMIM'(26,601454).
+'gene Location'(26,'4q').
+'disease Id'(26,6).
+diagnostic(26,'Ps').
+'gene Name'(26,'PSORS3').
+'gene OMIM'(26,601454).
+'gene Location'(26,'4q').
+'disease Id'(26,6).
+diagnostic(26,'Ps').
+'gene Name'(26,'PSORS3').
+'gene OMIM'(26,601454).
+'gene Location'(26,'4q').
+'disease Id'(26,6).
+diagnostic(26,'Ps').
+'gene Name'(25,'CARD14').
+'gene OMIM'(25,607211).
+'gene Location'(25,'17q25.3').
+'disease Id'(25,5).
+diagnostic(25,'Ps').
+transmition(25,'AD').
+'gene Name'(27,'PSORS4').
+'gene OMIM'(27,603935).
+'gene Location'(27,'1q21').
+'disease Id'(27,7).
+diagnostic(27,'Ps').
+'gene Name'(27,'PSORS4').
+'gene OMIM'(27,603935).
+'gene Location'(27,'1q21').
+'disease Id'(27,7).
+diagnostic(27,'Ps').
+'gene Name'(27,'PSORS4').
+'gene OMIM'(27,603935).
+'gene Location'(27,'1q21').
+'disease Id'(27,7).
+diagnostic(27,'Ps').
+'gene Name'(25,'CARD14').
+'gene OMIM'(25,607211).
+'gene Location'(25,'17q25.3').
+'disease Id'(25,5).
+diagnostic(25,'Ps').
+transmition(25,'AD').
+'gene Name'(28,'PSORS5').
+'gene OMIM'(28,604316).
+'gene Location'(28,'3q21').
+'disease Id'(28,8).
+diagnostic(28,'Ps').
+'gene Name'(28,'PSORS5').
+'gene OMIM'(28,604316).
+'gene Location'(28,'3q21').
+'disease Id'(28,8).
+diagnostic(28,'Ps').
+'gene Name'(28,'PSORS5').
+'gene OMIM'(28,604316).
+'gene Location'(28,'3q21').
+'disease Id'(28,8).
+diagnostic(28,'Ps').
+'gene Name'(24,'HLA-C').
+'gene OMIM'(24,142840).
+'gene Location'(24,'6p21.33').
+'disease Id'(24,4).
+diagnostic(24,'Ps').
+transmition(24,'Mul').
+'gene Name'(29,'PSORS6').
+'gene OMIM'(29,605364).
+'gene Location'(29,'19p13').
+'disease Id'(29,9).
+diagnostic(29,'Ps').
+'gene Name'(29,'PSORS6').
+'gene OMIM'(29,605364).
+'gene Location'(29,'19p13').
+'disease Id'(29,9).
+diagnostic(29,'Ps').
+'gene Name'(29,'PSORS6').
+'gene OMIM'(29,605364).
+'gene Location'(29,'19p13').
+'disease Id'(29,9).
+diagnostic(29,'Ps').
+'gene Name'(24,'HLA-C').
+'gene OMIM'(24,142840).
+'gene Location'(24,'6p21.33').
+'disease Id'(24,4).
+diagnostic(24,'Ps').
+transmition(24,'Mul').
+'gene Name'(30,'PSORS7').
+'gene OMIM'(30,605606).
+'gene Location'(30,'1p').
+'disease Id'(30,10).
+diagnostic(30,'Ps').
+'gene Name'(30,'PSORS7').
+'gene OMIM'(30,605606).
+'gene Location'(30,'1p').
+'disease Id'(30,10).
+diagnostic(30,'Ps').
+'gene Name'(30,'PSORS7').
+'gene OMIM'(30,605606).
+'gene Location'(30,'1p').
+'disease Id'(30,10).
+diagnostic(30,'Ps').
+'gene Name'(23,'APOL2').
+'gene OMIM'(23,607252).
+'gene Location'(23,'22q12.3').
+'disease Id'(23,3).
+diagnostic(23,'Sc').
+transmition(23,'AD').
+'gene Name'(31,'PSORS8').
+'gene OMIM'(31,610707).
+'gene Location'(31,'16q').
+'disease Id'(31,11).
+diagnostic(31,'Ps').
+'gene Name'(31,'PSORS8').
+'gene OMIM'(31,610707).
+'gene Location'(31,'16q').
+'disease Id'(31,11).
+diagnostic(31,'Ps').
+'gene Name'(31,'PSORS8').
+'gene OMIM'(31,610707).
+'gene Location'(31,'16q').
+'disease Id'(31,11).
+diagnostic(31,'Ps').
+'gene Name'(23,'APOL2').
+'gene OMIM'(23,607252).
+'gene Location'(23,'22q12.3').
+'disease Id'(23,3).
+diagnostic(23,'Sc').
+transmition(23,'AD').
+'gene Name'(32,'PSORS9').
+'gene OMIM'(32,607857).
+'gene Location'(32,'4q31-q34').
+'disease Id'(32,12).
+diagnostic(32,'Ps').
+'gene Name'(32,'PSORS9').
+'gene OMIM'(32,607857).
+'gene Location'(32,'4q31-q34').
+'disease Id'(32,12).
+diagnostic(32,'Ps').
+'gene Name'(32,'PSORS9').
+'gene OMIM'(32,607857).
+'gene Location'(32,'4q31-q34').
+'disease Id'(32,12).
+diagnostic(32,'Ps').
+'gene Name'(22,'APOL4').
+'gene OMIM'(22,607254).
+'gene Location'(22,'22q12.3').
+'disease Id'(22,3).
+diagnostic(22,'Sc').
+transmition(22,'AD').
+'gene Name'(33,'PSORS10').
+'gene OMIM'(33,612410).
+'gene Location'(33,'18p11.23').
+'disease Id'(33,13).
+diagnostic(33,'Ps').
+'gene Name'(33,'PSORS10').
+'gene OMIM'(33,612410).
+'gene Location'(33,'18p11.23').
+'disease Id'(33,13).
+diagnostic(33,'Ps').
+'gene Name'(33,'PSORS10').
+'gene OMIM'(33,612410).
+'gene Location'(33,'18p11.23').
+'disease Id'(33,13).
+diagnostic(33,'Ps').
+'gene Name'(22,'APOL4').
+'gene OMIM'(22,607254).
+'gene Location'(22,'22q12.3').
+'disease Id'(22,3).
+diagnostic(22,'Sc').
+transmition(22,'AD').
+'gene Name'(34,'PSORS11').
+'gene OMIM'(34,612599).
+'gene Location'(34,'5q31.1-q33.1').
+'disease Id'(34,14).
+diagnostic(34,'Ps').
+'gene Name'(34,'PSORS11').
+'gene OMIM'(34,612599).
+'gene Location'(34,'5q31.1-q33.1').
+'disease Id'(34,14).
+diagnostic(34,'Ps').
+'gene Name'(34,'PSORS11').
+'gene OMIM'(34,612599).
+'gene Location'(34,'5q31.1-q33.1').
+'disease Id'(34,14).
+diagnostic(34,'Ps').
+'gene Name'(21,'RTN4R').
+'gene OMIM'(21,605566).
+'gene Location'(21,'22q11.21').
+'disease Id'(21,3).
+diagnostic(21,'Sc').
+transmition(21,'AD').
+'gene Name'(35,'PSORS12').
+'gene OMIM'(35,607043).
+'gene Location'(35,'20q13').
+'disease Id'(35,15).
+diagnostic(35,'Ps').
+'gene Name'(35,'PSORS12').
+'gene OMIM'(35,607043).
+'gene Location'(35,'20q13').
+'disease Id'(35,15).
+diagnostic(35,'Ps').
+'gene Name'(35,'PSORS12').
+'gene OMIM'(35,607043).
+'gene Location'(35,'20q13').
+'disease Id'(35,15).
+diagnostic(35,'Ps').
+'gene Name'(21,'RTN4R').
+'gene OMIM'(21,605566).
+'gene Location'(21,'22q11.21').
+'disease Id'(21,3).
+diagnostic(21,'Sc').
+transmition(21,'AD').
+'gene Name'(36,'TRAF3IP2').
+'gene OMIM'(36,607043).
+'gene Location'(36,'6q21').
+'disease Id'(36,16).
+diagnostic(36,'Ps').
+'gene Name'(36,'TRAF3IP2').
+'gene OMIM'(36,607043).
+'gene Location'(36,'6q21').
+'disease Id'(36,16).
+diagnostic(36,'Ps').
+'gene Name'(36,'TRAF3IP2').
+'gene OMIM'(36,607043).
+'gene Location'(36,'6q21').
+'disease Id'(36,16).
+diagnostic(36,'Ps').
+'gene Name'(20,'COMT').
+'gene OMIM'(20,116790).
+'gene Location'(20,'22q11.21').
+'disease Id'(20,3).
+diagnostic(20,'Sc').
+transmition(20,'AD').
+'gene Name'(37,'IL36RN').
+'gene OMIM'(37,605507).
+'gene Location'(37,'2q14.1').
+'disease Id'(37,17).
+diagnostic(37,'Ps').
+transmition(37,'AR').
+'gene Name'(38,'AP1S3').
+'gene OMIM'(38,615781).
+'gene Location'(38,'2q36.1').
+'disease Id'(38,18).
+diagnostic(38,'Ps').
+transmition(38,'AD').
+'gene Name'(39,'RA').
+'gene OMIM'(39,180300).
+'gene Location'(39,'6q23').
+'disease Id'(39,20).
+diagnostic(39,'RE').
+'gene Name'(39,'RA').
+'gene OMIM'(39,180300).
+'gene Location'(39,'6q23').
+'disease Id'(39,20).
+diagnostic(39,'RE').
+'gene Name'(39,'RA').
+'gene OMIM'(39,180300).
+'gene Location'(39,'6q23').
+'disease Id'(39,20).
+diagnostic(39,'RE').
+'gene Name'(38,'AP1S3').
+'gene OMIM'(38,615781).
+'gene Location'(38,'2q36.1').
+'disease Id'(38,18).
+diagnostic(38,'Ps').
+transmition(38,'AD').
+'gene Name'(40,'TLR5').
+'gene OMIM'(40,603031).
+'gene Location'(40,'1q41').
+'disease Id'(40,21).
+diagnostic(40,'Lu').
+'gene Name'(40,'TLR5').
+'gene OMIM'(40,603031).
+'gene Location'(40,'1q41').
+'disease Id'(40,21).
+diagnostic(40,'Lu').
+'gene Name'(40,'TLR5').
+'gene OMIM'(40,603031).
+'gene Location'(40,'1q41').
+'disease Id'(40,21).
+diagnostic(40,'Lu').
+'gene Name'(38,'AP1S3').
+'gene OMIM'(38,615781).
+'gene Location'(38,'2q36.1').
+'disease Id'(38,18).
+diagnostic(38,'Ps').
+transmition(38,'AD').
+'gene Name'(41,'ATPLS').
+'gene OMIM'(41,107320).
+'gene Location'(41,'6p21.3').
+'disease Id'(41,22).
+diagnostic(41,'AS').
+transmition(41,'AD').
+'gene Name'(42,'IBD7').
+'gene OMIM'(42,605225).
+'gene Location'(42,1.3600000000000001).
+'disease Id'(42,23).
+diagnostic(42,'IBD').
+'gene Name'(42,'IBD7').
+'gene OMIM'(42,605225).
+'gene Location'(42,1.3600000000000001).
+'disease Id'(42,23).
+diagnostic(42,'IBD').
+'gene Name'(42,'IBD7').
+'gene OMIM'(42,605225).
+'gene Location'(42,1.3600000000000001).
+'disease Id'(42,23).
+diagnostic(42,'IBD').
+'gene Name'(41,'ATPLS').
+'gene OMIM'(41,107320).
+'gene Location'(41,'6p21.3').
+'disease Id'(41,22).
+diagnostic(41,'AS').
+transmition(41,'AD').
+'gene Name'(43,'IL23R').
+'gene OMIM'(43,607562).
+'gene Location'(43,'1p31.3').
+'disease Id'(43,51).
+diagnostic(43,'IBD').
+'gene Name'(43,'IL23R').
+'gene OMIM'(43,607562).
+'gene Location'(43,'1p31.3').
+'disease Id'(43,51).
+diagnostic(43,'IBD').
+'gene Name'(43,'IL23R').
+'gene OMIM'(43,607562).
+'gene Location'(43,'1p31.3').
+'disease Id'(43,51).
+diagnostic(43,'IBD').
+'gene Name'(41,'ATPLS').
+'gene OMIM'(41,107320).
+'gene Location'(41,'6p21.3').
+'disease Id'(41,22).
+diagnostic(41,'AS').
+transmition(41,'AD').
+'gene Name'(44,'IBD23').
+'gene OMIM'(44,612381).
+'gene Location'(44,'1q32.1').
+'disease Id'(44,24).
+diagnostic(44,'IBD').
+'gene Name'(44,'IBD23').
+'gene OMIM'(44,612381).
+'gene Location'(44,'1q32.1').
+'disease Id'(44,24).
+diagnostic(44,'IBD').
+'gene Name'(44,'IBD23').
+'gene OMIM'(44,612381).
+'gene Location'(44,'1q32.1').
+'disease Id'(44,24).
+diagnostic(44,'IBD').
+'gene Name'(37,'IL36RN').
+'gene OMIM'(37,605507).
+'gene Location'(37,'2q14.1').
+'disease Id'(37,17).
+diagnostic(37,'Ps').
+transmition(37,'AR').
+'gene Name'(45,'INAVA').
+'gene OMIM'(45,618051).
+'gene Location'(45,'1q32.1').
+'disease Id'(45,25).
+diagnostic(45,'IBD').
+'gene Name'(45,'INAVA').
+'gene OMIM'(45,618051).
+'gene Location'(45,'1q32.1').
+'disease Id'(45,25).
+diagnostic(45,'IBD').
+'gene Name'(45,'INAVA').
+'gene OMIM'(45,618051).
+'gene Location'(45,'1q32.1').
+'disease Id'(45,25).
+diagnostic(45,'IBD').
+'gene Name'(37,'IL36RN').
+'gene OMIM'(37,605507).
+'gene Location'(37,'2q14.1').
+'disease Id'(37,17).
+diagnostic(37,'Ps').
+transmition(37,'AR').
+'gene Name'(46,'ATG16L1').
+'gene OMIM'(46,610767).
+'gene Location'(46,'2q37.1').
+'disease Id'(46,26).
+diagnostic(46,'IBD').
+'gene Name'(46,'ATG16L1').
+'gene OMIM'(46,610767).
+'gene Location'(46,'2q37.1').
+'disease Id'(46,26).
+diagnostic(46,'IBD').
+'gene Name'(46,'ATG16L1').
+'gene OMIM'(46,610767).
+'gene Location'(46,'2q37.1').
+'disease Id'(46,26).
+diagnostic(46,'IBD').
+'gene Name'(20,'COMT').
+'gene OMIM'(20,116790).
+'gene Location'(20,'22q11.21').
+'disease Id'(20,3).
+diagnostic(20,'Sc').
+transmition(20,'AD').
+'gene Name'(47,'IBD9').
+'gene OMIM'(47,608448).
+'gene Location'(47,'3p26').
+'disease Id'(47,27).
+diagnostic(47,'IBD').
+'gene Name'(47,'IBD9').
+'gene OMIM'(47,608448).
+'gene Location'(47,'3p26').
+'disease Id'(47,27).
+diagnostic(47,'IBD').
+'gene Name'(47,'IBD9').
+'gene OMIM'(47,608448).
+'gene Location'(47,'3p26').
+'disease Id'(47,27).
+diagnostic(47,'IBD').
+'gene Name'(19,'SCZD8').
+'gene OMIM'(19,603206).
+'gene Location'(19,'18p').
+'disease Id'(19,3).
+diagnostic(19,'Sc').
+transmition(19,'AD').
+'gene Name'(48,'IBD12').
+'gene OMIM'(48,612241).
+'gene Location'(48,'3p21.3').
+'disease Id'(48,28).
+diagnostic(48,'IBD').
+'gene Name'(48,'IBD12').
+'gene OMIM'(48,612241).
+'gene Location'(48,'3p21.3').
+'disease Id'(48,28).
+diagnostic(48,'IBD').
+'gene Name'(48,'IBD12').
+'gene OMIM'(48,612241).
+'gene Location'(48,'3p21.3').
+'disease Id'(48,28).
+diagnostic(48,'IBD').
+'gene Name'(19,'SCZD8').
+'gene OMIM'(19,603206).
+'gene Location'(19,'18p').
+'disease Id'(19,3).
+diagnostic(19,'Sc').
+transmition(19,'AD').
+'gene Name'(49,'IBD18').
+'gene OMIM'(49,612262).
+'gene Location'(49,'5p13.1').
+'disease Id'(49,29).
+diagnostic(49,'IBD').
+'gene Name'(49,'IBD18').
+'gene OMIM'(49,612262).
+'gene Location'(49,'5p13.1').
+'disease Id'(49,29).
+diagnostic(49,'IBD').
+'gene Name'(49,'IBD18').
+'gene OMIM'(49,612262).
+'gene Location'(49,'5p13.1').
+'disease Id'(49,29).
+diagnostic(49,'IBD').
+'gene Name'(18,'DAOA').
+'gene OMIM'(18,607408).
+'gene Location'(18,'13q33.2').
+'disease Id'(18,3).
+diagnostic(18,'Sc').
+transmition(18,'AD').
+'gene Name'(50,'IBD5').
+'gene OMIM'(50,606348).
+'gene Location'(50,'5q31').
+'disease Id'(50,30).
+diagnostic(50,'IBD').
+'gene Name'(50,'IBD5').
+'gene OMIM'(50,606348).
+'gene Location'(50,'5q31').
+'disease Id'(50,30).
+diagnostic(50,'IBD').
+'gene Name'(50,'IBD5').
+'gene OMIM'(50,606348).
+'gene Location'(50,'5q31').
+'disease Id'(50,30).
+diagnostic(50,'IBD').
+'gene Name'(18,'DAOA').
+'gene OMIM'(18,607408).
+'gene Location'(18,'13q33.2').
+'disease Id'(18,3).
+diagnostic(18,'Sc').
+transmition(18,'AD').
+'gene Name'(51,'IRGM').
+'gene OMIM'(51,608212).
+'gene Location'(51,'5q33.1').
+'disease Id'(51,31).
+diagnostic(51,'IBD').
+'gene Name'(51,'IRGM').
+'gene OMIM'(51,608212).
+'gene Location'(51,'5q33.1').
+'disease Id'(51,31).
+diagnostic(51,'IBD').
+'gene Name'(51,'IRGM').
+'gene OMIM'(51,608212).
+'gene Location'(51,'5q33.1').
+'disease Id'(51,31).
+diagnostic(51,'IBD').
+'gene Name'(17,'SCZD7').
+'gene OMIM'(17,603176).
+'gene Location'(17,'13q32').
+'disease Id'(17,3).
+diagnostic(17,'Sc').
+transmition(17,'AD').
+'gene Name'(52,'IBD3').
+'gene OMIM'(52,604519).
+'gene Location'(52,'6p21.3').
+'disease Id'(52,32).
+diagnostic(52,'IBD').
+transmition(52,'AD').
+'gene Name'(53,'ABCB1').
+'gene OMIM'(53,171050).
+'gene Location'(53,'7q21.12').
+'disease Id'(53,33).
+diagnostic(53,'IBD').
+'gene Name'(53,'ABCB1').
+'gene OMIM'(53,171050).
+'gene Location'(53,'7q21.12').
+'disease Id'(53,33).
+diagnostic(53,'IBD').
+'gene Name'(53,'ABCB1').
+'gene OMIM'(53,171050).
+'gene Location'(53,'7q21.12').
+'disease Id'(53,33).
+diagnostic(53,'IBD').
+'gene Name'(52,'IBD3').
+'gene OMIM'(52,604519).
+'gene Location'(52,'6p21.3').
+'disease Id'(52,32).
+diagnostic(52,'IBD').
+transmition(52,'AD').
+'gene Name'(54,'IBD11').
+'gene OMIM'(54,'\t191390').
+'gene Location'(54,'7q22').
+'disease Id'(54,34).
+diagnostic(54,'IBD').
+transmition(54,'Mul').
+'gene Name'(55,'IRF5').
+'gene OMIM'(55,607218).
+'gene Location'(55,'7q32.1').
+'disease Id'(55,35).
+diagnostic(55,'IBD').
+'gene Name'(55,'IRF5').
+'gene OMIM'(55,607218).
+'gene Location'(55,'7q32.1').
+'disease Id'(55,35).
+diagnostic(55,'IBD').
+'gene Name'(55,'IRF5').
+'gene OMIM'(55,607218).
+'gene Location'(55,'7q32.1').
+'disease Id'(55,35).
+diagnostic(55,'IBD').
+'gene Name'(54,'IBD11').
+'gene OMIM'(54,'\t191390').
+'gene Location'(54,'7q22').
+'disease Id'(54,34).
+diagnostic(54,'IBD').
+transmition(54,'Mul').
+'gene Name'(56,'IBD16').
+'gene OMIM'(56,612259).
+'gene Location'(56,'9q32').
+'disease Id'(56,36).
+diagnostic(56,'IBD').
+'gene Name'(56,'IBD16').
+'gene OMIM'(56,612259).
+'gene Location'(56,'9q32').
+'disease Id'(56,36).
+diagnostic(56,'IBD').
+'gene Name'(56,'IBD16').
+'gene OMIM'(56,612259).
+'gene Location'(56,'9q32').
+'disease Id'(56,36).
+diagnostic(56,'IBD').
+'gene Name'(54,'IBD11').
+'gene OMIM'(54,'\t191390').
+'gene Location'(54,'7q22').
+'disease Id'(54,34).
+diagnostic(54,'IBD').
+transmition(54,'Mul').
+'gene Name'(57,'IBD15').
+'gene OMIM'(57,612255).
+'gene Location'(57,'10q21').
+'disease Id'(57,37).
+diagnostic(57,'IBD').
+'gene Name'(57,'IBD15').
+'gene OMIM'(57,612255).
+'gene Location'(57,'10q21').
+'disease Id'(57,37).
+diagnostic(57,'IBD').
+'gene Name'(57,'IBD15').
+'gene OMIM'(57,612255).
+'gene Location'(57,'10q21').
+'disease Id'(57,37).
+diagnostic(57,'IBD').
+'gene Name'(52,'IBD3').
+'gene OMIM'(52,604519).
+'gene Location'(52,'6p21.3').
+'disease Id'(52,32).
+diagnostic(52,'IBD').
+transmition(52,'AD').
+'gene Name'(58,'IBD20').
+'gene OMIM'(58,612288).
+'gene Location'(58,'10q23-q24').
+'disease Id'(58,38).
+diagnostic(58,'IBD').
+'gene Name'(58,'IBD20').
+'gene OMIM'(58,612288).
+'gene Location'(58,'10q23-q24').
+'disease Id'(58,38).
+diagnostic(58,'IBD').
+'gene Name'(58,'IBD20').
+'gene OMIM'(58,612288).
+'gene Location'(58,'10q23-q24').
+'disease Id'(58,38).
+diagnostic(58,'IBD').
+'gene Name'(17,'SCZD7').
+'gene OMIM'(17,603176).
+'gene Location'(17,'13q32').
+'disease Id'(17,3).
+diagnostic(17,'Sc').
+transmition(17,'AD').
+'gene Name'(59,'IL10RA').
+'gene OMIM'(59,146933).
+'gene Location'(59,'11q23.3').
+'disease Id'(59,39).
+diagnostic(59,'IBD').
+transmition(59,'AR').
+'gene Name'(60,'IBD2').
+'gene OMIM'(60,601458).
+'gene Location'(60,'12p13.2-q24.1').
+'disease Id'(60,40).
+diagnostic(60,'IBD').
+'gene Name'(60,'IBD2').
+'gene OMIM'(60,601458).
+'gene Location'(60,'12p13.2-q24.1').
+'disease Id'(60,40).
+diagnostic(60,'IBD').
+'gene Name'(60,'IBD2').
+'gene OMIM'(60,601458).
+'gene Location'(60,'12p13.2-q24.1').
+'disease Id'(60,40).
+diagnostic(60,'IBD').
+'gene Name'(59,'IL10RA').
+'gene OMIM'(59,146933).
+'gene Location'(59,'11q23.3').
+'disease Id'(59,39).
+diagnostic(59,'IBD').
+transmition(59,'AR').
+'gene Name'(61,'IBD26').
+'gene OMIM'(61,612639).
+'gene Location'(61,'12q15').
+'disease Id'(61,41).
+diagnostic(61,'IBD').
+'gene Name'(61,'IBD26').
+'gene OMIM'(61,612639).
+'gene Location'(61,'12q15').
+'disease Id'(61,41).
+diagnostic(61,'IBD').
+'gene Name'(61,'IBD26').
+'gene OMIM'(61,612639).
+'gene Location'(61,'12q15').
+'disease Id'(61,41).
+diagnostic(61,'IBD').
+'gene Name'(59,'IL10RA').
+'gene OMIM'(59,146933).
+'gene Location'(59,'11q23.3').
+'disease Id'(59,39).
+diagnostic(59,'IBD').
+transmition(59,'AR').
+'gene Name'(62,'IBD27').
+'gene OMIM'(62,612796).
+'gene Location'(62,'13q13.3').
+'disease Id'(62,42).
+diagnostic(62,'IBD').
+'gene Name'(62,'IBD27').
+'gene OMIM'(62,612796).
+'gene Location'(62,'13q13.3').
+'disease Id'(62,42).
+diagnostic(62,'IBD').
+'gene Name'(62,'IBD27').
+'gene OMIM'(62,612796).
+'gene Location'(62,'13q13.3').
+'disease Id'(62,42).
+diagnostic(62,'IBD').
+'gene Name'(16,'HTR2A').
+'gene OMIM'(16,182135).
+'gene Location'(16,'13q14.2').
+'disease Id'(16,3).
+diagnostic(16,'Sc').
+transmition(16,'AD').
+'gene Name'(63,'IBD4').
+'gene OMIM'(63,606675).
+'gene Location'(63,'14q11-q12').
+'disease Id'(63,43).
+diagnostic(63,'IBD').
+'gene Name'(63,'IBD4').
+'gene OMIM'(63,606675).
+'gene Location'(63,'14q11-q12').
+'disease Id'(63,43).
+diagnostic(63,'IBD').
+'gene Name'(63,'IBD4').
+'gene OMIM'(63,606675).
+'gene Location'(63,'14q11-q12').
+'disease Id'(63,43).
+diagnostic(63,'IBD').
+'gene Name'(16,'HTR2A').
+'gene OMIM'(16,182135).
+'gene Location'(16,'13q14.2').
+'disease Id'(16,3).
+diagnostic(16,'Sc').
+transmition(16,'AD').
+'gene Name'(64,'IBD8').
+'gene OMIM'(64,606668).
+'gene Location'(64,'16p').
+'disease Id'(64,44).
+diagnostic(64,'IBD').
+'gene Name'(64,'IBD8').
+'gene OMIM'(64,606668).
+'gene Location'(64,'16p').
+'disease Id'(64,44).
+diagnostic(64,'IBD').
+'gene Name'(64,'IBD8').
+'gene OMIM'(64,606668).
+'gene Location'(64,'16p').
+'disease Id'(64,44).
+diagnostic(64,'IBD').
+'gene Name'(15,'SCZD2').
+'gene OMIM'(15,603342).
+'gene Location'(15,'11q14-q21').
+'disease Id'(15,3).
+diagnostic(15,'Sc').
+transmition(15,'AD').
+'gene Name'(65,'IBD22').
+'gene OMIM'(65,612380).
+'gene Location'(65,'17q21.2').
+'disease Id'(65,45).
+diagnostic(65,'IBD').
+'gene Name'(65,'IBD22').
+'gene OMIM'(65,612380).
+'gene Location'(65,'17q21.2').
+'disease Id'(65,45).
+diagnostic(65,'IBD').
+'gene Name'(65,'IBD22').
+'gene OMIM'(65,612380).
+'gene Location'(65,'17q21.2').
+'disease Id'(65,45).
+diagnostic(65,'IBD').
+'gene Name'(15,'SCZD2').
+'gene OMIM'(15,603342).
+'gene Location'(15,'11q14-q21').
+'disease Id'(15,3).
+diagnostic(15,'Sc').
+transmition(15,'AD').
+'gene Name'(66,'IBD21').
+'gene OMIM'(66,612354).
+'gene Location'(66,'18p11').
+'disease Id'(66,46).
+diagnostic(66,'IBD').
+transmition(66,'AD').
+'gene Name'(67,'IBD6').
+'gene OMIM'(67,606674).
+'gene Location'(67,'19p13').
+'disease Id'(67,47).
+diagnostic(67,'IBD').
+'gene Name'(67,'IBD6').
+'gene OMIM'(67,606674).
+'gene Location'(67,'19p13').
+'disease Id'(67,47).
+diagnostic(67,'IBD').
+'gene Name'(67,'IBD6').
+'gene OMIM'(67,606674).
+'gene Location'(67,'19p13').
+'disease Id'(67,47).
+diagnostic(67,'IBD').
+'gene Name'(66,'IBD21').
+'gene OMIM'(66,612354).
+'gene Location'(66,'18p11').
+'disease Id'(66,46).
+diagnostic(66,'IBD').
+transmition(66,'AD').
+'gene Name'(68,'CARD8').
+'gene OMIM'(68,609051).
+'gene Location'(68,'19q13.33').
+'disease Id'(68,48).
+diagnostic(68,'IBD').
+'gene Name'(68,'CARD8').
+'gene OMIM'(68,609051).
+'gene Location'(68,'19q13.33').
+'disease Id'(68,48).
+diagnostic(68,'IBD').
+'gene Name'(68,'CARD8').
+'gene OMIM'(68,609051).
+'gene Location'(68,'19q13.33').
+'disease Id'(68,48).
+diagnostic(68,'IBD').
+'gene Name'(66,'IBD21').
+'gene OMIM'(66,612354).
+'gene Location'(66,'18p11').
+'disease Id'(66,46).
+diagnostic(66,'IBD').
+transmition(66,'AD').
+'gene Name'(69,'IBD24').
+'gene OMIM'(69,612566).
+'gene Location'(69,'20q13').
+'disease Id'(69,49).
+diagnostic(69,'IBD').
+'gene Name'(69,'IBD24').
+'gene OMIM'(69,612566).
+'gene Location'(69,'20q13').
+'disease Id'(69,49).
+diagnostic(69,'IBD').
+'gene Name'(69,'IBD24').
+'gene OMIM'(69,612566).
+'gene Location'(69,'20q13').
+'disease Id'(69,49).
+diagnostic(69,'IBD').
+'gene Name'(14,'SCZD11').
+'gene OMIM'(14,608078).
+'gene Location'(14,'10q22.3').
+'disease Id'(14,3).
+diagnostic(14,'Sc').
+transmition(14,'AD').
+'gene Name'(70,'CRFB4').
+'gene OMIM'(70,123889).
+'gene Location'(70,'21q22.11').
+'disease Id'(70,50).
+diagnostic(70,'IBD').
+'gene Name'(70,'CRFB4').
+'gene OMIM'(70,123889).
+'gene Location'(70,'21q22.11').
+'disease Id'(70,50).
+diagnostic(70,'IBD').
+'gene Name'(70,'CRFB4').
+'gene OMIM'(70,123889).
+'gene Location'(70,'21q22.11').
+'disease Id'(70,50).
+diagnostic(70,'IBD').
+'gene Name'(14,'SCZD11').
+'gene OMIM'(14,608078).
+'gene Location'(14,'10q22.3').
+'disease Id'(14,3).
+diagnostic(14,'Sc').
+transmition(14,'AD').
+'gene Name'(71,'PDCD1').
+'gene OMIM'(71,600244).
+'gene Location'(71,'2q37.3').
+'disease Id'(71,57).
+diagnostic(71,'ME').
+'gene Name'(71,'PDCD1').
+'gene OMIM'(71,600244).
+'gene Location'(71,'2q37.3').
+'disease Id'(71,57).
+diagnostic(71,'ME').
+'gene Name'(71,'PDCD1').
+'gene OMIM'(71,600244).
+'gene Location'(71,'2q37.3').
+'disease Id'(71,57).
+diagnostic(71,'ME').
+'gene Name'(13,'SCZD6').
+'gene OMIM'(13,603013).
+'gene Location'(13,'8p21').
+'disease Id'(13,3).
+diagnostic(13,'Sc').
+transmition(13,'AD').
+'gene Name'(72,'MS4').
+'gene OMIM'(72,612596).
+'gene Location'(72,'1p36').
+'disease Id'(72,52).
+diagnostic(72,'ME').
+'gene Name'(72,'MS4').
+'gene OMIM'(72,612596).
+'gene Location'(72,'1p36').
+'disease Id'(72,52).
+diagnostic(72,'ME').
+'gene Name'(72,'MS4').
+'gene OMIM'(72,612596).
+'gene Location'(72,'1p36').
+'disease Id'(72,52).
+diagnostic(72,'ME').
+'gene Name'(13,'SCZD6').
+'gene OMIM'(13,603013).
+'gene Location'(13,'8p21').
+'disease Id'(13,3).
+diagnostic(13,'Sc').
+transmition(13,'AD').
+'gene Name'(73,'MS3').
+'gene OMIM'(73,612595).
+'gene Location'(73,'5p13.2').
+'disease Id'(73,53).
+diagnostic(73,'ME').
+'gene Name'(73,'MS3').
+'gene OMIM'(73,612595).
+'gene Location'(73,'5p13.2').
+'disease Id'(73,53).
+diagnostic(73,'ME').
+'gene Name'(73,'MS3').
+'gene OMIM'(73,612595).
+'gene Location'(73,'5p13.2').
+'disease Id'(73,53).
+diagnostic(73,'ME').
+'gene Name'(12,'SCZD5').
+'gene OMIM'(12,603175).
+'gene Location'(12,'6q13-q26').
+'disease Id'(12,3).
+diagnostic(12,'Sc').
+transmition(12,'AD').
+'gene Name'(74,'HLA-DRB1').
+'gene OMIM'(74,142857).
+'gene Location'(74,'6p21.32').
+'disease Id'(74,54).
+diagnostic(74,'ME').
+'gene Name'(74,'HLA-DRB1').
+'gene OMIM'(74,142857).
+'gene Location'(74,'6p21.32').
+'disease Id'(74,54).
+diagnostic(74,'ME').
+'gene Name'(74,'HLA-DRB1').
+'gene OMIM'(74,142857).
+'gene Location'(74,'6p21.32').
+'disease Id'(74,54).
+diagnostic(74,'ME').
+'gene Name'(12,'SCZD5').
+'gene OMIM'(12,603175).
+'gene Location'(12,'6q13-q26').
+'disease Id'(12,3).
+diagnostic(12,'Sc').
+transmition(12,'AD').
+'gene Name'(75,'HLA-DQB1').
+'gene OMIM'(75,604305).
+'gene Location'(75,'6p21.32').
+'disease Id'(75,54).
+diagnostic(75,'ME').
+'gene Name'(75,'HLA-DQB1').
+'gene OMIM'(75,604305).
+'gene Location'(75,'6p21.32').
+'disease Id'(75,54).
+diagnostic(75,'ME').
+'gene Name'(75,'HLA-DQB1').
+'gene OMIM'(75,604305).
+'gene Location'(75,'6p21.32').
+'disease Id'(75,54).
+diagnostic(75,'ME').
+'gene Name'(11,'SCZD3').
+'gene OMIM'(11,600511).
+'gene Location'(11,'6p23').
+'disease Id'(11,3).
+diagnostic(11,'Sc').
+transmition(11,'AD').
+'gene Name'(76,'MS2').
+'gene OMIM'(76,612594).
+'gene Location'(76,'10p15.1').
+'disease Id'(76,55).
+diagnostic(76,'ME').
+'gene Name'(76,'MS2').
+'gene OMIM'(76,612594).
+'gene Location'(76,'10p15.1').
+'disease Id'(76,55).
+diagnostic(76,'ME').
+'gene Name'(76,'MS2').
+'gene OMIM'(76,612594).
+'gene Location'(76,'10p15.1').
+'disease Id'(76,55).
+diagnostic(76,'ME').
+'gene Name'(11,'SCZD3').
+'gene OMIM'(11,600511).
+'gene Location'(11,'6p23').
+'disease Id'(11,3).
+diagnostic(11,'Sc').
+transmition(11,'AD').
+'gene Name'(77,'TNFRSF1A').
+'gene OMIM'(77,191190).
+'gene Location'(77,'12p13.31').
+'disease Id'(77,56).
+diagnostic(77,'ME').
+'gene Name'(77,'TNFRSF1A').
+'gene OMIM'(77,191190).
+'gene Location'(77,'12p13.31').
+'disease Id'(77,56).
+diagnostic(77,'ME').
+'gene Name'(77,'TNFRSF1A').
+'gene OMIM'(77,191190).
+'gene Location'(77,'12p13.31').
+'disease Id'(77,56).
+diagnostic(77,'ME').
+'gene Name'(10,'SCZD1').
+'gene OMIM'(10,181510).
+'gene Location'(10,'5q23-q35').
+'disease Id'(10,3).
+diagnostic(10,'Sc').
+transmition(10,'AD').
+'gene Name'(78,'SCN3A').
+'gene OMIM'(78,182391).
+'gene Location'(78,'2q24.3').
+'disease Id'(78,58).
+diagnostic(78,'Ep').
+transmition(78,'AD').
+'gene Name'(79,'NPRL2').
+'gene OMIM'(79,607072).
+'gene Location'(79,'3p21.31').
+'disease Id'(79,59).
+diagnostic(79,'Ep').
+transmition(79,'AD').
+'gene Name'(80,'NPRL3').
+'gene OMIM'(80,600928).
+'gene Location'(80,'16p13.3').
+'disease Id'(80,60).
+diagnostic(80,'Ep').
+transmition(80,'AD').
+'gene Name'(81,'DEPDC5').
+'gene OMIM'(81,614191).
+'gene Location'(81,'22q12.2-q12.3').
+'disease Id'(81,61).
+diagnostic(81,'Ep').
+transmition(81,'AD').
+'gene Name'(82,'PRDM16').
+'gene OMIM'(82,605557).
+'gene Location'(82,'1p36.32').
+'disease Id'(82,62).
+diagnostic(82,'CA').
+transmition(82,'AD').
+'gene Name'(83,'PRDM16').
+'gene OMIM'(83,605557).
+'gene Location'(83,'1p36.32').
+'disease Id'(83,62).
+diagnostic(83,'CA').
+transmition(83,'AD').
+'gene Name'(84,'NEXN').
+'gene OMIM'(84,613121).
+'gene Location'(84,'1p31.1').
+'disease Id'(84,64).
+diagnostic(84,'CA').
+transmition(84,'AD').
+'gene Name'(85,'LMNA').
+'gene OMIM'(85,150330).
+'gene Location'(85,'1q22').
+'disease Id'(85,65).
+diagnostic(85,'CA').
+transmition(85,'AD').
+'gene Name'(86,'TNNT2').
+'gene OMIM'(86,191045).
+'gene Location'(86,'1q32.1').
+'disease Id'(86,66).
+diagnostic(86,'CA').
+transmition(86,'AD').
+'gene Name'(87,'TNNT2').
+'gene OMIM'(87,191045).
+'gene Location'(87,'1q32.1').
+'disease Id'(87,66).
+diagnostic(87,'CA').
+transmition(87,'AD').
+'gene Name'(88,'PSEN2').
+'gene OMIM'(88,600759).
+'gene Location'(88,'1q42.13').
+'disease Id'(88,68).
+diagnostic(88,'CA').
+transmition(88,'AD').
+'gene Name'(89,'ACTN2').
+'gene OMIM'(89,102573).
+'gene Location'(89,'1q43').
+'disease Id'(89,69).
+diagnostic(89,'CA').
+transmition(89,'AD').
+'gene Name'(90,'ACTN2').
+'gene OMIM'(90,102573).
+'gene Location'(90,'1q43').
+'disease Id'(90,69).
+diagnostic(90,'CA').
+transmition(90,'AD').
+'gene Name'(91,'CMD1H').
+'gene OMIM'(91,604288).
+'gene Location'(91,'2q14-q22').
+'disease Id'(91,71).
+diagnostic(91,'CA').
+'gene Name'(91,'CMD1H').
+'gene OMIM'(91,604288).
+'gene Location'(91,'2q14-q22').
+'disease Id'(91,71).
+diagnostic(91,'CA').
+'gene Name'(91,'CMD1H').
+'gene OMIM'(91,604288).
+'gene Location'(91,'2q14-q22').
+'disease Id'(91,71).
+diagnostic(91,'CA').
+'gene Name'(90,'ACTN2').
+'gene OMIM'(90,102573).
+'gene Location'(90,'1q43').
+'disease Id'(90,69).
+diagnostic(90,'CA').
+transmition(90,'AD').
+'gene Name'(92,'TTN').
+'gene OMIM'(92,188840).
+'gene Location'(92,'2q31.2').
+'disease Id'(92,72).
+diagnostic(92,'CA').
+'gene Name'(92,'TTN').
+'gene OMIM'(92,188840).
+'gene Location'(92,'2q31.2').
+'disease Id'(92,72).
+diagnostic(92,'CA').
+'gene Name'(92,'TTN').
+'gene OMIM'(92,188840).
+'gene Location'(92,'2q31.2').
+'disease Id'(92,72).
+diagnostic(92,'CA').
+'gene Name'(90,'ACTN2').
+'gene OMIM'(90,102573).
+'gene Location'(90,'1q43').
+'disease Id'(90,69).
+diagnostic(90,'CA').
+transmition(90,'AD').
+'gene Name'(93,'DES').
+'gene OMIM'(93,125660).
+'gene Location'(93,'2q35').
+'disease Id'(93,73).
+diagnostic(93,'CA').
+transmition(93,'AD').
+'gene Name'(94,'RAF1').
+'gene OMIM'(94,164760).
+'gene Location'(94,'3p25.2').
+'disease Id'(94,74).
+diagnostic(94,'CA').
+transmition(94,'AD').
+'gene Name'(95,'SCN5A').
+'gene OMIM'(95,600163).
+'gene Location'(95,'3p22.2').
+'disease Id'(95,75).
+diagnostic(95,'CA').
+transmition(95,'AD').
+'gene Name'(96,'TNNC1').
+'gene OMIM'(96,191040).
+'gene Location'(96,'3p21.1').
+'disease Id'(96,76).
+diagnostic(96,'CA').
+'gene Name'(96,'TNNC1').
+'gene OMIM'(96,191040).
+'gene Location'(96,'3p21.1').
+'disease Id'(96,76).
+diagnostic(96,'CA').
+'gene Name'(96,'TNNC1').
+'gene OMIM'(96,191040).
+'gene Location'(96,'3p21.1').
+'disease Id'(96,76).
+diagnostic(96,'CA').
+'gene Name'(95,'SCN5A').
+'gene OMIM'(95,600163).
+'gene Location'(95,'3p22.2').
+'disease Id'(95,75).
+diagnostic(95,'CA').
+transmition(95,'AD').
+'gene Name'(97,'SDHA').
+'gene OMIM'(97,600857).
+'gene Location'(97,'5p15.33').
+'disease Id'(97,77).
+diagnostic(97,'CA').
+transmition(97,'AR').
+'gene Name'(98,'SGCD').
+'gene OMIM'(98,601411).
+'gene Location'(98,'5q33.2-q33.3').
+'disease Id'(98,78).
+diagnostic(98,'CA').
+'gene Name'(98,'SGCD').
+'gene OMIM'(98,601411).
+'gene Location'(98,'5q33.2-q33.3').
+'disease Id'(98,78).
+diagnostic(98,'CA').
+'gene Name'(98,'SGCD').
+'gene OMIM'(98,601411).
+'gene Location'(98,'5q33.2-q33.3').
+'disease Id'(98,78).
+diagnostic(98,'CA').
+'gene Name'(97,'SDHA').
+'gene OMIM'(97,600857).
+'gene Location'(97,'5p15.33').
+'disease Id'(97,77).
+diagnostic(97,'CA').
+transmition(97,'AR').
+'gene Name'(99,'CMD1K').
+'gene OMIM'(99,605582).
+'gene Location'(99,'6q12-q16').
+'disease Id'(99,79).
+diagnostic(99,'CA').
+'gene Name'(99,'CMD1K').
+'gene OMIM'(99,605582).
+'gene Location'(99,'6q12-q16').
+'disease Id'(99,79).
+diagnostic(99,'CA').
+'gene Name'(99,'CMD1K').
+'gene OMIM'(99,605582).
+'gene Location'(99,'6q12-q16').
+'disease Id'(99,79).
+diagnostic(99,'CA').
+'gene Name'(97,'SDHA').
+'gene OMIM'(97,600857).
+'gene Location'(97,'5p15.33').
+'disease Id'(97,77).
+diagnostic(97,'CA').
+transmition(97,'AR').
+'gene Name'(100,'LAMA4').
+'gene OMIM'(100,600133).
+'gene Location'(100,'6q21').
+'disease Id'(100,80).
+diagnostic(100,'CA').
+transmition(100,'AD').
+'gene Name'(101,'PLN').
+'gene OMIM'(101,172405).
+'gene Location'(101,'6q22.31').
+'disease Id'(101,81).
+diagnostic(101,'CA').
+'gene Name'(101,'PLN').
+'gene OMIM'(101,172405).
+'gene Location'(101,'6q22.31').
+'disease Id'(101,81).
+diagnostic(101,'CA').
+'gene Name'(101,'PLN').
+'gene OMIM'(101,172405).
+'gene Location'(101,'6q22.31').
+'disease Id'(101,81).
+diagnostic(101,'CA').
+'gene Name'(100,'LAMA4').
+'gene OMIM'(100,600133).
+'gene Location'(100,'6q21').
+'disease Id'(100,80).
+diagnostic(100,'CA').
+transmition(100,'AD').
+'gene Name'(102,'EYA4').
+'gene OMIM'(102,603550).
+'gene Location'(102,'6q23.2').
+'disease Id'(102,82).
+diagnostic(102,'CA').
+transmition(102,'AD').
+'gene Name'(103,'GATAD1').
+'gene OMIM'(103,614518).
+'gene Location'(103,'7q21.2').
+'disease Id'(103,83).
+diagnostic(103,'CA').
+transmition(103,'AR').
+'gene Name'(104,'CMD1Q').
+'gene OMIM'(104,609915).
+'gene Location'(104,'7q22.3-q31.1').
+'disease Id'(104,84).
+diagnostic(104,'CA').
+'gene Name'(104,'CMD1Q').
+'gene OMIM'(104,609915).
+'gene Location'(104,'7q22.3-q31.1').
+'disease Id'(104,84).
+diagnostic(104,'CA').
+'gene Name'(104,'CMD1Q').
+'gene OMIM'(104,609915).
+'gene Location'(104,'7q22.3-q31.1').
+'disease Id'(104,84).
+diagnostic(104,'CA').
+'gene Name'(103,'GATAD1').
+'gene OMIM'(103,614518).
+'gene Location'(103,'7q21.2').
+'disease Id'(103,83).
+diagnostic(103,'CA').
+transmition(103,'AR').
+'gene Name'(105,'CMD1B').
+'gene OMIM'(105,600884).
+'gene Location'(105,'9q13').
+'disease Id'(105,85).
+diagnostic(105,'CA').
+transmition(105,'AD').
+'gene Name'(106,'FKTN').
+'gene OMIM'(106,607440).
+'gene Location'(106,'9q31.2').
+'disease Id'(106,86).
+diagnostic(106,'CA').
+transmition(106,'AR').
+'gene Name'(107,'MYPN').
+'gene OMIM'(107,608517).
+'gene Location'(107,'10q21.3').
+'disease Id'(107,87).
+diagnostic(107,'CA').
+transmition(107,'AD').
+'gene Name'(108,'MYPN').
+'gene OMIM'(108,608517).
+'gene Location'(108,'10q21.3').
+'disease Id'(108,87).
+diagnostic(108,'CA').
+transmition(108,'AD').
+'gene Name'(109,'MYPN').
+'gene OMIM'(109,608517).
+'gene Location'(109,'10q21.3').
+'disease Id'(109,87).
+diagnostic(109,'CA').
+transmition(109,'AD').
+'gene Name'(110,'VCL').
+'gene OMIM'(110,193065).
+'gene Location'(110,'10q22.2').
+'disease Id'(110,90).
+diagnostic(110,'CA').
+'gene Name'(110,'VCL').
+'gene OMIM'(110,193065).
+'gene Location'(110,'10q22.2').
+'disease Id'(110,90).
+diagnostic(110,'CA').
+'gene Name'(110,'VCL').
+'gene OMIM'(110,193065).
+'gene Location'(110,'10q22.2').
+'disease Id'(110,90).
+diagnostic(110,'CA').
+'gene Name'(109,'MYPN').
+'gene OMIM'(109,608517).
+'gene Location'(109,'10q21.3').
+'disease Id'(109,87).
+diagnostic(109,'CA').
+transmition(109,'AD').
+'gene Name'(111,'LDB3').
+'gene OMIM'(111,605906).
+'gene Location'(111,'10q23.2').
+'disease Id'(111,91).
+diagnostic(111,'CA').
+transmition(111,'AD').
+'gene Name'(112,'LDB3').
+'gene OMIM'(112,605906).
+'gene Location'(112,'10q23.2').
+'disease Id'(112,91).
+diagnostic(112,'CA').
+transmition(112,'AD').
+'gene Name'(113,'LDB3').
+'gene OMIM'(113,605906).
+'gene Location'(113,'10q23.2').
+'disease Id'(113,91).
+diagnostic(113,'CA').
+transmition(113,'AD').
+'gene Name'(114,'RBM20').
+'gene OMIM'(114,613171).
+'gene Location'(114,'10q25.2').
+'disease Id'(114,94).
+diagnostic(114,'CA').
+transmition(114,'AD').
+'gene Name'(115,'BAG3').
+'gene OMIM'(115,603883).
+'gene Location'(115,'10q26.11').
+'disease Id'(115,95).
+diagnostic(115,'CA').
+transmition(115,'AD').
+'gene Name'(116,'CSRP3').
+'gene OMIM'(116,600824).
+'gene Location'(116,'11p15.1').
+'disease Id'(116,96).
+diagnostic(116,'CA').
+'gene Name'(116,'CSRP3').
+'gene OMIM'(116,600824).
+'gene Location'(116,'11p15.1').
+'disease Id'(116,96).
+diagnostic(116,'CA').
+'gene Name'(116,'CSRP3').
+'gene OMIM'(116,600824).
+'gene Location'(116,'11p15.1').
+'disease Id'(116,96).
+diagnostic(116,'CA').
+'gene Name'(115,'BAG3').
+'gene OMIM'(115,603883).
+'gene Location'(115,'10q26.11').
+'disease Id'(115,95).
+diagnostic(115,'CA').
+transmition(115,'AD').
+'gene Name'(117,'MYBPC3').
+'gene OMIM'(117,600958).
+'gene Location'(117,'11p11.2').
+'disease Id'(117,97).
+diagnostic(117,'CA').
+transmition(117,'AD').
+'gene Name'(118,'MYBPC3').
+'gene OMIM'(118,600958).
+'gene Location'(118,'11p11.2').
+'disease Id'(118,97).
+diagnostic(118,'CA').
+transmition(118,'AD').
+'gene Name'(119,'CRYAB').
+'gene OMIM'(119,123590).
+'gene Location'(119,'11q23.1').
+'disease Id'(119,99).
+diagnostic(119,'CA').
+transmition(119,'AD').
+'gene Name'(120,'ABCC9').
+'gene OMIM'(120,601439).
+'gene Location'(120,'12p12.1').
+'disease Id'(120,100).
+diagnostic(120,'CA').
+transmition(120,'AD').
+'gene Name'(121,'MYH6').
+'gene OMIM'(121,160710).
+'gene Location'(121,'14q11.2').
+'disease Id'(121,101).
+diagnostic(121,'CA').
+'gene Name'(121,'MYH6').
+'gene OMIM'(121,160710).
+'gene Location'(121,'14q11.2').
+'disease Id'(121,101).
+diagnostic(121,'CA').
+'gene Name'(121,'MYH6').
+'gene OMIM'(121,160710).
+'gene Location'(121,'14q11.2').
+'disease Id'(121,101).
+diagnostic(121,'CA').
+'gene Name'(120,'ABCC9').
+'gene OMIM'(120,601439).
+'gene Location'(120,'12p12.1').
+'disease Id'(120,100).
+diagnostic(120,'CA').
+transmition(120,'AD').
+'gene Name'(122,'MYH7').
+'gene OMIM'(122,160760).
+'gene Location'(122,'14q11.2').
+'disease Id'(122,102).
+diagnostic(122,'CA').
+transmition(122,'AD').
+'gene Name'(123,'MYH7').
+'gene OMIM'(123,160760).
+'gene Location'(123,'14q11.2').
+'disease Id'(123,102).
+diagnostic(123,'CA').
+transmition(123,'AD').
+'gene Name'(124,'PSEN1').
+'gene OMIM'(124,104311).
+'gene Location'(124,'14q24.2').
+'disease Id'(124,104).
+diagnostic(124,'CA').
+transmition(124,'AD').
+'gene Name'(125,'ACTC1').
+'gene OMIM'(125,102540).
+'gene Location'(125,'15q14').
+'disease Id'(125,105).
+diagnostic(125,'CA').
+transmition(125,'AD').
+'gene Name'(126,'ACTC1').
+'gene OMIM'(126,102540).
+'gene Location'(126,'15q14').
+'disease Id'(126,105).
+diagnostic(126,'CA').
+transmition(126,'AD').
+'gene Name'(127,'TPM1').
+'gene OMIM'(127,191010).
+'gene Location'(127,'15q22.2').
+'disease Id'(127,107).
+diagnostic(127,'CA').
+transmition(127,'AD').
+'gene Name'(128,'TPM1').
+'gene OMIM'(128,191010).
+'gene Location'(128,'15q22.2').
+'disease Id'(128,107).
+diagnostic(128,'CA').
+transmition(128,'AD').
+'gene Name'(129,'DSG2').
+'gene OMIM'(129,125671).
+'gene Location'(129,'18q12.1').
+'disease Id'(129,109).
+diagnostic(129,'CA').
+'gene Name'(129,'DSG2').
+'gene OMIM'(129,125671).
+'gene Location'(129,'18q12.1').
+'disease Id'(129,109).
+diagnostic(129,'CA').
+'gene Name'(129,'DSG2').
+'gene OMIM'(129,125671).
+'gene Location'(129,'18q12.1').
+'disease Id'(129,109).
+diagnostic(129,'CA').
+'gene Name'(128,'TPM1').
+'gene OMIM'(128,191010).
+'gene Location'(128,'15q22.2').
+'disease Id'(128,107).
+diagnostic(128,'CA').
+transmition(128,'AD').
+'gene Name'(130,'TNNI3').
+'gene OMIM'(130,191044).
+'gene Location'(130,'19q13.42').
+'disease Id'(130,110).
+diagnostic(130,'CA').
+transmition(130,'AR').
+'gene Name'(131,'TNNI3').
+'gene OMIM'(131,191044).
+'gene Location'(131,'19q13.42').
+'disease Id'(131,111).
+diagnostic(131,'CA').
+'gene Name'(131,'TNNI3').
+'gene OMIM'(131,191044).
+'gene Location'(131,'19q13.42').
+'disease Id'(131,111).
+diagnostic(131,'CA').
+'gene Name'(131,'TNNI3').
+'gene OMIM'(131,191044).
+'gene Location'(131,'19q13.42').
+'disease Id'(131,111).
+diagnostic(131,'CA').
+'gene Name'(130,'TNNI3').
+'gene OMIM'(130,191044).
+'gene Location'(130,'19q13.42').
+'disease Id'(130,110).
+diagnostic(130,'CA').
+transmition(130,'AR').
+'gene Name'(132,'DMD').
+'gene OMIM'(132,300377).
+'gene Location'(132,'Xp21.2-p21.1').
+'disease Id'(132,112).
+diagnostic(132,'CA').
+transmition(132,'XL').
+'gene Name'(133,'KCNK3').
+'gene OMIM'(133,603220).
+'gene Location'(133,'2p23.3').
+'disease Id'(133,113).
+diagnostic(133,'PH').
+transmition(133,'AD').
+'gene Name'(134,'BMPR2').
+'gene OMIM'(134,600799).
+'gene Location'(134,'2q33.1-q33.2').
+'disease Id'(134,114).
+diagnostic(134,'PH').
+transmition(134,'AD').
+'gene Name'(135,'BMPR2').
+'gene OMIM'(135,600799).
+'gene Location'(135,'2q33.1-q33.2').
+'disease Id'(135,114).
+diagnostic(135,'PH').
+transmition(135,'AD').
+'gene Name'(136,'CAV1').
+'gene OMIM'(136,601047).
+'gene Location'(136,'7q31.2').
+'disease Id'(136,116).
+diagnostic(136,'PH').
+transmition(136,'AD').
+'gene Name'(137,'MADH9').
+'gene OMIM'(137,603295).
+'gene Location'(137,'13q13.3').
+'disease Id'(137,117).
+diagnostic(137,'PH').
+transmition(137,'AD').
+'gene Name'(138,'PPHR').
+'gene OMIM'(138,265400).
+'gene Location'(138,'Not Mapped').
+'disease Id'(138,118).
+diagnostic(138,'PH').
+transmition(138,'AR').
+'gene Name'(139,'CFTR').
+'gene OMIM'(139,602421).
+'gene Location'(139,'7q31.2').
+'disease Id'(139,119).
+diagnostic(139,'CF').
+transmition(139,'AD, cystic fibrosis').
+'gene Name'(140,'CFTR').
+'gene OMIM'(140,602422).
+'gene Location'(140,'7q31.3').
+'disease Id'(140,120).
+diagnostic(140,'CF').
+transmition(140,'AD, cystic fibrosis').
+'gene Name'(141,'CFTR').
+'gene OMIM'(141,602423).
+'gene Location'(141,'7q31.4').
+'disease Id'(141,121).
+diagnostic(141,'CF').
+transmition(141,'AR, cystic fibrosis').
+'gene Name'(142,'CFTR').
+'gene OMIM'(142,602424).
+'gene Location'(142,'7q31.5').
+'disease Id'(142,122).
+diagnostic(142,'CF').
+transmition(142,'AR, cystic fibrosis').
+'gene Name'(143,'HJV').
+'gene OMIM'(143,608374).
+'gene Location'(143,'1q21.1').
+'disease Id'(143,123).
+diagnostic(143,'HC').
+transmition(143,'AR').
+'gene Name'(144,'SLC40A1').
+'gene OMIM'(144,604653).
+'gene Location'(144,'2q32.2').
+'disease Id'(144,124).
+diagnostic(144,'HC').
+transmition(144,'AD').
+'gene Name'(145,'HFE').
+'gene OMIM'(145,613609).
+'gene Location'(145,'6p22.2').
+'disease Id'(145,125).
+diagnostic(145,'HC').
+transmition(145,'AR').
+'gene Name'(146,'TFR2').
+'gene OMIM'(146,604720).
+'gene Location'(146,'7q22.1').
+'disease Id'(146,126).
+diagnostic(146,'HC').
+transmition(146,'AR').
+'gene Name'(147,'FTH1').
+'gene OMIM'(147,134770).
+'gene Location'(147,'11q12.3').
+'disease Id'(147,127).
+diagnostic(147,'HC').
+transmition(147,'AD').
+'gene Name'(148,'HAMP').
+'gene OMIM'(148,606464).
+'gene Location'(148,'19q13.12').
+'disease Id'(148,128).
+diagnostic(148,'HC').
+transmition(148,'AR').
+'gene Name'(149,'BMP2').
+'gene OMIM'(149,112261).
+'gene Location'(149,'20p12.3').
+'disease Id'(149,129).
+diagnostic(149,'HC').
+transmition(149,'AR').
+'gene Name'(150,'HFEA').
+'gene OMIM'(150,601195).
+'gene Location'(150,'Not Mapped').
+'disease Id'(150,130).
+diagnostic(150,'HC').
+transmition(150,'AD').
+'gene Name'(151,'IL1RN').
+'gene OMIM'(151,147679).
+'gene Location'(151,'2q14.1').
+'disease Id'(151,131).
+diagnostic(151,mcD).
+'gene Name'(151,'IL1RN').
+'gene OMIM'(151,147679).
+'gene Location'(151,'2q14.1').
+'disease Id'(151,131).
+diagnostic(151,mcD).
+'gene Name'(151,'IL1RN').
+'gene OMIM'(151,147679).
+'gene Location'(151,'2q14.1').
+'disease Id'(151,131).
+diagnostic(151,mcD).
+'gene Name'(150,'HFEA').
+'gene OMIM'(150,601195).
+'gene Location'(150,'Not Mapped').
+'disease Id'(150,130).
+diagnostic(150,'HC').
+transmition(150,'AD').
+'gene Name'(152,'HFE').
+'gene OMIM'(152,613609).
+'gene Location'(152,'6p22.2').
+'disease Id'(152,131).
+diagnostic(152,mcD).
+'gene Name'(152,'HFE').
+'gene OMIM'(152,613609).
+'gene Location'(152,'6p22.2').
+'disease Id'(152,131).
+diagnostic(152,mcD).
+'gene Name'(152,'HFE').
+'gene OMIM'(152,613609).
+'gene Location'(152,'6p22.2').
+'disease Id'(152,131).
+diagnostic(152,mcD).
+'gene Name'(150,'HFEA').
+'gene OMIM'(150,601195).
+'gene Location'(150,'Not Mapped').
+'disease Id'(150,130).
+diagnostic(150,'HC').
+transmition(150,'AD').
+'gene Name'(153,'VEGF').
+'gene OMIM'(153,192240).
+'gene Location'(153,'6p21.1').
+'disease Id'(153,133).
+diagnostic(153,mcD).
+'gene Name'(153,'VEGF').
+'gene OMIM'(153,192240).
+'gene Location'(153,'6p21.1').
+'disease Id'(153,133).
+diagnostic(153,mcD).
+'gene Name'(153,'VEGF').
+'gene OMIM'(153,192240).
+'gene Location'(153,'6p21.1').
+'disease Id'(153,133).
+diagnostic(153,mcD).
+'gene Name'(149,'BMP2').
+'gene OMIM'(149,112261).
+'gene Location'(149,'20p12.3').
+'disease Id'(149,129).
+diagnostic(149,'HC').
+transmition(149,'AR').
+'gene Name'(154,'SOD2').
+'gene OMIM'(154,147460).
+'gene Location'(154,'6q25.3').
+'disease Id'(154,134).
+diagnostic(154,mcD).
+'gene Name'(154,'SOD2').
+'gene OMIM'(154,147460).
+'gene Location'(154,'6q25.3').
+'disease Id'(154,134).
+diagnostic(154,mcD).
+'gene Name'(154,'SOD2').
+'gene OMIM'(154,147460).
+'gene Location'(154,'6q25.3').
+'disease Id'(154,134).
+diagnostic(154,mcD).
+'gene Name'(149,'BMP2').
+'gene OMIM'(149,112261).
+'gene Location'(149,'20p12.3').
+'disease Id'(149,129).
+diagnostic(149,'HC').
+transmition(149,'AR').
+'gene Name'(155,'PON1').
+'gene OMIM'(155,168820).
+'gene Location'(155,'7q21.3').
+'disease Id'(155,135).
+diagnostic(155,mcD).
+'gene Name'(155,'PON1').
+'gene OMIM'(155,168820).
+'gene Location'(155,'7q21.3').
+'disease Id'(155,135).
+diagnostic(155,mcD).
+'gene Name'(155,'PON1').
+'gene OMIM'(155,168820).
+'gene Location'(155,'7q21.3').
+'disease Id'(155,135).
+diagnostic(155,mcD).
+'gene Name'(148,'HAMP').
+'gene OMIM'(148,606464).
+'gene Location'(148,'19q13.12').
+'disease Id'(148,128).
+diagnostic(148,'HC').
+transmition(148,'AR').
+'gene Name'(156,'EPO').
+'gene OMIM'(156,133170).
+'gene Location'(156,'7q22.1').
+'disease Id'(156,136).
+diagnostic(156,mcD).
+'gene Name'(156,'EPO').
+'gene OMIM'(156,133170).
+'gene Location'(156,'7q22.1').
+'disease Id'(156,136).
+diagnostic(156,mcD).
+'gene Name'(156,'EPO').
+'gene OMIM'(156,133170).
+'gene Location'(156,'7q22.1').
+'disease Id'(156,136).
+diagnostic(156,mcD).
+'gene Name'(148,'HAMP').
+'gene OMIM'(148,606464).
+'gene Location'(148,'19q13.12').
+'disease Id'(148,128).
+diagnostic(148,'HC').
+transmition(148,'AR').
+'gene Name'(157,'ACE').
+'gene OMIM'(157,106180).
+'gene Location'(157,'17q23.3').
+'disease Id'(157,137).
+diagnostic(157,mcD).
+'gene Name'(157,'ACE').
+'gene OMIM'(157,106180).
+'gene Location'(157,'17q23.3').
+'disease Id'(157,137).
+diagnostic(157,mcD).
+'gene Name'(157,'ACE').
+'gene OMIM'(157,106180).
+'gene Location'(157,'17q23.3').
+'disease Id'(157,137).
+diagnostic(157,mcD).
+'gene Name'(147,'FTH1').
+'gene OMIM'(147,134770).
+'gene Location'(147,'11q12.3').
+'disease Id'(147,127).
+diagnostic(147,'HC').
+transmition(147,'AD').
+'gene Name'(158,'IDDM1').
+'gene OMIM'(158,222100).
+'gene Location'(158,'6p21.3').
+'disease Id'(158,138).
+diagnostic(158,'DT1').
+transmition(158,'AR').
+'gene Name'(159,'CELA2A').
+'gene OMIM'(159,609443).
+'gene Location'(159,'1p36.21').
+'disease Id'(159,139).
+diagnostic(159,'Aob').
+transmition(159,'AD').
+'gene Name'(160,'AOMS1').
+'gene OMIM'(160,605552).
+'gene Location'(160,'3q27').
+'disease Id'(160,140).
+diagnostic(160,'Aob').
+transmition(160,'AD').
+'gene Name'(161,'MTTP').
+'gene OMIM'(161,157147).
+'gene Location'(161,'4q23').
+'disease Id'(161,140).
+diagnostic(161,'Aob').
+transmition(161,'AD').
+'gene Name'(162,'AOMS2').
+'gene OMIM'(162,605572).
+'gene Location'(162,'17p12').
+'disease Id'(162,142).
+diagnostic(162,'Aob').
+transmition(162,'AD').
+'gene Name'(163,'DYRK1B').
+'gene OMIM'(163,604556).
+'gene Location'(163,'19q13.2').
+'disease Id'(163,143).
+diagnostic(163,'Aob').
+transmition(163,'AD').
+'gene Name'(164,'PSEN1').
+'gene OMIM'(164,104311).
+'gene Location'(164,'14q24.2').
+'disease Id'(164,144).
+diagnostic(164,'AZH3').
+transmition(164,'AD').
+'gene Name'(165,'PSEN1').
+'gene OMIM'(165,104311).
+'gene Location'(165,'14q24.2').
+'disease Id'(165,144).
+diagnostic(165,'AZH3').
+transmition(165,'AD').
+'gene Name'(166,'PSEN1').
+'gene OMIM'(166,104311).
+'gene Location'(166,'14q24.2').
+'disease Id'(166,144).
+diagnostic(166,'AZH3').
+transmition(166,'AD').
+'gene Name'(167,'APOE').
+'gene OMIM'(167,107741).
+'gene Location'(167,'19q13.32').
+'disease Id'(167,144).
+diagnostic(167,'AZH3').
+transmition(167,'AD').
+'gene Name'(168,'HFE').
+'gene OMIM'(168,613609).
+'gene Location'(168,'6p22.2').
+'disease Id'(168,145).
+diagnostic(168,'AZH1').
+transmition(168,'AD').
+'gene Name'(169,'NOS3').
+'gene OMIM'(169,163729).
+'gene Location'(169,'7q36.1').
+'disease Id'(169,145).
+diagnostic(169,'AZH1').
+transmition(169,'AD').
+'gene Name'(170,'PLAU').
+'gene OMIM'(170,191840).
+'gene Location'(170,'10q22.2').
+'disease Id'(170,145).
+diagnostic(170,'AZH1').
+transmition(170,'AD').
+'gene Name'(171,'A2M').
+'gene OMIM'(171,103950).
+'gene Location'(171,'12p13.31').
+'disease Id'(171,145).
+diagnostic(171,'AZH1').
+transmition(171,'AD').
+'gene Name'(172,'MPO').
+'gene OMIM'(172,606989).
+'gene Location'(172,'17q22').
+'disease Id'(172,145).
+diagnostic(172,'AZH1').
+transmition(172,'AD').
+'gene Name'(173,'APP').
+'gene OMIM'(173,104760).
+'gene Location'(173,'21q21.3').
+'disease Id'(173,145).
+diagnostic(173,'AZH1').
+transmition(173,'AD').
+'gene Name'(174,'APOE').
+'gene OMIM'(174,107741).
+'gene Location'(174,'19q13.32').
+'disease Id'(174,146).
+diagnostic(174,'AZH2').
+transmition(174,'AD').
+'gene Name'(175,'PSEN2').
+'gene OMIM'(175,600759).
+'gene Location'(175,'1q42.13').
+'disease Id'(175,147).
+diagnostic(175,'AZH4').
+transmition(175,'AD').
+'gene Name'(176,'AD5').
+'gene OMIM'(176,600759).
+'gene Location'(176,'12p11.23-q13.12').
+'disease Id'(176,148).
+diagnostic(176,'AZH5').
+transmition(176,'AD').
+'gene Name'(177,'AD6').
+'gene OMIM'(177,605526).
+'gene Location'(177,'10q24').
+'disease Id'(177,149).
+diagnostic(177,'AZH6').
+transmition(177,'AD').
+'gene Name'(178,'AD7').
+'gene OMIM'(178,606187).
+'gene Location'(178,'10p13').
+'disease Id'(178,150).
+diagnostic(178,'AZH7').
+transmition(178,'AD').
+'gene Name'(179,'AD8').
+'gene OMIM'(179,607116).
+'gene Location'(179,'20p').
+'disease Id'(179,151).
+diagnostic(179,'AZH8').
+transmition(179,'AD').
+'gene Name'(180,'ABCA7').
+'gene OMIM'(180,605414).
+'gene Location'(180,'19p13.3').
+'disease Id'(180,152).
+diagnostic(180,'AZH9').
+transmition(180,'AD').
+'gene Name'(181,'AD10').
+'gene OMIM'(181,609636).
+'gene Location'(181,'7q36').
+'disease Id'(181,153).
+diagnostic(181,'AZH10').
+transmition(181,'AD').
+'gene Name'(182,'AD11').
+'gene OMIM'(182,609790).
+'gene Location'(182,'9p22.1').
+'disease Id'(182,154).
+diagnostic(182,'AZH11').
+transmition(182,'AD').
+'gene Name'(183,'ADAM10').
+'gene OMIM'(183,602192).
+'gene Location'(183,'15q21.3').
+'disease Id'(183,155).
+diagnostic(183,'AZH18').
+transmition(183,'AD').
+'gene Name'(184,'HTT').
+'gene OMIM'(184,613004).
+'gene Location'(184,'4p16.3').
+'disease Id'(184,156).
+diagnostic(184,'HD').
+transmition(184,'AD').
+'gene Name'(185,'PAH').
+'gene OMIM'(185,612349).
+'gene Location'(185,'12q23.2').
+'disease Id'(185,157).
+diagnostic(185,'PKU').
+transmition(185,'AR').
+'gene Name'(186,'HBB').
+'gene OMIM'(186,141900).
+'gene Location'(186,'11p15.4').
+'disease Id'(186,158).
+diagnostic(186,'AF').
+transmition(186,'AR').
+'gene Name'(187,'NT5C3A').
+'gene OMIM'(187,606224).
+'gene Location'(187,'7p14.3').
+'disease Id'(187,159).
+diagnostic(187,'AH').
+transmition(187,'AR').
+'gene Name'(188,'TMPRSS6').
+'gene OMIM'(188,609862).
+'gene Location'(188,'22q12.3').
+'disease Id'(188,160).
+diagnostic(188,'AI').
+transmition(188,'AR').
+'gene Name'(189,'C15orf41').
+'gene OMIM'(189,615626).
+'gene Location'(189,'15q14').
+'disease Id'(189,161).
+diagnostic(189,'AD').
+transmition(189,'AR').
+'gene Name'(190,'CDAN1').
+'gene OMIM'(190,607465).
+'gene Location'(190,'15q15.2').
+'disease Id'(190,162).
+diagnostic(190,'AD').
+transmition(190,'AR').
+'gene Name'(191,'CDAN3').
+'gene OMIM'(191,105600).
+'gene Location'(191,'15q21').
+'disease Id'(191,163).
+diagnostic(191,'AD').
+transmition(191,'AD').
+'gene Name'(192,'KLF1').
+'gene OMIM'(192,600599).
+'gene Location'(192,'19p13.13').
+'disease Id'(192,164).
+diagnostic(192,'AD').
+transmition(192,'AD').
+'gene Name'(193,'SEC23B').
+'gene OMIM'(193,610512).
+'gene Location'(193,'20p11.23').
+'disease Id'(193,165).
+diagnostic(193,'AD').
+transmition(193,'AR').
+'gene Name'(194,'DJ1').
+'gene OMIM'(194,602533).
+'gene Location'(194,'1p36.23').
+'disease Id'(194,166).
+diagnostic(194,'PKS').
+transmition(194,'AR').
+'gene Name'(195,'ATP13A2').
+'gene OMIM'(195,610513).
+'gene Location'(195,'1p36.13').
+'disease Id'(195,167).
+diagnostic(195,'PKS').
+transmition(195,'AR').
+'gene Name'(196,'PINK1').
+'gene OMIM'(196,608309).
+'gene Location'(196,'1p36.12').
+'disease Id'(196,168).
+diagnostic(196,'PKS').
+transmition(196,'AR').
+'gene Name'(197,'PARK10').
+'gene OMIM'(197,606852).
+'gene Location'(197,'1p32').
+'disease Id'(197,169).
+diagnostic(197,'PKS').
+'gene Name'(197,'PARK10').
+'gene OMIM'(197,606852).
+'gene Location'(197,'1p32').
+'disease Id'(197,169).
+diagnostic(197,'PKS').
+'gene Name'(197,'PARK10').
+'gene OMIM'(197,606852).
+'gene Location'(197,'1p32').
+'disease Id'(197,169).
+diagnostic(197,'PKS').
+'gene Name'(196,'PINK1').
+'gene OMIM'(196,608309).
+'gene Location'(196,'1p36.12').
+'disease Id'(196,168).
+diagnostic(196,'PKS').
+transmition(196,'AR').
+'gene Name'(198,'DNAJC6').
+'gene OMIM'(198,608375).
+'gene Location'(198,'1p31.3').
+'disease Id'(198,170).
+diagnostic(198,'PKS').
+transmition(198,'AR').
+'gene Name'(199,'DNAJC6').
+'gene OMIM'(199,608375).
+'gene Location'(199,'1p31.3').
+'disease Id'(199,170).
+diagnostic(199,'PKS').
+transmition(199,'AR').
+'gene Name'(200,'GBA').
+'gene OMIM'(200,606463).
+'gene Location'(200,'1q22').
+'disease Id'(200,172).
+diagnostic(200,'PKS').
+transmition(200,'AD,').
+'gene Name'(201,'PARK16').
+'gene OMIM'(201,613164).
+'gene Location'(201,'1q32').
+'disease Id'(201,173).
+diagnostic(201,'PKS').
+'gene Name'(201,'PARK16').
+'gene OMIM'(201,613164).
+'gene Location'(201,'1q32').
+'disease Id'(201,173).
+diagnostic(201,'PKS').
+'gene Name'(201,'PARK16').
+'gene OMIM'(201,613164).
+'gene Location'(201,'1q32').
+'disease Id'(201,173).
+diagnostic(201,'PKS').
+'gene Name'(200,'GBA').
+'gene OMIM'(200,606463).
+'gene Location'(200,'1q22').
+'disease Id'(200,172).
+diagnostic(200,'PKS').
+transmition(200,'AD,').
+'gene Name'(202,'PARK3').
+'gene OMIM'(202,602404).
+'gene Location'(202,'2p13').
+'disease Id'(202,174).
+diagnostic(202,'PKS').
+'gene Name'(202,'PARK3').
+'gene OMIM'(202,602404).
+'gene Location'(202,'2p13').
+'disease Id'(202,174).
+diagnostic(202,'PKS').
+'gene Name'(202,'PARK3').
+'gene OMIM'(202,602404).
+'gene Location'(202,'2p13').
+'disease Id'(202,174).
+diagnostic(202,'PKS').
+'gene Name'(200,'GBA').
+'gene OMIM'(200,606463).
+'gene Location'(200,'1q22').
+'disease Id'(200,172).
+diagnostic(200,'PKS').
+transmition(200,'AD,').
+'gene Name'(203,'HTRA2').
+'gene OMIM'(203,606441).
+'gene Location'(203,'2p13.1').
+'disease Id'(203,175).
+diagnostic(203,'PKS').
+'gene Name'(203,'HTRA2').
+'gene OMIM'(203,606441).
+'gene Location'(203,'2p13.1').
+'disease Id'(203,175).
+diagnostic(203,'PKS').
+'gene Name'(203,'HTRA2').
+'gene OMIM'(203,606441).
+'gene Location'(203,'2p13.1').
+'disease Id'(203,175).
+diagnostic(203,'PKS').
+'gene Name'(199,'DNAJC6').
+'gene OMIM'(199,608375).
+'gene Location'(199,'1p31.3').
+'disease Id'(199,170).
+diagnostic(199,'PKS').
+transmition(199,'AR').
+'gene Name'(204,'GIGYF2').
+'gene OMIM'(204,612003).
+'gene Location'(204,'2q37.1').
+'disease Id'(204,176).
+diagnostic(204,'PKS').
+'gene Name'(204,'GIGYF2').
+'gene OMIM'(204,612003).
+'gene Location'(204,'2q37.1').
+'disease Id'(204,176).
+diagnostic(204,'PKS').
+'gene Name'(204,'GIGYF2').
+'gene OMIM'(204,612003).
+'gene Location'(204,'2q37.1').
+'disease Id'(204,176).
+diagnostic(204,'PKS').
+'gene Name'(199,'DNAJC6').
+'gene OMIM'(199,608375).
+'gene Location'(199,'1p31.3').
+'disease Id'(199,170).
+diagnostic(199,'PKS').
+transmition(199,'AR').
+'gene Name'(205,'PARK21').
+'gene OMIM'(205,616361).
+'gene Location'(205,'3q22').
+'disease Id'(205,177).
+diagnostic(205,'PKS').
+transmition(205,'AD').
+'gene Name'(206,'EIF4G1').
+'gene OMIM'(206,600495).
+'gene Location'(206,'3q27.1').
+'disease Id'(206,178).
+diagnostic(206,'PKS').
+transmition(206,'AD').
+'gene Name'(207,'UCHL1').
+'gene OMIM'(207,191342).
+'gene Location'(207,'4p13').
+'disease Id'(207,179).
+diagnostic(207,'PKS').
+transmition(207,'AD').
+'gene Name'(208,'SNCA').
+'gene OMIM'(208,163890).
+'gene Location'(208,'4q22.1').
+'disease Id'(208,180).
+diagnostic(208,'PKS').
+transmition(208,'AD').
+'gene Name'(209,'SNCA').
+'gene OMIM'(209,163890).
+'gene Location'(209,'4q22.1').
+'disease Id'(209,181).
+diagnostic(209,'PKS').
+transmition(209,'AD').
+'gene Name'(210,'ADH1C').
+'gene OMIM'(210,103730).
+'gene Location'(210,'4q23').
+'disease Id'(210,182).
+diagnostic(210,'PKS').
+transmition(210,'AD,').
+'gene Name'(211,'PRKN').
+'gene OMIM'(211,602544).
+'gene Location'(211,'6q26').
+'disease Id'(211,183).
+diagnostic(211,'PKS').
+transmition(211,'AR').
+'gene Name'(212,'TBP').
+'gene OMIM'(212,600075).
+'gene Location'(212,'6q27').
+'disease Id'(212,184).
+diagnostic(212,'PKS').
+transmition(212,'AD,').
+'gene Name'(213,'CHCHD2').
+'gene OMIM'(213,616244).
+'gene Location'(213,'7p11.2').
+'disease Id'(213,185).
+diagnostic(213,'PKS').
+transmition(213,'AD').
+'gene Name'(214,'LRRK2').
+'gene OMIM'(214,609007).
+'gene Location'(214,'12q12').
+'disease Id'(214,186).
+diagnostic(214,'PKS').
+transmition(214,'AD').
+'gene Name'(215,'ATXN2').
+'gene OMIM'(215,601517).
+'gene Location'(215,'12q24.12').
+'disease Id'(215,187).
+diagnostic(215,'PKS').
+transmition(215,'AD,').
+'gene Name'(216,'ATXN8OS').
+'gene OMIM'(216,603680).
+'gene Location'(216,'13q21.33').
+'disease Id'(216,187).
+diagnostic(216,'PKS').
+transmition(216,'AD,').
+'gene Name'(217,'VPS13C').
+'gene OMIM'(217,608879).
+'gene Location'(217,'15q22.2').
+'disease Id'(217,189).
+diagnostic(217,'PKS').
+transmition(217,'AR').
+'gene Name'(218,'VPS35').
+'gene OMIM'(218,601501).
+'gene Location'(218,'16q11.2').
+'disease Id'(218,190).
+diagnostic(218,'PKS').
+transmition(218,'AD').
+'gene Name'(219,'MAPT').
+'gene OMIM'(219,157140).
+'gene Location'(219,'17q21.31').
+'disease Id'(219,191).
+diagnostic(219,'PKS').
+transmition(219,'AD,').
+'gene Name'(220,'SYNJ1').
+'gene OMIM'(220,604297).
+'gene Location'(220,'21q22.11').
+'disease Id'(220,192).
+diagnostic(220,'PKS').
+transmition(220,'AR').
+'gene Name'(221,'FBXO7').
+'gene OMIM'(221,605648).
+'gene Location'(221,'22q12.3').
+'disease Id'(221,193).
+diagnostic(221,'PKS').
+transmition(221,'AR').
+'gene Name'(222,'PLA2G6').
+'gene OMIM'(222,603604).
+'gene Location'(222,'22q13.1').
+'disease Id'(222,194).
+diagnostic(222,'PKS').
+transmition(222,'AR').
+'gene Name'(223,'PARK12').
+'gene OMIM'(223,300557).
+'gene Location'(223,'Xq21-q25').
+'disease Id'(223,195).
+diagnostic(223,'PKS').
+'gene Name'(223,'PARK12').
+'gene OMIM'(223,300557).
+'gene Location'(223,'Xq21-q25').
+'disease Id'(223,195).
+diagnostic(223,'PKS').
+'gene Name'(223,'PARK12').
+'gene OMIM'(223,300557).
+'gene Location'(223,'Xq21-q25').
+'disease Id'(223,195).
+diagnostic(223,'PKS').
+'gene Name'(222,'PLA2G6').
+'gene OMIM'(222,603604).
+'gene Location'(222,'22q13.1').
+'disease Id'(222,194).
+diagnostic(222,'PKS').
+transmition(222,'AR').
+'gene Name'(224,'GLUD2').
+'gene OMIM'(224,300144).
+'gene Location'(224,'Xq24').
+'disease Id'(224,196).
+diagnostic(224,'PKS').
+transmition(224,'AD,').
+'gene Name'(224,'GLUD2').
+'gene OMIM'(224,300144).
+'gene Location'(224,'Xq24').
+'disease Id'(224,196).
+diagnostic(224,'PKS').
+transmition(224,'AD,').
+'gene Name'(224,'GLUD2').
+'gene OMIM'(224,300144).
+'gene Location'(224,'Xq24').
+'disease Id'(224,196).
+diagnostic(224,'PKS').
+transmition(224,'AD,').
+'gene Name'(222,'PLA2G6').
+'gene OMIM'(222,603604).
+'gene Location'(222,'22q13.1').
+'disease Id'(222,194).
+diagnostic(222,'PKS').
+transmition(222,'AR').
+'gene Name'(221,'FBXO7').
+'gene OMIM'(221,605648).
+'gene Location'(221,'22q12.3').
+'disease Id'(221,193).
+diagnostic(221,'PKS').
+transmition(221,'AR').
+'gene Name'(221,'FBXO7').
+'gene OMIM'(221,605648).
+'gene Location'(221,'22q12.3').
+'disease Id'(221,193).
+diagnostic(221,'PKS').
+transmition(221,'AR').
+'gene Name'(220,'SYNJ1').
+'gene OMIM'(220,604297).
+'gene Location'(220,'21q22.11').
+'disease Id'(220,192).
+diagnostic(220,'PKS').
+transmition(220,'AR').
+'gene Name'(220,'SYNJ1').
+'gene OMIM'(220,604297).
+'gene Location'(220,'21q22.11').
+'disease Id'(220,192).
+diagnostic(220,'PKS').
+transmition(220,'AR').
+'gene Name'(219,'MAPT').
+'gene OMIM'(219,157140).
+'gene Location'(219,'17q21.31').
+'disease Id'(219,191).
+diagnostic(219,'PKS').
+transmition(219,'AD,').
+'gene Name'(219,'MAPT').
+'gene OMIM'(219,157140).
+'gene Location'(219,'17q21.31').
+'disease Id'(219,191).
+diagnostic(219,'PKS').
+transmition(219,'AD,').
+'gene Name'(218,'VPS35').
+'gene OMIM'(218,601501).
+'gene Location'(218,'16q11.2').
+'disease Id'(218,190).
+diagnostic(218,'PKS').
+transmition(218,'AD').
+'gene Name'(218,'VPS35').
+'gene OMIM'(218,601501).
+'gene Location'(218,'16q11.2').
+'disease Id'(218,190).
+diagnostic(218,'PKS').
+transmition(218,'AD').
+'gene Name'(217,'VPS13C').
+'gene OMIM'(217,608879).
+'gene Location'(217,'15q22.2').
+'disease Id'(217,189).
+diagnostic(217,'PKS').
+transmition(217,'AR').
+'gene Name'(217,'VPS13C').
+'gene OMIM'(217,608879).
+'gene Location'(217,'15q22.2').
+'disease Id'(217,189).
+diagnostic(217,'PKS').
+transmition(217,'AR').
+'gene Name'(216,'ATXN8OS').
+'gene OMIM'(216,603680).
+'gene Location'(216,'13q21.33').
+'disease Id'(216,187).
+diagnostic(216,'PKS').
+transmition(216,'AD,').
+'gene Name'(216,'ATXN8OS').
+'gene OMIM'(216,603680).
+'gene Location'(216,'13q21.33').
+'disease Id'(216,187).
+diagnostic(216,'PKS').
+transmition(216,'AD,').
+'gene Name'(215,'ATXN2').
+'gene OMIM'(215,601517).
+'gene Location'(215,'12q24.12').
+'disease Id'(215,187).
+diagnostic(215,'PKS').
+transmition(215,'AD,').
+'gene Name'(215,'ATXN2').
+'gene OMIM'(215,601517).
+'gene Location'(215,'12q24.12').
+'disease Id'(215,187).
+diagnostic(215,'PKS').
+transmition(215,'AD,').
+'gene Name'(214,'LRRK2').
+'gene OMIM'(214,609007).
+'gene Location'(214,'12q12').
+'disease Id'(214,186).
+diagnostic(214,'PKS').
+transmition(214,'AD').
+'gene Name'(214,'LRRK2').
+'gene OMIM'(214,609007).
+'gene Location'(214,'12q12').
+'disease Id'(214,186).
+diagnostic(214,'PKS').
+transmition(214,'AD').
+'gene Name'(213,'CHCHD2').
+'gene OMIM'(213,616244).
+'gene Location'(213,'7p11.2').
+'disease Id'(213,185).
+diagnostic(213,'PKS').
+transmition(213,'AD').
+'gene Name'(213,'CHCHD2').
+'gene OMIM'(213,616244).
+'gene Location'(213,'7p11.2').
+'disease Id'(213,185).
+diagnostic(213,'PKS').
+transmition(213,'AD').
+'gene Name'(212,'TBP').
+'gene OMIM'(212,600075).
+'gene Location'(212,'6q27').
+'disease Id'(212,184).
+diagnostic(212,'PKS').
+transmition(212,'AD,').
+'gene Name'(212,'TBP').
+'gene OMIM'(212,600075).
+'gene Location'(212,'6q27').
+'disease Id'(212,184).
+diagnostic(212,'PKS').
+transmition(212,'AD,').
+'gene Name'(211,'PRKN').
+'gene OMIM'(211,602544).
+'gene Location'(211,'6q26').
+'disease Id'(211,183).
+diagnostic(211,'PKS').
+transmition(211,'AR').
+'gene Name'(211,'PRKN').
+'gene OMIM'(211,602544).
+'gene Location'(211,'6q26').
+'disease Id'(211,183).
+diagnostic(211,'PKS').
+transmition(211,'AR').
+'gene Name'(210,'ADH1C').
+'gene OMIM'(210,103730).
+'gene Location'(210,'4q23').
+'disease Id'(210,182).
+diagnostic(210,'PKS').
+transmition(210,'AD,').
+'gene Name'(210,'ADH1C').
+'gene OMIM'(210,103730).
+'gene Location'(210,'4q23').
+'disease Id'(210,182).
+diagnostic(210,'PKS').
+transmition(210,'AD,').
+'gene Name'(209,'SNCA').
+'gene OMIM'(209,163890).
+'gene Location'(209,'4q22.1').
+'disease Id'(209,181).
+diagnostic(209,'PKS').
+transmition(209,'AD').
+'gene Name'(209,'SNCA').
+'gene OMIM'(209,163890).
+'gene Location'(209,'4q22.1').
+'disease Id'(209,181).
+diagnostic(209,'PKS').
+transmition(209,'AD').
+'gene Name'(208,'SNCA').
+'gene OMIM'(208,163890).
+'gene Location'(208,'4q22.1').
+'disease Id'(208,180).
+diagnostic(208,'PKS').
+transmition(208,'AD').
+'gene Name'(208,'SNCA').
+'gene OMIM'(208,163890).
+'gene Location'(208,'4q22.1').
+'disease Id'(208,180).
+diagnostic(208,'PKS').
+transmition(208,'AD').
+'gene Name'(207,'UCHL1').
+'gene OMIM'(207,191342).
+'gene Location'(207,'4p13').
+'disease Id'(207,179).
+diagnostic(207,'PKS').
+transmition(207,'AD').
+'gene Name'(207,'UCHL1').
+'gene OMIM'(207,191342).
+'gene Location'(207,'4p13').
+'disease Id'(207,179).
+diagnostic(207,'PKS').
+transmition(207,'AD').
+'gene Name'(206,'EIF4G1').
+'gene OMIM'(206,600495).
+'gene Location'(206,'3q27.1').
+'disease Id'(206,178).
+diagnostic(206,'PKS').
+transmition(206,'AD').
+'gene Name'(206,'EIF4G1').
+'gene OMIM'(206,600495).
+'gene Location'(206,'3q27.1').
+'disease Id'(206,178).
+diagnostic(206,'PKS').
+transmition(206,'AD').
+'gene Name'(205,'PARK21').
+'gene OMIM'(205,616361).
+'gene Location'(205,'3q22').
+'disease Id'(205,177).
+diagnostic(205,'PKS').
+transmition(205,'AD').
+'gene Name'(205,'PARK21').
+'gene OMIM'(205,616361).
+'gene Location'(205,'3q22').
+'disease Id'(205,177).
+diagnostic(205,'PKS').
+transmition(205,'AD').
+'gene Name'(198,'DNAJC6').
+'gene OMIM'(198,608375).
+'gene Location'(198,'1p31.3').
+'disease Id'(198,170).
+diagnostic(198,'PKS').
+transmition(198,'AR').
+'gene Name'(198,'DNAJC6').
+'gene OMIM'(198,608375).
+'gene Location'(198,'1p31.3').
+'disease Id'(198,170).
+diagnostic(198,'PKS').
+transmition(198,'AR').
+'gene Name'(196,'PINK1').
+'gene OMIM'(196,608309).
+'gene Location'(196,'1p36.12').
+'disease Id'(196,168).
+diagnostic(196,'PKS').
+transmition(196,'AR').
+'gene Name'(195,'ATP13A2').
+'gene OMIM'(195,610513).
+'gene Location'(195,'1p36.13').
+'disease Id'(195,167).
+diagnostic(195,'PKS').
+transmition(195,'AR').
+'gene Name'(195,'ATP13A2').
+'gene OMIM'(195,610513).
+'gene Location'(195,'1p36.13').
+'disease Id'(195,167).
+diagnostic(195,'PKS').
+transmition(195,'AR').
+'gene Name'(194,'DJ1').
+'gene OMIM'(194,602533).
+'gene Location'(194,'1p36.23').
+'disease Id'(194,166).
+diagnostic(194,'PKS').
+transmition(194,'AR').
+'gene Name'(194,'DJ1').
+'gene OMIM'(194,602533).
+'gene Location'(194,'1p36.23').
+'disease Id'(194,166).
+diagnostic(194,'PKS').
+transmition(194,'AR').
+'gene Name'(193,'SEC23B').
+'gene OMIM'(193,610512).
+'gene Location'(193,'20p11.23').
+'disease Id'(193,165).
+diagnostic(193,'AD').
+transmition(193,'AR').
+'gene Name'(193,'SEC23B').
+'gene OMIM'(193,610512).
+'gene Location'(193,'20p11.23').
+'disease Id'(193,165).
+diagnostic(193,'AD').
+transmition(193,'AR').
+'gene Name'(192,'KLF1').
+'gene OMIM'(192,600599).
+'gene Location'(192,'19p13.13').
+'disease Id'(192,164).
+diagnostic(192,'AD').
+transmition(192,'AD').
+'gene Name'(192,'KLF1').
+'gene OMIM'(192,600599).
+'gene Location'(192,'19p13.13').
+'disease Id'(192,164).
+diagnostic(192,'AD').
+transmition(192,'AD').
+'gene Name'(191,'CDAN3').
+'gene OMIM'(191,105600).
+'gene Location'(191,'15q21').
+'disease Id'(191,163).
+diagnostic(191,'AD').
+transmition(191,'AD').
+'gene Name'(191,'CDAN3').
+'gene OMIM'(191,105600).
+'gene Location'(191,'15q21').
+'disease Id'(191,163).
+diagnostic(191,'AD').
+transmition(191,'AD').
+'gene Name'(190,'CDAN1').
+'gene OMIM'(190,607465).
+'gene Location'(190,'15q15.2').
+'disease Id'(190,162).
+diagnostic(190,'AD').
+transmition(190,'AR').
+'gene Name'(190,'CDAN1').
+'gene OMIM'(190,607465).
+'gene Location'(190,'15q15.2').
+'disease Id'(190,162).
+diagnostic(190,'AD').
+transmition(190,'AR').
+'gene Name'(189,'C15orf41').
+'gene OMIM'(189,615626).
+'gene Location'(189,'15q14').
+'disease Id'(189,161).
+diagnostic(189,'AD').
+transmition(189,'AR').
+'gene Name'(189,'C15orf41').
+'gene OMIM'(189,615626).
+'gene Location'(189,'15q14').
+'disease Id'(189,161).
+diagnostic(189,'AD').
+transmition(189,'AR').
+'gene Name'(188,'TMPRSS6').
+'gene OMIM'(188,609862).
+'gene Location'(188,'22q12.3').
+'disease Id'(188,160).
+diagnostic(188,'AI').
+transmition(188,'AR').
+'gene Name'(188,'TMPRSS6').
+'gene OMIM'(188,609862).
+'gene Location'(188,'22q12.3').
+'disease Id'(188,160).
+diagnostic(188,'AI').
+transmition(188,'AR').
+'gene Name'(187,'NT5C3A').
+'gene OMIM'(187,606224).
+'gene Location'(187,'7p14.3').
+'disease Id'(187,159).
+diagnostic(187,'AH').
+transmition(187,'AR').
+'gene Name'(187,'NT5C3A').
+'gene OMIM'(187,606224).
+'gene Location'(187,'7p14.3').
+'disease Id'(187,159).
+diagnostic(187,'AH').
+transmition(187,'AR').
+'gene Name'(186,'HBB').
+'gene OMIM'(186,141900).
+'gene Location'(186,'11p15.4').
+'disease Id'(186,158).
+diagnostic(186,'AF').
+transmition(186,'AR').
+'gene Name'(186,'HBB').
+'gene OMIM'(186,141900).
+'gene Location'(186,'11p15.4').
+'disease Id'(186,158).
+diagnostic(186,'AF').
+transmition(186,'AR').
+'gene Name'(185,'PAH').
+'gene OMIM'(185,612349).
+'gene Location'(185,'12q23.2').
+'disease Id'(185,157).
+diagnostic(185,'PKU').
+transmition(185,'AR').
+'gene Name'(185,'PAH').
+'gene OMIM'(185,612349).
+'gene Location'(185,'12q23.2').
+'disease Id'(185,157).
+diagnostic(185,'PKU').
+transmition(185,'AR').
+'gene Name'(184,'HTT').
+'gene OMIM'(184,613004).
+'gene Location'(184,'4p16.3').
+'disease Id'(184,156).
+diagnostic(184,'HD').
+transmition(184,'AD').
+'gene Name'(184,'HTT').
+'gene OMIM'(184,613004).
+'gene Location'(184,'4p16.3').
+'disease Id'(184,156).
+diagnostic(184,'HD').
+transmition(184,'AD').
+'gene Name'(183,'ADAM10').
+'gene OMIM'(183,602192).
+'gene Location'(183,'15q21.3').
+'disease Id'(183,155).
+diagnostic(183,'AZH18').
+transmition(183,'AD').
+'gene Name'(183,'ADAM10').
+'gene OMIM'(183,602192).
+'gene Location'(183,'15q21.3').
+'disease Id'(183,155).
+diagnostic(183,'AZH18').
+transmition(183,'AD').
+'gene Name'(182,'AD11').
+'gene OMIM'(182,609790).
+'gene Location'(182,'9p22.1').
+'disease Id'(182,154).
+diagnostic(182,'AZH11').
+transmition(182,'AD').
+'gene Name'(182,'AD11').
+'gene OMIM'(182,609790).
+'gene Location'(182,'9p22.1').
+'disease Id'(182,154).
+diagnostic(182,'AZH11').
+transmition(182,'AD').
+'gene Name'(181,'AD10').
+'gene OMIM'(181,609636).
+'gene Location'(181,'7q36').
+'disease Id'(181,153).
+diagnostic(181,'AZH10').
+transmition(181,'AD').
+'gene Name'(181,'AD10').
+'gene OMIM'(181,609636).
+'gene Location'(181,'7q36').
+'disease Id'(181,153).
+diagnostic(181,'AZH10').
+transmition(181,'AD').
+'gene Name'(180,'ABCA7').
+'gene OMIM'(180,605414).
+'gene Location'(180,'19p13.3').
+'disease Id'(180,152).
+diagnostic(180,'AZH9').
+transmition(180,'AD').
+'gene Name'(180,'ABCA7').
+'gene OMIM'(180,605414).
+'gene Location'(180,'19p13.3').
+'disease Id'(180,152).
+diagnostic(180,'AZH9').
+transmition(180,'AD').
+'gene Name'(179,'AD8').
+'gene OMIM'(179,607116).
+'gene Location'(179,'20p').
+'disease Id'(179,151).
+diagnostic(179,'AZH8').
+transmition(179,'AD').
+'gene Name'(179,'AD8').
+'gene OMIM'(179,607116).
+'gene Location'(179,'20p').
+'disease Id'(179,151).
+diagnostic(179,'AZH8').
+transmition(179,'AD').
+'gene Name'(178,'AD7').
+'gene OMIM'(178,606187).
+'gene Location'(178,'10p13').
+'disease Id'(178,150).
+diagnostic(178,'AZH7').
+transmition(178,'AD').
+'gene Name'(178,'AD7').
+'gene OMIM'(178,606187).
+'gene Location'(178,'10p13').
+'disease Id'(178,150).
+diagnostic(178,'AZH7').
+transmition(178,'AD').
+'gene Name'(177,'AD6').
+'gene OMIM'(177,605526).
+'gene Location'(177,'10q24').
+'disease Id'(177,149).
+diagnostic(177,'AZH6').
+transmition(177,'AD').
+'gene Name'(177,'AD6').
+'gene OMIM'(177,605526).
+'gene Location'(177,'10q24').
+'disease Id'(177,149).
+diagnostic(177,'AZH6').
+transmition(177,'AD').
+'gene Name'(176,'AD5').
+'gene OMIM'(176,600759).
+'gene Location'(176,'12p11.23-q13.12').
+'disease Id'(176,148).
+diagnostic(176,'AZH5').
+transmition(176,'AD').
+'gene Name'(176,'AD5').
+'gene OMIM'(176,600759).
+'gene Location'(176,'12p11.23-q13.12').
+'disease Id'(176,148).
+diagnostic(176,'AZH5').
+transmition(176,'AD').
+'gene Name'(175,'PSEN2').
+'gene OMIM'(175,600759).
+'gene Location'(175,'1q42.13').
+'disease Id'(175,147).
+diagnostic(175,'AZH4').
+transmition(175,'AD').
+'gene Name'(175,'PSEN2').
+'gene OMIM'(175,600759).
+'gene Location'(175,'1q42.13').
+'disease Id'(175,147).
+diagnostic(175,'AZH4').
+transmition(175,'AD').
+'gene Name'(174,'APOE').
+'gene OMIM'(174,107741).
+'gene Location'(174,'19q13.32').
+'disease Id'(174,146).
+diagnostic(174,'AZH2').
+transmition(174,'AD').
+'gene Name'(174,'APOE').
+'gene OMIM'(174,107741).
+'gene Location'(174,'19q13.32').
+'disease Id'(174,146).
+diagnostic(174,'AZH2').
+transmition(174,'AD').
+'gene Name'(173,'APP').
+'gene OMIM'(173,104760).
+'gene Location'(173,'21q21.3').
+'disease Id'(173,145).
+diagnostic(173,'AZH1').
+transmition(173,'AD').
+'gene Name'(173,'APP').
+'gene OMIM'(173,104760).
+'gene Location'(173,'21q21.3').
+'disease Id'(173,145).
+diagnostic(173,'AZH1').
+transmition(173,'AD').
+'gene Name'(172,'MPO').
+'gene OMIM'(172,606989).
+'gene Location'(172,'17q22').
+'disease Id'(172,145).
+diagnostic(172,'AZH1').
+transmition(172,'AD').
+'gene Name'(172,'MPO').
+'gene OMIM'(172,606989).
+'gene Location'(172,'17q22').
+'disease Id'(172,145).
+diagnostic(172,'AZH1').
+transmition(172,'AD').
+'gene Name'(171,'A2M').
+'gene OMIM'(171,103950).
+'gene Location'(171,'12p13.31').
+'disease Id'(171,145).
+diagnostic(171,'AZH1').
+transmition(171,'AD').
+'gene Name'(171,'A2M').
+'gene OMIM'(171,103950).
+'gene Location'(171,'12p13.31').
+'disease Id'(171,145).
+diagnostic(171,'AZH1').
+transmition(171,'AD').
+'gene Name'(170,'PLAU').
+'gene OMIM'(170,191840).
+'gene Location'(170,'10q22.2').
+'disease Id'(170,145).
+diagnostic(170,'AZH1').
+transmition(170,'AD').
+'gene Name'(170,'PLAU').
+'gene OMIM'(170,191840).
+'gene Location'(170,'10q22.2').
+'disease Id'(170,145).
+diagnostic(170,'AZH1').
+transmition(170,'AD').
+'gene Name'(169,'NOS3').
+'gene OMIM'(169,163729).
+'gene Location'(169,'7q36.1').
+'disease Id'(169,145).
+diagnostic(169,'AZH1').
+transmition(169,'AD').
+'gene Name'(169,'NOS3').
+'gene OMIM'(169,163729).
+'gene Location'(169,'7q36.1').
+'disease Id'(169,145).
+diagnostic(169,'AZH1').
+transmition(169,'AD').
+'gene Name'(168,'HFE').
+'gene OMIM'(168,613609).
+'gene Location'(168,'6p22.2').
+'disease Id'(168,145).
+diagnostic(168,'AZH1').
+transmition(168,'AD').
+'gene Name'(168,'HFE').
+'gene OMIM'(168,613609).
+'gene Location'(168,'6p22.2').
+'disease Id'(168,145).
+diagnostic(168,'AZH1').
+transmition(168,'AD').
+'gene Name'(167,'APOE').
+'gene OMIM'(167,107741).
+'gene Location'(167,'19q13.32').
+'disease Id'(167,144).
+diagnostic(167,'AZH3').
+transmition(167,'AD').
+'gene Name'(167,'APOE').
+'gene OMIM'(167,107741).
+'gene Location'(167,'19q13.32').
+'disease Id'(167,144).
+diagnostic(167,'AZH3').
+transmition(167,'AD').
+'gene Name'(166,'PSEN1').
+'gene OMIM'(166,104311).
+'gene Location'(166,'14q24.2').
+'disease Id'(166,144).
+diagnostic(166,'AZH3').
+transmition(166,'AD').
+'gene Name'(166,'PSEN1').
+'gene OMIM'(166,104311).
+'gene Location'(166,'14q24.2').
+'disease Id'(166,144).
+diagnostic(166,'AZH3').
+transmition(166,'AD').
+'gene Name'(165,'PSEN1').
+'gene OMIM'(165,104311).
+'gene Location'(165,'14q24.2').
+'disease Id'(165,144).
+diagnostic(165,'AZH3').
+transmition(165,'AD').
+'gene Name'(165,'PSEN1').
+'gene OMIM'(165,104311).
+'gene Location'(165,'14q24.2').
+'disease Id'(165,144).
+diagnostic(165,'AZH3').
+transmition(165,'AD').
+'gene Name'(164,'PSEN1').
+'gene OMIM'(164,104311).
+'gene Location'(164,'14q24.2').
+'disease Id'(164,144).
+diagnostic(164,'AZH3').
+transmition(164,'AD').
+'gene Name'(164,'PSEN1').
+'gene OMIM'(164,104311).
+'gene Location'(164,'14q24.2').
+'disease Id'(164,144).
+diagnostic(164,'AZH3').
+transmition(164,'AD').
+'gene Name'(163,'DYRK1B').
+'gene OMIM'(163,604556).
+'gene Location'(163,'19q13.2').
+'disease Id'(163,143).
+diagnostic(163,'Aob').
+transmition(163,'AD').
+'gene Name'(163,'DYRK1B').
+'gene OMIM'(163,604556).
+'gene Location'(163,'19q13.2').
+'disease Id'(163,143).
+diagnostic(163,'Aob').
+transmition(163,'AD').
+'gene Name'(162,'AOMS2').
+'gene OMIM'(162,605572).
+'gene Location'(162,'17p12').
+'disease Id'(162,142).
+diagnostic(162,'Aob').
+transmition(162,'AD').
+'gene Name'(162,'AOMS2').
+'gene OMIM'(162,605572).
+'gene Location'(162,'17p12').
+'disease Id'(162,142).
+diagnostic(162,'Aob').
+transmition(162,'AD').
+'gene Name'(161,'MTTP').
+'gene OMIM'(161,157147).
+'gene Location'(161,'4q23').
+'disease Id'(161,140).
+diagnostic(161,'Aob').
+transmition(161,'AD').
+'gene Name'(161,'MTTP').
+'gene OMIM'(161,157147).
+'gene Location'(161,'4q23').
+'disease Id'(161,140).
+diagnostic(161,'Aob').
+transmition(161,'AD').
+'gene Name'(160,'AOMS1').
+'gene OMIM'(160,605552).
+'gene Location'(160,'3q27').
+'disease Id'(160,140).
+diagnostic(160,'Aob').
+transmition(160,'AD').
+'gene Name'(160,'AOMS1').
+'gene OMIM'(160,605552).
+'gene Location'(160,'3q27').
+'disease Id'(160,140).
+diagnostic(160,'Aob').
+transmition(160,'AD').
+'gene Name'(159,'CELA2A').
+'gene OMIM'(159,609443).
+'gene Location'(159,'1p36.21').
+'disease Id'(159,139).
+diagnostic(159,'Aob').
+transmition(159,'AD').
+'gene Name'(159,'CELA2A').
+'gene OMIM'(159,609443).
+'gene Location'(159,'1p36.21').
+'disease Id'(159,139).
+diagnostic(159,'Aob').
+transmition(159,'AD').
+'gene Name'(158,'IDDM1').
+'gene OMIM'(158,222100).
+'gene Location'(158,'6p21.3').
+'disease Id'(158,138).
+diagnostic(158,'DT1').
+transmition(158,'AR').
+'gene Name'(158,'IDDM1').
+'gene OMIM'(158,222100).
+'gene Location'(158,'6p21.3').
+'disease Id'(158,138).
+diagnostic(158,'DT1').
+transmition(158,'AR').
+'gene Name'(147,'FTH1').
+'gene OMIM'(147,134770).
+'gene Location'(147,'11q12.3').
+'disease Id'(147,127).
+diagnostic(147,'HC').
+transmition(147,'AD').
+'gene Name'(146,'TFR2').
+'gene OMIM'(146,604720).
+'gene Location'(146,'7q22.1').
+'disease Id'(146,126).
+diagnostic(146,'HC').
+transmition(146,'AR').
+'gene Name'(146,'TFR2').
+'gene OMIM'(146,604720).
+'gene Location'(146,'7q22.1').
+'disease Id'(146,126).
+diagnostic(146,'HC').
+transmition(146,'AR').
+'gene Name'(145,'HFE').
+'gene OMIM'(145,613609).
+'gene Location'(145,'6p22.2').
+'disease Id'(145,125).
+diagnostic(145,'HC').
+transmition(145,'AR').
+'gene Name'(145,'HFE').
+'gene OMIM'(145,613609).
+'gene Location'(145,'6p22.2').
+'disease Id'(145,125).
+diagnostic(145,'HC').
+transmition(145,'AR').
+'gene Name'(144,'SLC40A1').
+'gene OMIM'(144,604653).
+'gene Location'(144,'2q32.2').
+'disease Id'(144,124).
+diagnostic(144,'HC').
+transmition(144,'AD').
+'gene Name'(144,'SLC40A1').
+'gene OMIM'(144,604653).
+'gene Location'(144,'2q32.2').
+'disease Id'(144,124).
+diagnostic(144,'HC').
+transmition(144,'AD').
+'gene Name'(143,'HJV').
+'gene OMIM'(143,608374).
+'gene Location'(143,'1q21.1').
+'disease Id'(143,123).
+diagnostic(143,'HC').
+transmition(143,'AR').
+'gene Name'(143,'HJV').
+'gene OMIM'(143,608374).
+'gene Location'(143,'1q21.1').
+'disease Id'(143,123).
+diagnostic(143,'HC').
+transmition(143,'AR').
+'gene Name'(142,'CFTR').
+'gene OMIM'(142,602424).
+'gene Location'(142,'7q31.5').
+'disease Id'(142,122).
+diagnostic(142,'CF').
+transmition(142,'AR, cystic fibrosis').
+'gene Name'(142,'CFTR').
+'gene OMIM'(142,602424).
+'gene Location'(142,'7q31.5').
+'disease Id'(142,122).
+diagnostic(142,'CF').
+transmition(142,'AR, cystic fibrosis').
+'gene Name'(141,'CFTR').
+'gene OMIM'(141,602423).
+'gene Location'(141,'7q31.4').
+'disease Id'(141,121).
+diagnostic(141,'CF').
+transmition(141,'AR, cystic fibrosis').
+'gene Name'(141,'CFTR').
+'gene OMIM'(141,602423).
+'gene Location'(141,'7q31.4').
+'disease Id'(141,121).
+diagnostic(141,'CF').
+transmition(141,'AR, cystic fibrosis').
+'gene Name'(140,'CFTR').
+'gene OMIM'(140,602422).
+'gene Location'(140,'7q31.3').
+'disease Id'(140,120).
+diagnostic(140,'CF').
+transmition(140,'AD, cystic fibrosis').
+'gene Name'(140,'CFTR').
+'gene OMIM'(140,602422).
+'gene Location'(140,'7q31.3').
+'disease Id'(140,120).
+diagnostic(140,'CF').
+transmition(140,'AD, cystic fibrosis').
+'gene Name'(139,'CFTR').
+'gene OMIM'(139,602421).
+'gene Location'(139,'7q31.2').
+'disease Id'(139,119).
+diagnostic(139,'CF').
+transmition(139,'AD, cystic fibrosis').
+'gene Name'(139,'CFTR').
+'gene OMIM'(139,602421).
+'gene Location'(139,'7q31.2').
+'disease Id'(139,119).
+diagnostic(139,'CF').
+transmition(139,'AD, cystic fibrosis').
+'gene Name'(138,'PPHR').
+'gene OMIM'(138,265400).
+'gene Location'(138,'Not Mapped').
+'disease Id'(138,118).
+diagnostic(138,'PH').
+transmition(138,'AR').
+'gene Name'(138,'PPHR').
+'gene OMIM'(138,265400).
+'gene Location'(138,'Not Mapped').
+'disease Id'(138,118).
+diagnostic(138,'PH').
+transmition(138,'AR').
+'gene Name'(137,'MADH9').
+'gene OMIM'(137,603295).
+'gene Location'(137,'13q13.3').
+'disease Id'(137,117).
+diagnostic(137,'PH').
+transmition(137,'AD').
+'gene Name'(137,'MADH9').
+'gene OMIM'(137,603295).
+'gene Location'(137,'13q13.3').
+'disease Id'(137,117).
+diagnostic(137,'PH').
+transmition(137,'AD').
+'gene Name'(136,'CAV1').
+'gene OMIM'(136,601047).
+'gene Location'(136,'7q31.2').
+'disease Id'(136,116).
+diagnostic(136,'PH').
+transmition(136,'AD').
+'gene Name'(136,'CAV1').
+'gene OMIM'(136,601047).
+'gene Location'(136,'7q31.2').
+'disease Id'(136,116).
+diagnostic(136,'PH').
+transmition(136,'AD').
+'gene Name'(135,'BMPR2').
+'gene OMIM'(135,600799).
+'gene Location'(135,'2q33.1-q33.2').
+'disease Id'(135,114).
+diagnostic(135,'PH').
+transmition(135,'AD').
+'gene Name'(135,'BMPR2').
+'gene OMIM'(135,600799).
+'gene Location'(135,'2q33.1-q33.2').
+'disease Id'(135,114).
+diagnostic(135,'PH').
+transmition(135,'AD').
+'gene Name'(134,'BMPR2').
+'gene OMIM'(134,600799).
+'gene Location'(134,'2q33.1-q33.2').
+'disease Id'(134,114).
+diagnostic(134,'PH').
+transmition(134,'AD').
+'gene Name'(134,'BMPR2').
+'gene OMIM'(134,600799).
+'gene Location'(134,'2q33.1-q33.2').
+'disease Id'(134,114).
+diagnostic(134,'PH').
+transmition(134,'AD').
+'gene Name'(133,'KCNK3').
+'gene OMIM'(133,603220).
+'gene Location'(133,'2p23.3').
+'disease Id'(133,113).
+diagnostic(133,'PH').
+transmition(133,'AD').
+'gene Name'(133,'KCNK3').
+'gene OMIM'(133,603220).
+'gene Location'(133,'2p23.3').
+'disease Id'(133,113).
+diagnostic(133,'PH').
+transmition(133,'AD').
+'gene Name'(132,'DMD').
+'gene OMIM'(132,300377).
+'gene Location'(132,'Xp21.2-p21.1').
+'disease Id'(132,112).
+diagnostic(132,'CA').
+transmition(132,'XL').
+'gene Name'(132,'DMD').
+'gene OMIM'(132,300377).
+'gene Location'(132,'Xp21.2-p21.1').
+'disease Id'(132,112).
+diagnostic(132,'CA').
+transmition(132,'XL').
+'gene Name'(130,'TNNI3').
+'gene OMIM'(130,191044).
+'gene Location'(130,'19q13.42').
+'disease Id'(130,110).
+diagnostic(130,'CA').
+transmition(130,'AR').
+'gene Name'(128,'TPM1').
+'gene OMIM'(128,191010).
+'gene Location'(128,'15q22.2').
+'disease Id'(128,107).
+diagnostic(128,'CA').
+transmition(128,'AD').
+'gene Name'(127,'TPM1').
+'gene OMIM'(127,191010).
+'gene Location'(127,'15q22.2').
+'disease Id'(127,107).
+diagnostic(127,'CA').
+transmition(127,'AD').
+'gene Name'(127,'TPM1').
+'gene OMIM'(127,191010).
+'gene Location'(127,'15q22.2').
+'disease Id'(127,107).
+diagnostic(127,'CA').
+transmition(127,'AD').
+'gene Name'(126,'ACTC1').
+'gene OMIM'(126,102540).
+'gene Location'(126,'15q14').
+'disease Id'(126,105).
+diagnostic(126,'CA').
+transmition(126,'AD').
+'gene Name'(126,'ACTC1').
+'gene OMIM'(126,102540).
+'gene Location'(126,'15q14').
+'disease Id'(126,105).
+diagnostic(126,'CA').
+transmition(126,'AD').
+'gene Name'(125,'ACTC1').
+'gene OMIM'(125,102540).
+'gene Location'(125,'15q14').
+'disease Id'(125,105).
+diagnostic(125,'CA').
+transmition(125,'AD').
+'gene Name'(125,'ACTC1').
+'gene OMIM'(125,102540).
+'gene Location'(125,'15q14').
+'disease Id'(125,105).
+diagnostic(125,'CA').
+transmition(125,'AD').
+'gene Name'(124,'PSEN1').
+'gene OMIM'(124,104311).
+'gene Location'(124,'14q24.2').
+'disease Id'(124,104).
+diagnostic(124,'CA').
+transmition(124,'AD').
+'gene Name'(124,'PSEN1').
+'gene OMIM'(124,104311).
+'gene Location'(124,'14q24.2').
+'disease Id'(124,104).
+diagnostic(124,'CA').
+transmition(124,'AD').
+'gene Name'(123,'MYH7').
+'gene OMIM'(123,160760).
+'gene Location'(123,'14q11.2').
+'disease Id'(123,102).
+diagnostic(123,'CA').
+transmition(123,'AD').
+'gene Name'(123,'MYH7').
+'gene OMIM'(123,160760).
+'gene Location'(123,'14q11.2').
+'disease Id'(123,102).
+diagnostic(123,'CA').
+transmition(123,'AD').
+'gene Name'(122,'MYH7').
+'gene OMIM'(122,160760).
+'gene Location'(122,'14q11.2').
+'disease Id'(122,102).
+diagnostic(122,'CA').
+transmition(122,'AD').
+'gene Name'(122,'MYH7').
+'gene OMIM'(122,160760).
+'gene Location'(122,'14q11.2').
+'disease Id'(122,102).
+diagnostic(122,'CA').
+transmition(122,'AD').
+'gene Name'(120,'ABCC9').
+'gene OMIM'(120,601439).
+'gene Location'(120,'12p12.1').
+'disease Id'(120,100).
+diagnostic(120,'CA').
+transmition(120,'AD').
+'gene Name'(119,'CRYAB').
+'gene OMIM'(119,123590).
+'gene Location'(119,'11q23.1').
+'disease Id'(119,99).
+diagnostic(119,'CA').
+transmition(119,'AD').
+'gene Name'(119,'CRYAB').
+'gene OMIM'(119,123590).
+'gene Location'(119,'11q23.1').
+'disease Id'(119,99).
+diagnostic(119,'CA').
+transmition(119,'AD').
+'gene Name'(118,'MYBPC3').
+'gene OMIM'(118,600958).
+'gene Location'(118,'11p11.2').
+'disease Id'(118,97).
+diagnostic(118,'CA').
+transmition(118,'AD').
+'gene Name'(118,'MYBPC3').
+'gene OMIM'(118,600958).
+'gene Location'(118,'11p11.2').
+'disease Id'(118,97).
+diagnostic(118,'CA').
+transmition(118,'AD').
+'gene Name'(117,'MYBPC3').
+'gene OMIM'(117,600958).
+'gene Location'(117,'11p11.2').
+'disease Id'(117,97).
+diagnostic(117,'CA').
+transmition(117,'AD').
+'gene Name'(117,'MYBPC3').
+'gene OMIM'(117,600958).
+'gene Location'(117,'11p11.2').
+'disease Id'(117,97).
+diagnostic(117,'CA').
+transmition(117,'AD').
+'gene Name'(115,'BAG3').
+'gene OMIM'(115,603883).
+'gene Location'(115,'10q26.11').
+'disease Id'(115,95).
+diagnostic(115,'CA').
+transmition(115,'AD').
+'gene Name'(114,'RBM20').
+'gene OMIM'(114,613171).
+'gene Location'(114,'10q25.2').
+'disease Id'(114,94).
+diagnostic(114,'CA').
+transmition(114,'AD').
+'gene Name'(114,'RBM20').
+'gene OMIM'(114,613171).
+'gene Location'(114,'10q25.2').
+'disease Id'(114,94).
+diagnostic(114,'CA').
+transmition(114,'AD').
+'gene Name'(113,'LDB3').
+'gene OMIM'(113,605906).
+'gene Location'(113,'10q23.2').
+'disease Id'(113,91).
+diagnostic(113,'CA').
+transmition(113,'AD').
+'gene Name'(113,'LDB3').
+'gene OMIM'(113,605906).
+'gene Location'(113,'10q23.2').
+'disease Id'(113,91).
+diagnostic(113,'CA').
+transmition(113,'AD').
+'gene Name'(112,'LDB3').
+'gene OMIM'(112,605906).
+'gene Location'(112,'10q23.2').
+'disease Id'(112,91).
+diagnostic(112,'CA').
+transmition(112,'AD').
+'gene Name'(112,'LDB3').
+'gene OMIM'(112,605906).
+'gene Location'(112,'10q23.2').
+'disease Id'(112,91).
+diagnostic(112,'CA').
+transmition(112,'AD').
+'gene Name'(111,'LDB3').
+'gene OMIM'(111,605906).
+'gene Location'(111,'10q23.2').
+'disease Id'(111,91).
+diagnostic(111,'CA').
+transmition(111,'AD').
+'gene Name'(111,'LDB3').
+'gene OMIM'(111,605906).
+'gene Location'(111,'10q23.2').
+'disease Id'(111,91).
+diagnostic(111,'CA').
+transmition(111,'AD').
+'gene Name'(109,'MYPN').
+'gene OMIM'(109,608517).
+'gene Location'(109,'10q21.3').
+'disease Id'(109,87).
+diagnostic(109,'CA').
+transmition(109,'AD').
+'gene Name'(108,'MYPN').
+'gene OMIM'(108,608517).
+'gene Location'(108,'10q21.3').
+'disease Id'(108,87).
+diagnostic(108,'CA').
+transmition(108,'AD').
+'gene Name'(108,'MYPN').
+'gene OMIM'(108,608517).
+'gene Location'(108,'10q21.3').
+'disease Id'(108,87).
+diagnostic(108,'CA').
+transmition(108,'AD').
+'gene Name'(107,'MYPN').
+'gene OMIM'(107,608517).
+'gene Location'(107,'10q21.3').
+'disease Id'(107,87).
+diagnostic(107,'CA').
+transmition(107,'AD').
+'gene Name'(107,'MYPN').
+'gene OMIM'(107,608517).
+'gene Location'(107,'10q21.3').
+'disease Id'(107,87).
+diagnostic(107,'CA').
+transmition(107,'AD').
+'gene Name'(106,'FKTN').
+'gene OMIM'(106,607440).
+'gene Location'(106,'9q31.2').
+'disease Id'(106,86).
+diagnostic(106,'CA').
+transmition(106,'AR').
+'gene Name'(106,'FKTN').
+'gene OMIM'(106,607440).
+'gene Location'(106,'9q31.2').
+'disease Id'(106,86).
+diagnostic(106,'CA').
+transmition(106,'AR').
+'gene Name'(105,'CMD1B').
+'gene OMIM'(105,600884).
+'gene Location'(105,'9q13').
+'disease Id'(105,85).
+diagnostic(105,'CA').
+transmition(105,'AD').
+'gene Name'(105,'CMD1B').
+'gene OMIM'(105,600884).
+'gene Location'(105,'9q13').
+'disease Id'(105,85).
+diagnostic(105,'CA').
+transmition(105,'AD').
+'gene Name'(103,'GATAD1').
+'gene OMIM'(103,614518).
+'gene Location'(103,'7q21.2').
+'disease Id'(103,83).
+diagnostic(103,'CA').
+transmition(103,'AR').
+'gene Name'(102,'EYA4').
+'gene OMIM'(102,603550).
+'gene Location'(102,'6q23.2').
+'disease Id'(102,82).
+diagnostic(102,'CA').
+transmition(102,'AD').
+'gene Name'(102,'EYA4').
+'gene OMIM'(102,603550).
+'gene Location'(102,'6q23.2').
+'disease Id'(102,82).
+diagnostic(102,'CA').
+transmition(102,'AD').
+'gene Name'(100,'LAMA4').
+'gene OMIM'(100,600133).
+'gene Location'(100,'6q21').
+'disease Id'(100,80).
+diagnostic(100,'CA').
+transmition(100,'AD').
+'gene Name'(95,'SCN5A').
+'gene OMIM'(95,600163).
+'gene Location'(95,'3p22.2').
+'disease Id'(95,75).
+diagnostic(95,'CA').
+transmition(95,'AD').
+'gene Name'(94,'RAF1').
+'gene OMIM'(94,164760).
+'gene Location'(94,'3p25.2').
+'disease Id'(94,74).
+diagnostic(94,'CA').
+transmition(94,'AD').
+'gene Name'(94,'RAF1').
+'gene OMIM'(94,164760).
+'gene Location'(94,'3p25.2').
+'disease Id'(94,74).
+diagnostic(94,'CA').
+transmition(94,'AD').
+'gene Name'(93,'DES').
+'gene OMIM'(93,125660).
+'gene Location'(93,'2q35').
+'disease Id'(93,73).
+diagnostic(93,'CA').
+transmition(93,'AD').
+'gene Name'(93,'DES').
+'gene OMIM'(93,125660).
+'gene Location'(93,'2q35').
+'disease Id'(93,73).
+diagnostic(93,'CA').
+transmition(93,'AD').
+'gene Name'(89,'ACTN2').
+'gene OMIM'(89,102573).
+'gene Location'(89,'1q43').
+'disease Id'(89,69).
+diagnostic(89,'CA').
+transmition(89,'AD').
+'gene Name'(89,'ACTN2').
+'gene OMIM'(89,102573).
+'gene Location'(89,'1q43').
+'disease Id'(89,69).
+diagnostic(89,'CA').
+transmition(89,'AD').
+'gene Name'(88,'PSEN2').
+'gene OMIM'(88,600759).
+'gene Location'(88,'1q42.13').
+'disease Id'(88,68).
+diagnostic(88,'CA').
+transmition(88,'AD').
+'gene Name'(88,'PSEN2').
+'gene OMIM'(88,600759).
+'gene Location'(88,'1q42.13').
+'disease Id'(88,68).
+diagnostic(88,'CA').
+transmition(88,'AD').
+'gene Name'(87,'TNNT2').
+'gene OMIM'(87,191045).
+'gene Location'(87,'1q32.1').
+'disease Id'(87,66).
+diagnostic(87,'CA').
+transmition(87,'AD').
+'gene Name'(87,'TNNT2').
+'gene OMIM'(87,191045).
+'gene Location'(87,'1q32.1').
+'disease Id'(87,66).
+diagnostic(87,'CA').
+transmition(87,'AD').
+'gene Name'(86,'TNNT2').
+'gene OMIM'(86,191045).
+'gene Location'(86,'1q32.1').
+'disease Id'(86,66).
+diagnostic(86,'CA').
+transmition(86,'AD').
+'gene Name'(86,'TNNT2').
+'gene OMIM'(86,191045).
+'gene Location'(86,'1q32.1').
+'disease Id'(86,66).
+diagnostic(86,'CA').
+transmition(86,'AD').
+'gene Name'(85,'LMNA').
+'gene OMIM'(85,150330).
+'gene Location'(85,'1q22').
+'disease Id'(85,65).
+diagnostic(85,'CA').
+transmition(85,'AD').
+'gene Name'(85,'LMNA').
+'gene OMIM'(85,150330).
+'gene Location'(85,'1q22').
+'disease Id'(85,65).
+diagnostic(85,'CA').
+transmition(85,'AD').
+'gene Name'(84,'NEXN').
+'gene OMIM'(84,613121).
+'gene Location'(84,'1p31.1').
+'disease Id'(84,64).
+diagnostic(84,'CA').
+transmition(84,'AD').
+'gene Name'(84,'NEXN').
+'gene OMIM'(84,613121).
+'gene Location'(84,'1p31.1').
+'disease Id'(84,64).
+diagnostic(84,'CA').
+transmition(84,'AD').
+'gene Name'(83,'PRDM16').
+'gene OMIM'(83,605557).
+'gene Location'(83,'1p36.32').
+'disease Id'(83,62).
+diagnostic(83,'CA').
+transmition(83,'AD').
+'gene Name'(83,'PRDM16').
+'gene OMIM'(83,605557).
+'gene Location'(83,'1p36.32').
+'disease Id'(83,62).
+diagnostic(83,'CA').
+transmition(83,'AD').
+'gene Name'(82,'PRDM16').
+'gene OMIM'(82,605557).
+'gene Location'(82,'1p36.32').
+'disease Id'(82,62).
+diagnostic(82,'CA').
+transmition(82,'AD').
+'gene Name'(82,'PRDM16').
+'gene OMIM'(82,605557).
+'gene Location'(82,'1p36.32').
+'disease Id'(82,62).
+diagnostic(82,'CA').
+transmition(82,'AD').
+'gene Name'(81,'DEPDC5').
+'gene OMIM'(81,614191).
+'gene Location'(81,'22q12.2-q12.3').
+'disease Id'(81,61).
+diagnostic(81,'Ep').
+transmition(81,'AD').
+'gene Name'(81,'DEPDC5').
+'gene OMIM'(81,614191).
+'gene Location'(81,'22q12.2-q12.3').
+'disease Id'(81,61).
+diagnostic(81,'Ep').
+transmition(81,'AD').
+'gene Name'(80,'NPRL3').
+'gene OMIM'(80,600928).
+'gene Location'(80,'16p13.3').
+'disease Id'(80,60).
+diagnostic(80,'Ep').
+transmition(80,'AD').
+'gene Name'(80,'NPRL3').
+'gene OMIM'(80,600928).
+'gene Location'(80,'16p13.3').
+'disease Id'(80,60).
+diagnostic(80,'Ep').
+transmition(80,'AD').
+'gene Name'(79,'NPRL2').
+'gene OMIM'(79,607072).
+'gene Location'(79,'3p21.31').
+'disease Id'(79,59).
+diagnostic(79,'Ep').
+transmition(79,'AD').
+'gene Name'(79,'NPRL2').
+'gene OMIM'(79,607072).
+'gene Location'(79,'3p21.31').
+'disease Id'(79,59).
+diagnostic(79,'Ep').
+transmition(79,'AD').
+'gene Name'(78,'SCN3A').
+'gene OMIM'(78,182391).
+'gene Location'(78,'2q24.3').
+'disease Id'(78,58).
+diagnostic(78,'Ep').
+transmition(78,'AD').
+'gene Name'(78,'SCN3A').
+'gene OMIM'(78,182391).
+'gene Location'(78,'2q24.3').
+'disease Id'(78,58).
+diagnostic(78,'Ep').
+transmition(78,'AD').
+'gene Name'(10,'SCZD1').
+'gene OMIM'(10,181510).
+'gene Location'(10,'5q23-q35').
+'disease Id'(10,3).
+diagnostic(10,'Sc').
+transmition(10,'AD').
+'gene Name'(9,'DRD3').
+'gene OMIM'(9,126451).
+'gene Location'(9,'3q13.31').
+'disease Id'(9,3).
+diagnostic(9,'Sc').
+transmition(9,'AD').
+'gene Name'(9,'DRD3').
+'gene OMIM'(9,126451).
+'gene Location'(9,'3q13.31').
+'disease Id'(9,3).
+diagnostic(9,'Sc').
+transmition(9,'AD').
+'gene Name'(8,'SYN2').
+'gene OMIM'(8,600755).
+'gene Location'(8,'3p25.2').
+'disease Id'(8,3).
+diagnostic(8,'Sc').
+transmition(8,'AD').
+'gene Name'(8,'SYN2').
+'gene OMIM'(8,600755).
+'gene Location'(8,'3p25.2').
+'disease Id'(8,3).
+diagnostic(8,'Sc').
+transmition(8,'AD').
+'gene Name'(7,'DISC2').
+'gene OMIM'(7,606271).
+'gene Location'(7,'1q42.2').
+'disease Id'(7,3).
+diagnostic(7,'Sc').
+transmition(7,'AD').
+'gene Name'(7,'DISC2').
+'gene OMIM'(7,606271).
+'gene Location'(7,'1q42.2').
+'disease Id'(7,3).
+diagnostic(7,'Sc').
+transmition(7,'AD').
+'gene Name'(6,'CHI3L1').
+'gene OMIM'(6,601525).
+'gene Location'(6,'1q32.1').
+'disease Id'(6,3).
+diagnostic(6,'Sc').
+transmition(6,'AD').
+'gene Name'(6,'CHI3L1').
+'gene OMIM'(6,601525).
+'gene Location'(6,'1q32.1').
+'disease Id'(6,3).
+diagnostic(6,'Sc').
+transmition(6,'AD').
+'gene Name'(5,'MTHFR').
+'gene OMIM'(5,607093).
+'gene Location'(5,'1p36.22').
+'disease Id'(5,3).
+diagnostic(5,'Sc').
+transmition(5,'AD').
+'gene Name'(5,'MTHFR').
+'gene OMIM'(5,607093).
+'gene Location'(5,'1p36.22').
+'disease Id'(5,3).
+diagnostic(5,'Sc').
+transmition(5,'AD').
+'gene Name'(4,'SCZD12').
+'gene OMIM'(4,608543).
+'gene Location'(4,'1p36.2').
+'disease Id'(4,3).
+diagnostic(4,'Sc').
+transmition(4,'AD').
+'gene Name'(4,'SCZD12').
+'gene OMIM'(4,608543).
+'gene Location'(4,'1p36.2').
+'disease Id'(4,3).
+diagnostic(4,'Sc').
+transmition(4,'AD').
+'gene Name'(3,'NOD2').
+'gene OMIM'(3,605956).
+'gene Location'(3,'16q12.1').
+'disease Id'(3,2).
+diagnostic(3,'IBD').
+transmition(3,'Mul').
+'gene Name'(3,'NOD2').
+'gene OMIM'(3,605956).
+'gene Location'(3,'16q12.1').
+'disease Id'(3,2).
+diagnostic(3,'IBD').
+transmition(3,'Mul').
+'gene Name'(2,'IL6').
+'gene OMIM'(2,147620).
+'gene Location'(2,'7p15.3').
+'disease Id'(2,2).
+diagnostic(2,'IBD').
+transmition(2,'Mul').
+'gene Name'(2,'IL6').
+'gene OMIM'(2,147620).
+'gene Location'(2,'7p15.3').
+'disease Id'(2,2).
+diagnostic(2,'IBD').
+transmition(2,'Mul').
+'gene Name'(1,'POLIOVIRUS RECEPTOR').
+'gene OMIM'(1,' PVR').
+'gene Location'(1,173850).
+'disease Id'(1,'19q13.31   ').
+diagnostic(1,1).
+transmition(1,'Pm').
+'gene Name'(1,'POLIOVIRUS RECEPTOR').
+'gene OMIM'(1,' PVR').
+'gene Location'(1,173850).
+'disease Id'(1,'19q13.31   ').
+diagnostic(1,1).
+transmition(1,'Pm').

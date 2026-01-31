@@ -1,0 +1,21 @@
+:- determination(upgrade/1,'no.'/2).
+:- determination(upgrade/1,name/2).
+:- determination(upgrade/1,mim_number/2).
+:- determination(upgrade/1,cuid/2).
+:- determination(upgrade/1,transmition/2).
+:- determination(upgrade/1,'disease acronym'/2).
+
+:- modeh(*,upgrade(+'isease Id')).
+:- modeb(*,'no.'(+'isease Id',-'no.')).
+:- modeb(*,'no.'(+'isease Id',#'no.')).
+:- modeb(*,name(+'isease Id',-name)).
+:- modeb(*,name(+'isease Id',#name)).
+:- modeb(*,mim_number(+'isease Id',-mim_number)).
+:- modeb(*,mim_number(+'isease Id',#mim_number)).
+:- modeb(*,cuid(+'isease Id',-cuid)).
+:- modeb(*,cuid(+'isease Id',#cuid)).
+:- modeb(*,transmition(+'isease Id',-transmition)).
+:- modeb(*,transmition(+'isease Id',#transmition)).
+:- modeb(*,'disease acronym'(+'isease Id',-'disease acronym')).
+:- modeb(*,'disease acronym'(+'isease Id',#'disease acronym')).
+

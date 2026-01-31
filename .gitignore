@@ -1,0 +1,19 @@
+# Ignorar ambientes virtuais
+venv/
+.venv/
+env/
+
+# Ignorar arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# Ignorar arquivos de log ou cache de IDE
+.vscode/
+.idea/
+*.log
+
+# Ignorar todos os arquivos Word e PDF
+*.docx
+*.doc
+*.pdf
